@@ -66,6 +66,9 @@ def main():
             "false_statement_76_triples": ("Statements.lean", "table.length = 75", "table.length = 76"),
             "false_statement_signature_4_18": ("Statements.lean", "(0 < x)).length = 3", "(0 < x)).length = 4"),
             "tampered_inverse_entry": ("Data.lean", "def k3Inverse : Mat :=\n  [[0, 1,", "def k3Inverse : Mat :=\n  [[0, 2,"),
+            "false_statement_57_flux_rows": ("K3K3Statements.lean", "fluxRows.length = 56", "fluxRows.length = 57"),
+            "false_statement_14_rows_at_24": ("K3K3Statements.lean", "r.flux == 24).length = 13", "r.flux == 24).length = 14"),
+            "tampered_flux_of_first_row": ("K3K3Data.lean", "def fluxRows : List FluxRow :=\n  [⟨3, ", "def fluxRows : List FluxRow :=\n  [⟨4, "),
         }
         builds = {}
         for name, (fname, old, new) in mutations.items():
@@ -85,9 +88,10 @@ def main():
         rc_all = 0 if ok else 1
     else:
         g0 = run([sys.executable, VF / "tools" / "gen_lean_data.py", "--check"], VF.parent)
+        g0b = run([sys.executable, VF / "tools" / "k3k3_census.py", "--check"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
-        allg = {"G0_data_generated": g0, **g, "G4_frozen": g4}
+        allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

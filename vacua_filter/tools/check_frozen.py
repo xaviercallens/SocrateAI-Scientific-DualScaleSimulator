@@ -40,6 +40,11 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/Defs.lean",
     "vacua_filter/lean/VacuaFilter/Data.lean",
     "vacua_filter/tools/gen_lean_data.py",
+    # Layer F, VF-J3 (2026-11-29)
+    "vacua_filter/lean/VacuaFilter/K3K3Defs.lean",
+    "vacua_filter/lean/VacuaFilter/K3K3Data.lean",
+    "vacua_filter/lean/VacuaFilter/K3K3Statements.lean",
+    "vacua_filter/tools/k3k3_census.py",
 ]
 
 

@@ -2,14 +2,15 @@
  "gates": {
   "exit_codes": {
    "G0_data_generated": 0,
+   "G0_k3k3_data_generated": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "\u2714 [6/7] Built VacuaFilter (389ms)\nBuild completed successfully (7 jobs).",
-  "G3_tail": "OK      VacuaFilter.k3_unimodular  ['propext']\nOK      VacuaFilter.k3_signature  ['propext']\n\n13 theorems audited, 0 failing",
-  "theorems_audited": 13,
+  "G1_tail": "\u2714 [10/11] Built VacuaFilter (381ms)\nBuild completed successfully (11 jobs).",
+  "G3_tail": "OK      VacuaFilter.k3_unimodular  ['propext']\nOK      VacuaFilter.k3_signature  ['propext']\n\n20 theorems audited, 0 failing",
+  "theorems_audited": 20,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -22,9 +23,12 @@
   "mutation_build_exit_codes": {
    "false_statement_76_triples": 1,
    "false_statement_signature_4_18": 1,
-   "tampered_inverse_entry": 1
+   "tampered_inverse_entry": 1,
+   "false_statement_57_flux_rows": 1,
+   "false_statement_14_rows_at_24": 1,
+   "tampered_flux_of_first_row": 1
   },
   "as_designed": true,
-  "G3_tail": "OK      VacuaFilter.k3_signature  ['propext']\nFAIL    VacuaFilter.g3_negative_control  ['sorryAx']\n\n14 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.k3_signature  ['propext']\nFAIL    VacuaFilter.g3_negative_control  ['sorryAx']\n\n21 theorems audited, 1 failing"
  }
 }

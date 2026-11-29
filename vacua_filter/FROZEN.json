@@ -10,7 +10,7 @@
   "vacua_filter/calib/identifiability.py": "f43e99e476576d107fcd7e8c60316fd2b638a0eedae130ea29ba76d77d85bc6a",
   "vacua_filter/data/MANIFEST.json": "86e40bbb55da24db5d4757c298a487da0d46601a313e08850d75f48522a1c7d0",
   "vacua_filter/lean/VacuaFilter/Statements.lean": "f29c6671dc5191360aa1deeccd99519b428d00138fbf0f81bb6d2e9f1f2acae3",
-  "vacua_filter/tools/check_frozen.py": "742bf54d129b773551c749e26181f0962f211f2fc0e4c13589069e9298b0e72d",
+  "vacua_filter/tools/check_frozen.py": "15b6e59c690ecc27c7c359b024801597ac933b033e8dddfb7f617bf76d6224b3",
   "vacua_filter/tools/write_scope_hook.py": "77fedf9501da760f5d483bd4e201b70d234331d80157fcd3ab830886c16e33da",
   "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9",
   "vacua_filter/translate/quintessence.py": "fa555e1247732c2099aae7f854bb7225c8d6e5691537ea4136afa81187ec534b",
@@ -22,6 +22,10 @@
   "vacua_filter/campaigns/H1_exclusion_v1/run.py": "dfeebc2ed5af91d64068bdccddf5b74e23623ca81f63ee31839815f2fafcf434",
   "vacua_filter/lean/VacuaFilter/Defs.lean": "28cf56351dd2fdd61255e20a2c355ad6dbcac2d11813a445b870824961cda406",
   "vacua_filter/lean/VacuaFilter/Data.lean": "ade7f0caa69be9145ba36781c4574cedf8c9fe15b60dde9b74acbbc802e309d2",
-  "vacua_filter/tools/gen_lean_data.py": "ece84eac87014608a3fe3e17f08231156c766953f2e8018622028c34704c9d8f"
+  "vacua_filter/tools/gen_lean_data.py": "ece84eac87014608a3fe3e17f08231156c766953f2e8018622028c34704c9d8f",
+  "vacua_filter/lean/VacuaFilter/K3K3Defs.lean": "8e320d93a350c368350fc259bf0080e0c780968ac1bf8b0a41211b4d68030db9",
+  "vacua_filter/lean/VacuaFilter/K3K3Data.lean": "e050587882bdd3741a1f6f37c8dc8d847253e91b64d91596488daa4b37579fca",
+  "vacua_filter/lean/VacuaFilter/K3K3Statements.lean": "4028341b6993418d57c3f6f95996420d125f489cf8a12ed710f2156c9bcb225c",
+  "vacua_filter/tools/k3k3_census.py": "fb401b25a68e476ec82ccfbacd5958a9e47c4d9c2420429924d76e2f3bc178fb"
  }
 }
