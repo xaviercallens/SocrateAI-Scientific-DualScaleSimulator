@@ -9,9 +9,9 @@ Count expected: 75 (Goto, Livne, Yui, arXiv:1212.3399v5, Theorem 2.1, attributin
 Hodge numbers (tier L): h11 = 5 + 3r - 2a, h21 = 65 - 3r - 2a (Artebani, Boissiere, Sarti,
   arXiv:1501.07895v1, p. 5; Cattaneo, Garbagnati, arXiv:1312.3481v1, Prop. 4.1, also in the form
   h11 = 11 + 5N - N', h21 = 11 + 5N' - N with N fixed curves of total genus N').
-  NOT PINNED: none of the sources read states the value at (10,10,0), where the fixed locus is
-  empty (N = N' = 0). The N-form gives (11, 11); the (r, a)-form gives (15, 15). The value (11, 11)
-  is recorded here as the N-form evaluated at N = N' = 0, and flagged.
+  At (10,10,0) the fixed locus is empty (N = N' = 0): the N-form gives (11, 11), the (r, a)-form
+  would give (15, 15). The value (11, 11) is printed for this free quotient in Ferrara, Harvey,
+  Strominger, Vafa, arXiv:hep-th/9505162v2, section 2 (pinned 2026-11-29, LITERATURE_PINS.md).
 
     python3 vacua_filter/tools/nikulin_table.py            checks + controls; exit 0 only if all hold
     python3 vacua_filter/tools/nikulin_table.py --emit     also writes vacua_filter/data/nikulin_triples.json
@@ -100,7 +100,7 @@ def run(emit=False):
                "source_count": "Goto-Livne-Yui arXiv:1212.3399v5 Theorem 2.1",
                "source_fixed_locus": "Artebani-Sarti-Taki arXiv:0903.3481v2 Theorem 3.1",
                "source_hodge": "Cattaneo-Garbagnati arXiv:1312.3481v1 Prop. 4.1; Artebani-Boissiere-Sarti arXiv:1501.07895v1 p. 5",
-               "not_pinned": "the Hodge pair at (10,10,0): no source read states it; (11,11) is the N-form at N = N' = 0",
+               "source_enriques": "Ferrara-Harvey-Strominger-Vafa arXiv:hep-th/9505162v2 section 2: h11 = h21 = 11 for the free quotient (10,10,0)",
                "count": len(rows), "count_if_condition_dropped": counts, "no_mirror_in_table": no_mirror, "triples": rows}
         (VF / "data" / "nikulin_triples.json").write_text(json.dumps(out, indent=1))
         print("wrote data/nikulin_triples.json")

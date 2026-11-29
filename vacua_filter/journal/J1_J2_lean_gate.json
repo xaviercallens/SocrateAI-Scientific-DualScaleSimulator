@@ -7,7 +7,7 @@
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "Build completed successfully (7 jobs).",
+  "G1_tail": "\u2714 [6/7] Built VacuaFilter (389ms)\nBuild completed successfully (7 jobs).",
   "G3_tail": "OK      VacuaFilter.k3_unimodular  ['propext']\nOK      VacuaFilter.k3_signature  ['propext']\n\n13 theorems audited, 0 failing",
   "theorems_audited": 13,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",

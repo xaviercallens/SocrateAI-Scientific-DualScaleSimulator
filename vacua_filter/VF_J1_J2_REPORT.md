@@ -61,8 +61,9 @@ by the same session. Nothing here was checked by a second party.
 - **"Unimodular" and "signature" in the textbook sense.** What is proved is an integer inverse, and
   a congruence diagonalisation with the stated sign count. That these are the determinant ±1 and the
   signature rests on standard linear algebra (Sylvester's law), not proved here.
-- **The Enriques pair.** (11, 11) is what the fixed-curve formula gives at N = N′ = 0. No source read
-  for this programme prints it; a source is still owed.
+- **The Enriques pair, beyond its arithmetic.** (11, 11) is what the fixed-curve formula gives at
+  N = N′ = 0. That it is the Hodge pair of the free quotient is literature, now pinned: Ferrara,
+  Harvey, Strominger, Vafa, arXiv:hep-th/9505162, §2, read on the page (`LITERATURE_PINS.md` §2).
 - **Review.** The charter gives the review of the frozen statements to the owner. That review has
   not happened. The lock records the statements as written; it does not mean they were reviewed.
 

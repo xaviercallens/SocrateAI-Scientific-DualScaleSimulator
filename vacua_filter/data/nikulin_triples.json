@@ -3,7 +3,7 @@
  "source_count": "Goto-Livne-Yui arXiv:1212.3399v5 Theorem 2.1",
  "source_fixed_locus": "Artebani-Sarti-Taki arXiv:0903.3481v2 Theorem 3.1",
  "source_hodge": "Cattaneo-Garbagnati arXiv:1312.3481v1 Prop. 4.1; Artebani-Boissiere-Sarti arXiv:1501.07895v1 p. 5",
- "not_pinned": "the Hodge pair at (10,10,0): no source read states it; (11,11) is the N-form at N = N' = 0",
+ "source_enriques": "Ferrara-Harvey-Strominger-Vafa arXiv:hep-th/9505162v2 section 2: h11 = h21 = 11 for the free quotient (10,10,0)",
  "count": 75,
  "count_if_condition_dropped": {
   "1": 268,

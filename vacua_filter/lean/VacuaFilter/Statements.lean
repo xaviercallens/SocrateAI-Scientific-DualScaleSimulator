@@ -17,7 +17,8 @@ That link is literature (tier L). In particular:
     rationals (P Q = m I, m ≠ 0), has 3 positive and 19 negative diagonal entries. That this number
     pair is the signature is Sylvester's law of inertia, which is not proved here.
   * `bv_enriques` records (11, 11) for the triple (10, 10, 0) as the value of the fixed-curve
-    formula at N = N′ = 0. No source read for this programme prints that value.
+    formula at N = N′ = 0. That this is the Hodge pair of the free quotient (K3 × T²)/ℤ₂ is printed
+    in Ferrara–Harvey–Strominger–Vafa, arXiv:hep-th/9505162, section 2 (tier L).
 -/
 import VacuaFilter.Data
 

@@ -26,11 +26,15 @@ control in VF-J2 must use the 63 that do.
 | h¹¹ = 5 + 3r − 2a, h²¹ = 65 − 3r − 2a | Artebani, Boissière, Sarti, arXiv:1501.07895v1 | `ad8ef235cadd7b60f7d4758ab105d2c5013dc5303f728ad58643341f2c812685` | 5 | [A] |
 | h¹¹ = 11 + 5N − N′, h²¹ = 11 + 5N′ − N, with N fixed curves of total genus N′; N = (r−a+2)/2, N′ = (22−r−a)/2 | Cattaneo, Garbagnati, arXiv:1312.3481v1, Prop. 4.1 | `c9bbd30eb471e289b17bd4c1bafa27491f80f0ab46a60b1fbff5b19d0b4d1d8e` | 10 | [A] |
 
-**Not pinned: the Enriques case (10,10,0).** None of the three sources read states its Hodge pair
-or excludes it from the (r, a) formula. The specification gives (11, 11). The N-form at N = N′ = 0
-gives (11, 11); the (r, a) form gives (15, 15). The two forms agree on the other 74 triples
-(computed). A source stating (11, 11) for the free quotient is still to be fetched before VF-J1
-writes it as a Lean statement. One of the three sources prints "11 − 5N − N′" once (p. 37 of
+**The Enriques case (10,10,0): pinned on 2026-11-29, after VF-J0.** Ferrara, Harvey, Strominger,
+Vafa, "Second-Quantized Mirror Symmetry", arXiv:hep-th/9505162v2
+(`1f0fc2681f76c29e4fbc879ab9bdd68e8d30b9415491a1c6b0be3b1366fbda18`), §2, printed p. 3 [S]: X is "a
+freely acting orbifold of K3 × T²" by Θ = θ₁θ₂, with θ₁ the free involution whose quotient "is
+known as an Enriques surface" and θ₂ the inversion of T²; "Thus h^{1,1} = 11 … Thus h^{21} = 11",
+"a Calabi-Yau space with Euler number zero". The abstract calls it "a self-mirror Calabi-Yau space
+X with h¹¹ = h²¹ = 11". This agrees with the N-form at N = N′ = 0; the (r, a) form would give
+(15, 15), and none of the three Borcea–Voisin sources above states the exception. The two forms
+agree on the other 74 triples (computed, and proved in Lean: `bv_hodge`). One of the three sources prints "11 − 5N − N′" once (p. 37 of
 arXiv:1212.3399v5) against "11 + 5N − N′" elsewhere: a misprint in the source, recorded [A].
 
 ## 3. Hard bounds (gate VF-D)
