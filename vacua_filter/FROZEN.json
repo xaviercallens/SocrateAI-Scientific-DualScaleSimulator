@@ -10,8 +10,15 @@
   "vacua_filter/calib/identifiability.py": "f43e99e476576d107fcd7e8c60316fd2b638a0eedae130ea29ba76d77d85bc6a",
   "vacua_filter/data/MANIFEST.json": "86e40bbb55da24db5d4757c298a487da0d46601a313e08850d75f48522a1c7d0",
   "vacua_filter/lean/VacuaFilter/Statements.lean": "e4f6c675463afde90c01e4ecabb9d38b0503d5485c5a70fee34c9d7052a5077f",
-  "vacua_filter/tools/check_frozen.py": "0e80dd00c0a89522208c0e4fb422cd4d7672f0950e454cb57dcbea913f93bac3",
+  "vacua_filter/tools/check_frozen.py": "e4cd17088c36d9e151ce84a0f6a9509b473e7a4840108f36b5352001938f2004",
   "vacua_filter/tools/write_scope_hook.py": "77fedf9501da760f5d483bd4e201b70d234331d80157fcd3ab830886c16e33da",
-  "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9"
+  "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9",
+  "vacua_filter/translate/quintessence.py": "fa555e1247732c2099aae7f854bb7225c8d6e5691537ea4136afa81187ec534b",
+  "vacua_filter/translate/layer_t.py": "785f053ddafa3c84992c336af95bd8a2a80192908c77dae97925c4a34a4ef978",
+  "vacua_filter/translate/hypothesis_sets.json": "ab15810e0d2d15efaea142e45eb3986e529668745535bd22c8f304a1ecf69d30",
+  "vacua_filter/campaigns/H1_exclusion_v1/REGISTRATION.md": "7e199bc3579227830fb9ad244a49ac038076eb430e36c0a26f11a90ab206228b",
+  "vacua_filter/campaigns/H1_exclusion_v1/candidates.json": "4d04cd076c2e1b027556471a3506aa00fcde0ca5ee0ed6a45e457bc444195895",
+  "vacua_filter/campaigns/H1_exclusion_v1/build_candidates.py": "41f116de1beb72a76d3d99842ae2be1e362a47e858a48e8ae8f3f4152a88061b",
+  "vacua_filter/campaigns/H1_exclusion_v1/run.py": "dfeebc2ed5af91d64068bdccddf5b74e23623ca81f63ee31839815f2fafcf434"
  }
 }

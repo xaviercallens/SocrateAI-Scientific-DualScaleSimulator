@@ -28,6 +28,14 @@ FILES = [
     "vacua_filter/tools/check_frozen.py",
     "vacua_filter/tools/write_scope_hook.py",
     "vacua_filter/tools/inputs.py",
+    # frozen on 2026-11-29 with campaign H1-exclusion-v1 (owner: "freeze and run")
+    "vacua_filter/translate/quintessence.py",
+    "vacua_filter/translate/layer_t.py",
+    "vacua_filter/translate/hypothesis_sets.json",
+    "vacua_filter/campaigns/H1_exclusion_v1/REGISTRATION.md",
+    "vacua_filter/campaigns/H1_exclusion_v1/candidates.json",
+    "vacua_filter/campaigns/H1_exclusion_v1/build_candidates.py",
+    "vacua_filter/campaigns/H1_exclusion_v1/run.py",
 ]
 
 

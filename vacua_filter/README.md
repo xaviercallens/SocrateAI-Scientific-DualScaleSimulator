@@ -48,11 +48,13 @@ Open. Each line has a working default, which one sentence from the owner overrul
 | VF-D6 | milestones | VF-J0 … VF-J4 as reconstructed in §5: the specification's milestone figure did not survive the paste |
 | VF-D7 | is family VF-E3 scored by Layer C | **no**: certificates only (see §3, last line) |
 
+| VF-D10 | After the screen of option (b): **"freeze and run"**, accepting three stated points (Layer T as drafted; gate VF-D INCONCLUSIVE for a rolling modulus; the result is an exclusion record). Campaign H1-exclusion-v1 is registered in `campaigns/H1_exclusion_v1/REGISTRATION.md`; addendum A11 of `audit/PRE_REGISTRATION.md` points to it. |
+
 ## 3. What "separate" means
 
 - `audit/PRE_REGISTRATION.md` is not amended. P1–P3 and addenda A1–A10 keep their text and their
-  verdicts. This branch does not touch that file. At the freeze, one bookkeeping addendum there
-  points to this register (text prepared in `REGISTER_DRAFT.md` §9); it registers no prediction.
+  verdicts. One bookkeeping addendum, A11, appended at the freeze of the first campaign, points to
+  this programme's register; it registers no prediction of that file.
 - The candidates are generic families (§4). None is the level-7 or the level-12 family of
   `audit/K3_SELECTION.md`. No VF output is evidence for or against a level: decision D2 of
   `ROADMAP.md` (no level chosen) stands.
@@ -105,7 +107,7 @@ One step is not taken before the previous exit is met.
 | judge | `audit/reverse_zero_r2/X4-bao-cmb-sn/x4_core.py` at `772212f` | `5cf99ce6d366395696d92b12aafa332dbbbb6b6bad7e853954cfae7c4699d50f` |
 | judge's sound-horizon table | `audit/reverse_zero_r2/X4-bao-cmb-sn/data/camb_rd_table.npz` at `772212f` | `25fde55c8e9c6c79c51500ad83bb820a49d2412afe56ed584804d7527ac11111` |
 | judge's recorded results | `audit/reverse_zero_r2/X4-bao-cmb-sn/x4_results.json` at `772212f` | `87e2c31543b73b03bd30fa803e327c4863833e8289e7464808832b55b7c415e8` |
-| existing register (unmodified here) | `audit/PRE_REGISTRATION.md` at `772212f` | `ce8fc0d5ec6634a74863b05b229c88b28bb091d759445c703ed4e42c61a06497` |
+| existing register (as it stood before addendum A11 was appended) | `audit/PRE_REGISTRATION.md` at `772212f` | `ce8fc0d5ec6634a74863b05b229c88b28bb091d759445c703ed4e42c61a06497` |
 | DESI DR2 BAO, mean | `data/real2/dark_energy/desi_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt` | `9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585` |
 | DESI DR2 BAO, covariance | `…/desi_gaussian_bao_ALL_GCcomb_cov.txt` | `252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509` |
 | Pantheon+SH0ES data vector | `data/real/dark_energy/pantheon_plus_sh0es.dat` | `1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8` |
