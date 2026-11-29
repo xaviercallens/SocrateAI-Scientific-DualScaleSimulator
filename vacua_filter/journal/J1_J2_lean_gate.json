@@ -4,14 +4,15 @@
    "G0_data_generated": 0,
    "G0_k3k3_data_generated": 0,
    "G0_toric_data_generated": 0,
+   "G0_toric_intersections_generated": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "\u2714 [14/15] Built VacuaFilter (423ms)\nBuild completed successfully (15 jobs).",
-  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n29 theorems audited, 0 failing",
-  "theorems_audited": 29,
+  "G1_tail": "\u2714 [18/19] Built VacuaFilter (411ms)\nBuild completed successfully (19 jobs).",
+  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n36 theorems audited, 0 failing",
+  "theorems_audited": 36,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -31,9 +32,19 @@
    "false_statement_38_toric_bases": 1,
    "false_statement_26_admitted": 1,
    "tampered_ray_of_P3": 1,
-   "weakened_rule_admits_4_6_curves": 1
+   "weakened_rule_admits_4_6_curves": 1,
+   "false_statement_10_smooth": 1,
+   "false_statement_euler_P3": 1,
+   "tampered_intersection_number": 1,
+   "c1c2_required_to_be_25": 1,
+   "published_euler_number_altered": 1,
+   "published_hodge_number_altered": 1
   },
   "as_designed": true,
-  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n30 theorems audited, 1 failing"
+  "run_now": [
+   "published_euler_number_altered",
+   "published_hodge_number_altered"
+  ],
+  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n37 theorems audited, 1 failing"
  }
 }

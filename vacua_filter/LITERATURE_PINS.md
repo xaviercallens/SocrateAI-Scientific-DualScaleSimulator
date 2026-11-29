@@ -118,12 +118,21 @@ the divisor. The printed list was not used to build the oracle.
 [of f] make the leading coefficient a section of a non-trivial bundle, which vanishes on a curve,
 where the orders reach (4, 6). It reproduces the printed statement for 13 ≤ n ≤ 17.
 
-Pinned, not yet used: the Euler number of a smooth Weierstrass fourfold, "χ = 12 ∫_B c₁(c₂ + 30c₁²)",
-valid "precisely for elliptic four-folds with (i) a section, and (ii) a smooth Weierstrass model"
-(Sethi, Vafa, Witten, arXiv:hep-th/9606122v1, `c82ba4003758068daefeeabdcab8c57be3c8c319f53609160f2e3fe867e1da41`,
-PDF 8–9 [A]); the fourfold over P³: χ = 23328, h¹¹ = 2, h³¹ = 3878, h²¹ = 0 and
-χ = 6(8 + h¹¹ + h³¹ − h²¹) (Klemm, Lian, Roan, Yau, arXiv:hep-th/9701023v2,
-`078ddc08f929741a615c8341e14188104771fef05c3dcb94cfaf48c683f06ce2`, PDF 8 and 24 [A]).
+**Euler number and tadpole (VF-J4b).**
+
+| what | as printed | source | sha256 (PDF) | page | status |
+|---|---|---|---|---|---|
+| Euler number | "χ = 12 ∫_B c₁(c₂ + 30c₁²). (2.12)" | Sethi, Vafa, Witten, arXiv:hep-th/9606122v1 | `c82ba4003758068daefeeabdcab8c57be3c8c319f53609160f2e3fe867e1da41` | printed 7 | [S] |
+| its hypotheses | "valid precisely for elliptic four-folds with (i) a section, and (ii) a smooth Weierstrass model. If either condition is relaxed, the formula does not hold." | same | same | printed 8 | [S] |
+| tadpole | "I = χ/24"; "the tadpoles can be canceled in a supersymmetric fashion by inclusion of branes if and only if I is a positive integer"; over P³ "χ/24 = 972" | same | same | PDF 3, 6 | [A] |
+| Hodge relation | "χ(X) = 6(8 + h^{1,1} + h^{3,1} − h^{2,1}). (2.6)" | Klemm, Lian, Roan, Yau, arXiv:hep-th/9701023v2 | `078ddc08f929741a615c8341e14188104771fef05c3dcb94cfaf48c683f06ce2` | PDF 8 | [A] |
+| fourfolds over toric Fano bases, X₆ fibre: (c₁³)_B, χ, h¹¹, h³¹ | P³: 64, 23328, 2, 3878 · F₀⁽²⁾: 54, 19728, 3, 3277 · F₁⁽²⁾: 56, 20448, 3, 3397 · F₂⁽²⁾: 62, 22608, 3, 3757 · (P¹)³: 48, 17568, 4, 2916 · P¹ × F₁⁽¹⁾: 48, 17568, 4, 2916; "∫_B c₁c₂ = 24"; "h₂₁ = 0 for all fibre types and all bases" | same, Tab. 6.1 | same | printed 23 | [S] |
+
+**Comparison with the oracle (tier B against tier L).** `generators/toric_intersections.py` computes
+c₁³ from the fan and finds c₁·c₂ = 24 on all 37 bases. For the six bases above it gives the same
+c₁³ and, through the formula, the same χ. The table was not used to build the oracle. F₀ × P¹ is
+(P¹)³ in another presentation and gives the same numbers. For the two remaining flagged bases
+(n = 3 and F₂ × P¹, which are not Fano) no published value was read.
 
 ## Not opened
 

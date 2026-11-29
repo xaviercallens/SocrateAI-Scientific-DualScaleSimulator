@@ -4,8 +4,9 @@
 and the stop point: `VF_J0_REPORT.md`. The owner chose option (b) there; its screen was run the
 same day and is **not met** (`VF_J0B_REPORT.md`). The exclusion run (a) was then registered and
 run on the owner's "freeze and run": `campaigns/H1_exclusion_v1/RESULT.md`. The Lean layer (c) has
-29 gated theorems — the K3 lattice, Nikulin's 75 triples with their Hodge numbers, the 56
-K3 × K3 flux rows, and 37 toric threefold bases with their vanishing orders — with the statements
+36 gated theorems — the K3 lattice, Nikulin's 75 triples with their Hodge numbers, the 56
+K3 × K3 flux rows, and 37 toric threefold bases with their vanishing orders, intersection numbers
+and (where the formula applies) Euler numbers — with the statements
 awaiting the owner's review: `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`. The general loop register
 (`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
 candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). The only

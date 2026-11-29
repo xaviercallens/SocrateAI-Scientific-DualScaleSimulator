@@ -50,6 +50,11 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricData.lean",
     "vacua_filter/lean/VacuaFilter/ToricStatements.lean",
     "vacua_filter/generators/toric_bases.py",
+    # Layer F, VF-J4b (2026-11-29)
+    "vacua_filter/lean/VacuaFilter/ToricInterDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricInterData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricInterStatements.lean",
+    "vacua_filter/generators/toric_intersections.py",
 ]
 
 

@@ -75,7 +75,17 @@ def main():
                                    "⟨\"P3\", [[1, 0, 0], [0, 1, 0], [0, 0, 1], [-1, -1, -2]],"),
             "weakened_rule_admits_4_6_curves": ("ToricDefs.lean", "b.faces.all (fun f => !f.nonMinimal) && b.resid.all (fun r => r.unique)",
                                                 "b.faces.all (fun f => !f.nonMinimal)"),
+            "false_statement_10_smooth": ("ToricInterStatements.lean", "t.smooth).length = 9", "t.smooth).length = 10"),
+            "false_statement_euler_P3": ("ToricInterStatements.lean", "eulerSVW 64 = 23328", "eulerSVW 64 = 23329"),
+            "tampered_intersection_number": ("ToricInterData.lean", "def toricInter : List Inter :=\n  [⟨[[[1, 1, 1, 1], ",
+                                             "def toricInter : List Inter :=\n  [⟨[[[2, 1, 1, 1], "),
+            "c1c2_required_to_be_25": ("ToricInterDefs.lean", "if i < j then t.k i j k else 0) == 24)", "if i < j then t.k i j k else 0) == 25)"),
+            "published_euler_number_altered": ("ToricInterStatements.lean", "(2, 54, 19728, 3, 3277)", "(2, 54, 19729, 3, 3277)"),
+            "published_hodge_number_altered": ("ToricInterStatements.lean", "(4, 62, 22608, 3, 3757)", "(4, 62, 22608, 3, 3758)"),
         }
+        if "--only" in sys.argv:                                   # run a named subset; earlier results are kept in the journal
+            wanted = sys.argv[sys.argv.index("--only") + 1].split(",")
+            mutations = {k: v for k, v in mutations.items() if k in wanted}
         builds = {}
         for name, (fname, old, new) in mutations.items():
             with tempfile.TemporaryDirectory() as td:
@@ -89,16 +99,21 @@ def main():
             builds[name] = rc
             print(f"NEGATIVE CONTROL 2 ({name}): build exit {rc}", "(fails as designed)" if rc != 0 else "BROKEN: it built")
         ok = ok and all(rc != 0 for rc in builds.values())
-        result = {"negative_control": {"sorry_exit_codes": codes, "mutation_build_exit_codes": builds, "as_designed": ok,
-                                       "G3_tail": tail(g["G3_axiom_audit"][1], 4)}}
+        jpath = VF / "journal" / "J1_J2_lean_gate.json"
+        earlier = (json.loads(jpath.read_text()).get("negative_control", {}).get("mutation_build_exit_codes", {})
+                   if jpath.exists() and "--only" in sys.argv else {})
+        result = {"negative_control": {"sorry_exit_codes": codes, "mutation_build_exit_codes": {**earlier, **builds}, "as_designed": ok,
+                                       "run_now": sorted(builds), "G3_tail": tail(g["G3_axiom_audit"][1], 4)}}
         rc_all = 0 if ok else 1
     else:
         g0 = run([sys.executable, VF / "tools" / "gen_lean_data.py", "--check"], VF.parent)
         g0b = run([sys.executable, VF / "tools" / "k3k3_census.py", "--check"], VF.parent)
         g0c = run([sys.executable, VF / "generators" / "toric_bases.py", "--check"], VF.parent)
+        g0d = run([sys.executable, VF / "generators" / "toric_intersections.py", "--check"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
-        allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c, **g, "G4_frozen": g4}
+        allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
+                "G0_toric_intersections_generated": g0d, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

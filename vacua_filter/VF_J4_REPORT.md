@@ -83,14 +83,66 @@ fails to build; and the six controls of the earlier milestones again.
 
 ## 5. What would come next, if wanted
 
-More bases (blow-ups of the present ones; the generator takes any fan); the intersection numbers
-and the Euler number for the smooth cases; reflexivity. Each is formal-layer work. None changes the
+More bases (blow-ups of the present ones; the generator takes any fan); reflexivity; fluxes. The
+intersection numbers and the Euler number for the smooth cases were done next (§6). Each is
+formal-layer work. None changes the
 result of `VF_J0_REPORT.md`: a real-data campaign on this family cannot return a positive result on
 the present data.
 
-## 6. Reproduce
+## 6. Second step (VF-J4b): intersection numbers, Euler number, tadpole budget
+
+Done after a further "continue" from the owner. Still formal layer only; still no flux.
+
+**Oracle** (`generators/toric_intersections.py`). The triple intersection numbers D_i·D_j·D_k of each
+base, computed from the fan: 1 on a cone, 0 on other distinct triples, the rest from the linear
+relations. From them c₁³, and c₁·c₂, which must be 24 on every smooth complete toric threefold — a
+check that does not depend on the base. **It is 24 on all 37.**
+
+**Euler number.** The formula χ = 12 ∫ c₁(c₂ + 30c₁²) holds "precisely for elliptic four-folds with
+(i) a section, and (ii) a smooth Weierstrass model" (Sethi–Vafa–Witten, read on the page). It is
+applied only to the 9 bases flagged `smooth`: no stratum on which generic (f, g) are forced to
+vanish to orders (≥1, ≥2).
+
+| base | c₁³ | χ | χ/24 | published (Klemm–Lian–Roan–Yau, Tab. 6.1) |
+|---|---|---|---|---|
+| P³ | 64 | 23328 | 972 | 64, 23328 |
+| (P¹)³, also as F₀ × P¹ | 48 | 17568 | 732 | 48, 17568 |
+| P(O ⊕ O(0)) over P² | 54 | 19728 | 822 | 54, 19728 |
+| P(O ⊕ O(1)) over P² | 56 | 20448 | 852 | 56, 20448 |
+| P(O ⊕ O(2)) over P² | 62 | 22608 | 942 | 62, 22608 |
+| F₁ × P¹ | 48 | 17568 | 732 | 48, 17568 |
+| P(O ⊕ O(3)) over P² | 72 | 26208 | 1092 | not in the table (not Fano) |
+| F₂ × P¹ | 48 | 17568 | 732 | not in the table (not Fano) |
+
+On the six bases the table covers, the oracle's c₁³ and χ equal the printed ones. The table was read
+on the page and was not used to build the oracle.
+
+**Seven more Lean theorems** (`lean/VacuaFilter/ToricInter{Defs,Data,Statements,Proofs}.lean`): each
+of the 37 tables satisfies the defining relations, with its c₁³ and c₁·c₂ = 24; the flag is the
+stated condition on the certified multiplicities; 9 are flagged; a flagged base is an admitted one;
+on the flagged bases χ = 24·(χ/24) with χ/24 a positive integer; for the six published bases the
+certified c₁³ is the printed one, the formula gives the printed χ, and the printed Hodge numbers
+satisfy χ = 6(8 + h¹¹ + h³¹ − h²¹); and the four numbers for P³.
+
+**Gates.** All four data files regenerate identically. `lake build`: 0 (19 jobs). No `sorry`: 0.
+Axiom audit: 0 — **36 theorems audited, 0 failing**. Lock: 0. Six new negative controls seen red:
+"9" → "10"; χ(P³) altered; one intersection number altered; c₁·c₂ required to be 25; a published
+Euler number altered; a published Hodge number altered. Sixteen mutations in all across the layer,
+each failing to build, plus the `sorry` control.
+
+**What this second step does not certify.**
+- **Smoothness.** The flag is a certified necessary condition. That it makes the generic Weierstrass
+  model smooth is an argument outside Lean. For the two flagged bases not in the published table,
+  the Euler number is the formula's value under that hypothesis, with no independent check.
+- **The formula and the Hodge numbers** are literature; Lean checks arithmetic on them.
+- **Flux.** χ/24 is the budget with no flux. No quantisation condition and no flux is treated.
+- **The other 28 bases.** No Euler number is given where the model is not smooth: the formula
+  "does not hold" there, in its authors' words.
+
+## 7. Reproduce
 
     python3 vacua_filter/generators/toric_bases.py
+    python3 vacua_filter/generators/toric_intersections.py
     python3 vacua_filter/tools/lean_gate.py
     python3 vacua_filter/tools/lean_gate.py --negative-control
 

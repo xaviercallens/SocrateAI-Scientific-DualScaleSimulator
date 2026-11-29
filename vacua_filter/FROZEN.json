@@ -10,7 +10,7 @@
   "vacua_filter/calib/identifiability.py": "f43e99e476576d107fcd7e8c60316fd2b638a0eedae130ea29ba76d77d85bc6a",
   "vacua_filter/data/MANIFEST.json": "86e40bbb55da24db5d4757c298a487da0d46601a313e08850d75f48522a1c7d0",
   "vacua_filter/lean/VacuaFilter/Statements.lean": "f29c6671dc5191360aa1deeccd99519b428d00138fbf0f81bb6d2e9f1f2acae3",
-  "vacua_filter/tools/check_frozen.py": "cba82647ecddd7ad549b6061ee29ec0604e5bf9a0934c44fc518668c54bf1786",
+  "vacua_filter/tools/check_frozen.py": "7df88984c97bf67cded2bd172f7d7564cc9dff75d3c986d1de2c5990264ad430",
   "vacua_filter/tools/write_scope_hook.py": "77fedf9501da760f5d483bd4e201b70d234331d80157fcd3ab830886c16e33da",
   "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9",
   "vacua_filter/translate/quintessence.py": "fa555e1247732c2099aae7f854bb7225c8d6e5691537ea4136afa81187ec534b",
@@ -30,6 +30,10 @@
   "vacua_filter/lean/VacuaFilter/ToricDefs.lean": "7a5283b4b9d183b1db8355926e22dc54d0e8ebb2511390f91974ef7eae014391",
   "vacua_filter/lean/VacuaFilter/ToricData.lean": "212989cfbb567a242dfdbbb3bf956bd91ff0087da80766cc5eaf0071db76a7e6",
   "vacua_filter/lean/VacuaFilter/ToricStatements.lean": "f8ea365364b3d1a482334a3825f92ae789295d684c83b4dd56f867beeb795e79",
-  "vacua_filter/generators/toric_bases.py": "cdcd20cd7160446ec66ec439afb11f32a4e16fca4e11c54d9e41d2020f6cfbd9"
+  "vacua_filter/generators/toric_bases.py": "cdcd20cd7160446ec66ec439afb11f32a4e16fca4e11c54d9e41d2020f6cfbd9",
+  "vacua_filter/lean/VacuaFilter/ToricInterDefs.lean": "e35c2776c4eb1f496cfc2498835d337decb86cc31cc1ca1c80b2a4c0fc3ce605",
+  "vacua_filter/lean/VacuaFilter/ToricInterData.lean": "4af67fe52161816c2761fafd07ddcc91c6c54e1c882b9d6895d02aa12227222c",
+  "vacua_filter/lean/VacuaFilter/ToricInterStatements.lean": "61e7347026805baf8fb210e789baf516b995a47b1bccf9373e2e02dbf77648bd",
+  "vacua_filter/generators/toric_intersections.py": "737aff6fd9914a1a48b52084bcbd69b1ccc16dd4a33e7d341b24041c12f26b10"
  }
 }

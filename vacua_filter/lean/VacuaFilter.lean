@@ -10,3 +10,7 @@ import VacuaFilter.ToricDefs
 import VacuaFilter.ToricData
 import VacuaFilter.ToricStatements
 import VacuaFilter.ToricProofs
+import VacuaFilter.ToricInterDefs
+import VacuaFilter.ToricInterData
+import VacuaFilter.ToricInterStatements
+import VacuaFilter.ToricInterProofs
