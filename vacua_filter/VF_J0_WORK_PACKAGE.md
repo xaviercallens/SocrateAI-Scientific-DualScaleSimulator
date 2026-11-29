@@ -1,4 +1,8 @@
-# VF-J0 — prerequisites and freeze (work package, NOT STARTED)
+# VF-J0 — prerequisites and freeze (work package)
+
+> **Status, 2026-11-29: RUN on the owner's "Go"; exit NOT met — the freeze (J0.11) is pending.**
+> Results, deviations from the text below, and the open stop point: `VF_J0_REPORT.md`.
+> The text below is the work package as it was written before the run, unchanged.
 
 This is the precise object of a "go". It starts only on the owner's word. Charter: `README.md`.
 Draft register: `REGISTER_DRAFT.md`. Tags: **[S]** read at the source on 2026-11-29; **[M]** not

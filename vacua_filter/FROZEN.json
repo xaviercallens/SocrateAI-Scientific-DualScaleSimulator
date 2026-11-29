@@ -1,0 +1,17 @@
+{
+ "comment": "sha256 of the frozen layer; written by check_frozen.py --write (a human act)",
+ "files": {
+  "audit/reverse_zero_r2/X4-bao-cmb-sn/x4_core.py": "5cf99ce6d366395696d92b12aafa332dbbbb6b6bad7e853954cfae7c4699d50f",
+  "audit/reverse_zero_r2/X4-bao-cmb-sn/data/camb_rd_table.npz": "25fde55c8e9c6c79c51500ad83bb820a49d2412afe56ed584804d7527ac11111",
+  "vacua_filter/judge/judge.py": "7fb6b2aeb6b38d9331edea387bde889a249058ef6bc9cbff248e5534a32f7ad3",
+  "vacua_filter/judge/PIN.json": "d8f28b5534eedb06b6c7aa85842cde5a12e1e66c68d5226d07768fe70fe810f2",
+  "vacua_filter/calib/mocks.py": "814935a39bf94e6941999dd7f5950ecaa63189d6ba9b840954d38c9e420053b1",
+  "vacua_filter/calib/bic.py": "1a3e5cf4c9f1af0c73782d34381180c380fd1184671ee1dd15abcc06a2ebb7ee",
+  "vacua_filter/calib/identifiability.py": "f43e99e476576d107fcd7e8c60316fd2b638a0eedae130ea29ba76d77d85bc6a",
+  "vacua_filter/data/MANIFEST.json": "86e40bbb55da24db5d4757c298a487da0d46601a313e08850d75f48522a1c7d0",
+  "vacua_filter/lean/VacuaFilter/Statements.lean": "e4f6c675463afde90c01e4ecabb9d38b0503d5485c5a70fee34c9d7052a5077f",
+  "vacua_filter/tools/check_frozen.py": "0e80dd00c0a89522208c0e4fb422cd4d7672f0950e454cb57dcbea913f93bac3",
+  "vacua_filter/tools/write_scope_hook.py": "77fedf9501da760f5d483bd4e201b70d234331d80157fcd3ab830886c16e33da",
+  "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9"
+ }
+}

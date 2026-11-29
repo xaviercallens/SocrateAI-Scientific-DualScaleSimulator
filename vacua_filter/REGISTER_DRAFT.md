@@ -31,13 +31,18 @@ the source on 2026-11-29 (file quoted); **[D]** derived here by arithmetic from 
 - **SH0ES-calibrated variant** (the specification's second execution): `TBD` — not in the judge.
 - **Hold-out.** None in version 0. Thirteen BAO points are too few to split, and no second
   supernova compilation is in the repository. Stated as a limit, not worked around.
-- **Sample size for the BIC.** n = 1580 + 13 + 3 = 1596, ln n = 7.3753 [D].
+- **Sample size for the BIC.** n = 1580 + 13 + 3 = 1596, ln n = 7.3753 [D]. (χ² at the truth has
+  1595 degrees of freedom, because the judge profiles the supernova offset.)
 
 ## 2. Judge (Layer C, version 0)
 
-`Likelihood.chi2_full(Om, h, ombh2, w0, wa, cmb_mode="paper")` of `x4_core.py` at the pinned hash.
-For each candidate: (w0, wa) come from Layer T and are held fixed; (Ω_m, h, ω_b) are profiled by a
-seeded multi-start minimiser; the supernova offset is profiled analytically [S].
+`Likelihood.chi2_full(Om, h, ombh2, w0, wa, cmb_mode="paper")` of `x4_core.py` at the pinned hash,
+loaded in place and unchanged through `judge/judge.py`. The wrapper blanks the real data vectors
+when the judge is built; a real vector can be installed only by an explicit `allow_real=True`,
+which no code of VF-J0 uses. For each candidate: (w0, wa) come from Layer T and are held fixed;
+(Ω_m, h, ω_b) are profiled by a bounded Nelder–Mead fit with one restart, with the bounds and the
+w0 + wa < 0 convention of `x4_bao_cmb_sn.py`; the supernova offset is profiled analytically [S].
+Measured in VF-J0: one evaluation 4.8 ms on one thread; one profiled score about 370 evaluations.
 
 **Scope.** Late-time dark energy in the (w0, wa) form only. The judge's sound horizon comes from a
 table built for a ΛCDM early universe with N_eff = 3.046 [S]. A candidate whose Layer T output
@@ -75,15 +80,20 @@ because the CPL fit minimises over all pairs. The bound holds as far as 1397.281
 minimum (19 of 20 starts reached it [S]). So on the present data no such candidate can score above
 6.999, and each added fitted parameter costs a further 7.375.
 
-Consequence for the threshold. If the candidate set is dense in the (w0, wa) plane, the best S of
-a null campaign is the CPL improvement on that mock, close to a χ² variable with 2 degrees of
-freedom (Wilks; an approximation, to be measured in VF-J0). Its quantiles are 4.61 (90 %), 5.99
-(95 %), 9.21 (99 %) [D]. A 99 % threshold near 9.21 lies **above the ceiling**: on the present data
-a dense family cannot produce a result above it, whatever the generator does. The most it can report
-is the 2.17σ already recorded in addendum A6 of `audit/PRE_REGISTRATION.md`. The loop can do better
-than that only if the geometry restricts the admissible (w0, wa) to a sparse set. Whether it does
-is exactly what gate VF-I of §5 measures. This is to be confirmed on mocks in VF-J0 before any
-agent budget is spent.
+Consequence for the threshold, **measured in VF-J0 on 1 000 null mocks** (`VF_J0_REPORT.md` §3;
+tier B). If the candidate set is dense in the (w0, wa) plane, the best S of a null campaign is the
+CPL improvement on that mock. Its quantiles are 4.46 (90 %; interval 4.10–5.03), 6.00 (95 %;
+5.52–6.50) and 9.33 (99 %; 8.05–10.38), compatible with χ² with 2 degrees of freedom (p = 0.088).
+The 99 % threshold lies **above the ceiling**: on the present data a dense family cannot produce a
+result above it, whatever the generator does. The most it can report is the 2.17σ already recorded
+in addendum A6 of `audit/PRE_REGISTRATION.md` (27 nulls of 1 000 reach 6.999).
+
+The best case for a sparse family, also measured: a single candidate placed in advance exactly on
+the real-data best fit has a 99 % null threshold of 6.04, and 6 nulls of 1 000 reach 6.999
+(p = 0.007, about 2.5σ one-sided). With two independent candidates that chance is about 0.014. So
+a positive result at 99 % is reachable only if Layer T restricts the admissible (w0, wa) to
+essentially one value, lying on the best fit. Whether the geometry restricts anything is what gate
+VF-I of §5 measures. Resolution of the judge: 0.055 in w0, 0.207 in wa, correlation −0.89.
 
 ## 5. Gates (lexicographic; a failed gate ends the evaluation and is journaled with its reason)
 
@@ -93,7 +103,7 @@ agent budget is spent.
 | VF-D | imported hard bounds respected | table lookup | a candidate placed beyond each bound |
 | VF-P-a | necessary conditions that are decidable (family, flux rank) | Layer F | — |
 | VF-P-b | "no massless modulus": **a hypothesis flag**, never a verdict | not decidable here | — |
-| VF-I | identifiability: with geometry labels permuted among candidates, the score distribution changes | permutation test, registered seeds | a Layer T map that ignores the geometry must fail |
+| VF-I | identifiability: over geometries × hypothesis draws, the share of the score's variance carried by the geometry is at least a registered value (`TBD`; placeholder 0.5), with a permutation p-value ≤ 0.01 (`calib/identifiability.py`) | permutation test within hypothesis draws, registered seeds | a Layer T map that ignores the geometry must fail |
 | VF-R | the candidate survives under at least two Layer T hypothesis sets | Layer T | a candidate built to pass under one set only |
 
 - VF-P of the specification is split. In the K3×K3 sources read for Stream 2, flux alone fixes no
@@ -101,12 +111,15 @@ agent budget is spent.
   the second half cannot be a gate. Families VF-E1 to VF-E3 fail VF-P-a by construction and run with
   a visible flag; VF-E3 is not scored at all (charter VF-D7).
 - VF-I is added to the specification. Without it a ranking can be a property of Layer T alone.
-- **Hard bounds for VF-D** — every value below is `TBD` until its source is fetched, read and
-  hashed. In hand: `audit/PRE_REGISTRATION.md` A7 records, from LeanMaster Stream 6, 30 µm
-  (Eöt-Wash, toroidal radius), 38.6 µm (Yukawa range) and 44 µm (neutron-star heating) [S]; the
-  Eöt-Wash exclusion curve of arXiv:2002.11761 is in `data/real2/fifth_force/` as figures only, with
-  no table [S]. Not in hand: the modulus-mass bound from nucleosynthesis (the specification says "of
-  order 10 TeV", to be sourced), the CAST and horizontal-branch limits on the axion–photon coupling [M].
+- **Hard bounds for VF-D** — sources fetched and hashed in VF-J0 (`LITERATURE_PINS.md`):
+  Yukawa range < 38.6 µm and toroidal radius < 30 µm (arXiv:2002.11761; agrees with
+  `audit/PRE_REGISTRATION.md` A7); axion–photon coupling g_aγ < 0.66 × 10⁻¹⁰ GeV⁻¹ at 95 % from
+  CAST (arXiv:1705.02290, for m_a ≲ 0.02 eV) and from horizontal-branch stars (arXiv:1406.6053).
+  The Eöt-Wash exclusion curve exists as figures only, so the gate uses the two printed numbers.
+  **Modulus mass: `TBD`, the owner's choice.** The sources print "O(10) TeV", "about 30 TeV" and a
+  50 TeV normalisation, depending on the decay coefficient and on the reheating temperature
+  required; the registered value must come with its (c, T_RH). Neutron-star cooling: `TBD`, no
+  table opened.
 - **Layer T hypothesis sets H1, H2**: `TBD`. Frozen per campaign; a change opens a new campaign.
 
 ## 6. Calibration
@@ -117,8 +130,16 @@ agent budget is spent.
 - **Threshold.** The q-quantile of the best S over null campaigns. **Rule:** the registered q must
   satisfy N_null · (1 − q) ≥ 10, so that at least ten nulls are expected above the threshold.
   That is q ≤ 0.90 with 100 nulls, 0.95 with 200, 0.99 with 1000 [D]. The specification's "99 %
-  from at least 100" would rest on the single largest null. N_null and q: `TBD` after the timing
-  measurement of VF-J0. The threshold is reported with a bootstrap interval.
+  from at least 100" would rest on the single largest null. The threshold is reported with a
+  bootstrap interval.
+- **Conservative threshold, measured in VF-J0 (N_null = 1000).** For any family whose outputs are
+  pairs (w0, wa), the best S of a campaign is at most the CPL improvement on the same data (§4), on
+  every dataset, whatever the generator does. The quantiles of the CPL improvement on nulls are
+  therefore a valid loop threshold that needs no agent run on nulls and no trials-factor
+  accounting: **4.46 (90 %), 6.00 (95 %), 9.33 (99 %)**, intervals in §4. It is conservative: a
+  sparse family has a lower exact threshold, which costs one profiled score (about 2 s on one
+  thread) per candidate per null. **q: `TBD`, the owner's choice between 0.95 and 0.99**; both
+  satisfy the rule with 1000 nulls.
 - **Injection–recovery.** A fixed (w0, wa) is injected into mocks; the loop must return it above the
   threshold in at least 80 % of realisations. Otherwise the sensitivity is reported as insufficient.
   Injected point and amplitude: `TBD`.
@@ -150,7 +171,11 @@ a changed hash stops the campaign. Control: an edit to a frozen file must stop a
 
 ## 10. Open items before the freeze
 
-Every `TBD` above; the owner's rulings VF-D3 to VF-D7; the two figures of the specification.
+VF-J0 was run on 2026-11-29 and filled what measurement could fill (§2, §4, §5 bounds, §6
+threshold). What remains is the owner's, listed in `VF_J0_REPORT.md` §5: the choice at the stop
+point, the threshold quantile, the Layer T hypothesis sets, the modulus-mass bound, the VF-I pass
+threshold, rulings VF-D3 to VF-D7, budgets and the injected point, the review of the frozen
+statements. Also outstanding: the two figures of the specification.
 
 ---
 Generated-by: Claude (Fable 5.2) | Verified-by: [S] items read at `772212f`; [D] items by

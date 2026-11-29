@@ -1,9 +1,10 @@
 # Vacua filter (VF) — charter
 
-**Status: PREPARED. No code, no run, no data loaded.** Written 2026-11-29 on the local branch
-`vf/charter-2026-11-29` (not pushed: `ROADMAP.md` requires explicit confirmation for a push).
-Nothing in this directory is in force until `REGISTER_DRAFT.md` is frozen as `REGISTER.md`, which is
-the exit of work package VF-J0. VF-J0 has not started.
+**Status: VF-J0 was run on 2026-11-29, on the owner's "Go". The register is NOT frozen.** Results
+and the open stop point: `VF_J0_REPORT.md`. No real data vector has been evaluated for any
+candidate. Local branch `vf/charter-2026-11-29` (not pushed: `ROADMAP.md` requires explicit
+confirmation for a push). Nothing in this directory is in force until `REGISTER_DRAFT.md` is frozen
+as `REGISTER.md`; that step needs the owner's choices listed in the report.
 
 Tiers as in `ROADMAP.md`: **A** kernel-verified · **B** exact/numeric with negative control ·
 **L** literature · **C** conjecture · **X** exploratory. Every output of this programme is **X**
@@ -32,6 +33,7 @@ Taken by the owner on 2026-11-29, in the sentence "Separate program and the simu
 |---|---|
 | VF-D1 | The vacua filter is a **separate programme with its own register**. |
 | VF-D2 | Its home is **this repository**. |
+| VF-D8 | "Go" (same day): VF-J0 starts. Read as covering the run, not a push. |
 
 Open. Each line has a working default, which one sentence from the owner overrules:
 
@@ -80,11 +82,11 @@ prefix `VF-`.
 | VF-E3 | K3×K3 with flux | 56 enumerated rows for the G₁-type flux (§6); the general flux is not enumerated | certificate bench, not scored |
 | VF-E4 | elliptic fourfolds over toric bases, with flux | very large | the only family that could carry a candidate |
 
-## 5. Milestones (reconstructed; nothing started)
+## 5. Milestones (reconstructed)
 
 | id | content | exit |
 |---|---|---|
-| VF-J0 | prerequisites and freeze (`VF_J0_WORK_PACKAGE.md`) | register frozen; every control fails on purpose once |
+| VF-J0 | prerequisites and freeze (`VF_J0_WORK_PACKAGE.md`) — **run, exit not met: the freeze is pending** (`VF_J0_REPORT.md`) | register frozen; every control fails on purpose once |
 | VF-J1 | VF-E1 through F → T → C, one candidate | every gate writes a journaled verdict |
 | VF-J2 | VF-E2: Lean reproduces the 75 Hodge and Euler numbers from a pinned table | 75 of 75, plus a mirror-symmetry negative control |
 | VF-J3 | VF-E3: the 56 rows as Lean certificates | certificates for all rows; no score |
@@ -104,15 +106,17 @@ One step is not taken before the previous exit is met.
 | DESI DR2 BAO, mean | `data/real2/dark_energy/desi_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt` | `9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585` |
 | DESI DR2 BAO, covariance | `…/desi_gaussian_bao_ALL_GCcomb_cov.txt` | `252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509` |
 | Pantheon+SH0ES data vector | `data/real/dark_energy/pantheon_plus_sh0es.dat` | `1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8` |
-| Pantheon+SH0ES STAT+SYS covariance (33 MB, git-ignored by design) | not on disk in this checkout; `data/real2/FETCH_COMMANDS.md` §2 re-fetches it | `abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc` (as recorded in `data/real2/MANIFEST.json`; not re-hashed here) |
+| Pantheon+SH0ES STAT+SYS covariance (33 MB, git-ignored by design) | not in git; re-fetched in VF-J0 with the command of `data/real2/FETCH_COMMANDS.md` §2 | `abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc` (equal to the value recorded in `data/real2/MANIFEST.json`) |
 | K3×K3 flux enumeration | Stream 2, Zenodo `10.5281/zenodo.24651646` | see the record |
 
-The first eight hashes were computed on this branch's checkout on 2026-11-29.
+The nine file hashes were computed on this branch's checkout on 2026-11-29; `tools/inputs.py`
+re-checks the five inputs of the judge.
 
 ## 7. What this charter does not do
 
-- It registers nothing and runs nothing.
-- It adopts no judge, no Lean layout and no calibration size: VF-D3 to VF-D7 are defaults.
+- It registers nothing.
+- It adopts no judge, no Lean layout and no calibration size: VF-D3 to VF-D7 are defaults. VF-J0
+  was built on those defaults; overruling one means redoing the part that depends on it.
 - It makes no claim about dark energy, about any compactification, or about any K3 surface.
 - It does not add the specification's text to this public repository.
 

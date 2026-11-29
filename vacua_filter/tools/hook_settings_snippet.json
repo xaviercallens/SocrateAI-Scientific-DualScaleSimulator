@@ -1,0 +1,16 @@
+{
+  "_comment": "To install: merge this 'hooks' block into the repository's .claude/settings.json, and start campaign sessions with VF_CAMPAIGN=1 in the environment. Not installed by the session that wrote it (writes under .claude/ were refused there), so the hook has been tested by its controls only, never live.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|NotebookEdit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/vacua_filter/tools/write_scope_hook.py"
+          }
+        ]
+      }
+    ]
+  }
+}

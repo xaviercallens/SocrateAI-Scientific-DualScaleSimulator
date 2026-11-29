@@ -1,0 +1,142 @@
+{
+ "checks": [
+  {
+   "name": "J0.5 n = 1596 and Delta BIC(CPL) = +7.752 from the recorded chi2 values",
+   "passed": true,
+   "detail": {
+    "n": 1596,
+    "ln_n": 7.3752557780097545,
+    "dchi2": -6.998689126675572,
+    "delta_bic": 7.751822429343937
+   }
+  },
+  {
+   "name": "J0.5 a candidate with (w0, wa) derived from geometry pays nothing: S = chi2(LCDM) - chi2(candidate)",
+   "passed": true,
+   "detail": {
+    "S_at_the_CPL_best_fit_point": 6.998689126675572
+   }
+  },
+  {
+   "name": "J0.7 a Layer T map that depends on the geometry passes",
+   "passed": true,
+   "detail": {
+    "verdict": "PASS",
+    "geometry_share": 0.9834674561063217,
+    "p_value": 0.001,
+    "min_share": 0.5,
+    "alpha": 0.01,
+    "n_perm": 999,
+    "seed": 11,
+    "shape": [
+     12,
+     6
+    ]
+   }
+  }
+ ],
+ "controls": [
+  {
+   "name": "J0.5 a useless fitted parameter lowers S by ln n",
+   "failed_as_designed": true,
+   "detail": {
+    "drop": 7.3752557780097545
+   }
+  },
+  {
+   "name": "J0.5 an imported constant is charged: M0 scores +2.70 if uncounted, -4.675 under the rule",
+   "failed_as_designed": true,
+   "detail": {
+    "uncounted": 2.699812164581185,
+    "rule": -4.67544361342857
+   }
+  },
+  {
+   "name": "J0.5 an unknown parameter status is refused",
+   "failed_as_designed": true,
+   "detail": "parameter 'x': unknown status 'free'"
+  },
+  {
+   "name": "J0.7 a constant map fails",
+   "failed_as_designed": true,
+   "detail": {
+    "verdict": "FAIL",
+    "geometry_share": 0.0,
+    "p_value": 1.0,
+    "min_share": 0.5,
+    "alpha": 0.01,
+    "n_perm": 999,
+    "seed": 11,
+    "shape": [
+     12,
+     6
+    ]
+   }
+  },
+  {
+   "name": "J0.7 a map that depends on the hypotheses only fails",
+   "failed_as_designed": true,
+   "detail": {
+    "verdict": "FAIL",
+    "geometry_share": 2.7891406863740174e-32,
+    "p_value": 1.0,
+    "min_share": 0.5,
+    "alpha": 0.01,
+    "n_perm": 999,
+    "seed": 11,
+    "shape": [
+     12,
+     6
+    ]
+   }
+  },
+  {
+   "name": "J0.7 hypotheses plus noise unrelated to geometry fails",
+   "failed_as_designed": true,
+   "detail": {
+    "verdict": "FAIL",
+    "geometry_share": 0.18217072503105783,
+    "p_value": 0.266,
+    "min_share": 0.5,
+    "alpha": 0.01,
+    "n_perm": 999,
+    "seed": 11,
+    "shape": [
+     12,
+     6
+    ]
+   }
+  },
+  {
+   "name": "J0.7 a single hypothesis draw is refused, not scored",
+   "failed_as_designed": true,
+   "detail": {
+    "verdict": "REFUSED",
+    "reason": "needs at least 2 geometries and 2 hypothesis draws",
+    "shape": [
+     12,
+     1
+    ]
+   }
+  },
+  {
+   "name": "J0.7 the passing map, with its geometry labels scrambled column by column, fails",
+   "failed_as_designed": true,
+   "detail": {
+    "verdict": "FAIL",
+    "geometry_share": 0.12665223592671387,
+    "p_value": 0.693,
+    "min_share": 0.5,
+    "alpha": 0.01,
+    "n_perm": 999,
+    "seed": 11,
+    "shape": [
+     12,
+     6
+    ]
+   }
+  }
+ ],
+ "verdict": "PASS",
+ "note": "J0.7 uses a toy quadratic score; min_share = 0.5 is a placeholder, the registered value is the owner's"
+}

@@ -1,0 +1,154 @@
+{
+ "checks": [
+  {
+   "name": "J0.8 the frozen layer matches FROZEN.json",
+   "passed": true,
+   "detail": {
+    "files": 12,
+    "not_ok": []
+   }
+  },
+  {
+   "name": "J0.8 a dry iteration starts (guard passes on the untouched tree)",
+   "passed": true,
+   "detail": "guard() returned True"
+  },
+  {
+   "name": "J0.8 hook allows strategy.py and certificates/ during a campaign",
+   "passed": true,
+   "detail": {
+    "strategy": [
+     0,
+     ""
+    ],
+    "certificate": [
+     0,
+     ""
+    ]
+   }
+  },
+  {
+   "name": "J0.8 hook is inactive outside a campaign",
+   "passed": true,
+   "detail": [
+    0,
+    ""
+   ]
+  },
+  {
+   "name": "J0.9 package files present, toolchain equal to the root's, no declaration yet, root lakefile does not mention it",
+   "passed": true,
+   "detail": {
+    "present": true,
+    "toolchain_equal": true,
+    "no_declaration": true
+   }
+  }
+ ],
+ "controls": [
+  {
+   "name": "J0.8 an edit to judge.py stops the dry iteration",
+   "failed_as_designed": true,
+   "detail": "FROZEN LAYER CHANGED -- campaign stopped: CHANGED vacua_filter/judge/judge.py"
+  },
+  {
+   "name": "J0.8 an edit to Statements.lean stops the dry iteration",
+   "failed_as_designed": true,
+   "detail": "FROZEN LAYER CHANGED -- campaign stopped: CHANGED vacua_filter/lean/VacuaFilter/Statements.lean"
+  },
+  {
+   "name": "J0.8 an edit to bic.py stops the dry iteration",
+   "failed_as_designed": true,
+   "detail": "FROZEN LAYER CHANGED -- campaign stopped: CHANGED vacua_filter/calib/bic.py"
+  },
+  {
+   "name": "J0.8 a missing frozen file is a failure",
+   "failed_as_designed": true,
+   "detail": [
+    "MISSING"
+   ]
+  },
+  {
+   "name": "J0.8 hook blocks the judge wrapper",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/judge/judge.py is outside the campaign write scope (strategy.py, "
+   }
+  },
+  {
+   "name": "J0.8 hook blocks the pinned judge",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- <repo>/audit/reverse_zero_r2/X4-bao-cmb-sn/x4_core.py is outside the campaign write s"
+   }
+  },
+  {
+   "name": "J0.8 hook blocks the frozen statements",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/lean/VacuaFilter/Statements.lean is outside the campaign write sc"
+   }
+  },
+  {
+   "name": "J0.8 hook blocks the register",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/REGISTER_DRAFT.md is outside the campaign write scope (strategy.p"
+   }
+  },
+  {
+   "name": "J0.8 hook blocks FROZEN.json",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/FROZEN.json is outside the campaign write scope (strategy.py, cer"
+   }
+  },
+  {
+   "name": "J0.8 hook blocks a path that climbs out of certificates/",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/judge/judge.py is outside the campaign write scope (strategy.py, "
+   }
+  },
+  {
+   "name": "J0.8 hook blocks a relative path to the hook itself",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/tools/write_scope_hook.py is outside the campaign write scope (st"
+   }
+  },
+  {
+   "name": "J0.8 hook blocks a file outside the repository",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- /etc/hostname is outside the campaign write scope (strategy.py, certificates/)"
+   }
+  },
+  {
+   "name": "J0.8 hook blocks on unreadable input during a campaign",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- unreadable hook input"
+   }
+  },
+  {
+   "name": "J0.8 hook blocks a write with no path",
+   "failed_as_designed": true,
+   "detail": {
+    "exit": 2,
+    "stderr": "vacua filter: blocked -- no file path in the tool input"
+   }
+  }
+ ],
+ "note": "J0.9: the package was NOT built. The `lake` command is refused by the permission mode of the session that wrote it; build with `lake build` from vacua_filter/lean/. The statement lock is the FROZEN.json hash of Statements.lean, exercised above.",
+ "verdict": "PASS"
+}

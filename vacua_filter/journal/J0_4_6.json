@@ -1,0 +1,190 @@
+{
+ "checks": [
+  {
+   "name": "J0.4 chi2 at the truth follows chi2(1595)",
+   "passed": true,
+   "detail": {
+    "ks_p": 0.7328707734568252,
+    "mean": 1595.2952813397687,
+    "expected_mean": 1595
+   }
+  },
+  {
+   "name": "J0.4 chi2(truth) - chi2_min(LCDM) follows chi2(3)",
+   "passed": true,
+   "detail": {
+    "ks_p": 0.7616624115122392,
+    "mean": 2.970852547800557,
+    "min": 0.01341024814996672
+   }
+  },
+  {
+   "name": "J0.4 LambdaCDM fits are unbiased (|pull of the mean| < 3)",
+   "passed": true,
+   "detail": {
+    "Om": {
+     "bias_in_standard_errors": -1.143967218432104,
+     "scatter": 0.0036401442458356323
+    },
+    "h": {
+     "bias_in_standard_errors": 1.6124815071290293,
+     "scatter": 0.0028169697171274532
+    },
+    "wb": {
+     "bias_in_standard_errors": 1.6799343652800507,
+     "scatter": 0.0001230229873315876
+    }
+   }
+  },
+  {
+   "name": "J0.4 the mock generator is deterministic (same seeds give the campaign's chi2 at the truth)",
+   "passed": true,
+   "detail": {
+    "max_abs_difference": 0.0
+   }
+  },
+  {
+   "name": "J0.6 CPL improvement is never negative",
+   "passed": true,
+   "detail": {
+    "min": 0.0038498819792494032
+   }
+  },
+  {
+   "name": "J0.6 two starts reach the minimum found by five starts and by Powell (within 1e-3) on the cross-check mocks",
+   "passed": true,
+   "detail": {
+    "n": 12,
+    "two_start_minus_best_of_five_and_powell": {
+     "max": 1.5916157281026244e-12,
+     "n_above_1e-3": 0
+    },
+    "nelder_mead_minus_powell": {
+     "max": -2.2737367544323206e-12,
+     "min": -4.717094270745292e-09
+    }
+   }
+  }
+ ],
+ "controls": [
+  {
+   "name": "J0.4 mocks with the noise scaled by 1.05 fail the chi2(1595) test",
+   "failed_as_designed": true,
+   "detail": {
+    "ks_p": 0.0,
+    "mean": 1758.813047677095
+   }
+  }
+ ],
+ "start_agreement": {
+  "fraction_within_1e-4": 1.0,
+  "max_spread": 5.9117155615240335e-12,
+  "n_spread_above_1e-2": 0
+ },
+ "J0.6": {
+  "n_mocks": 1000,
+  "ceiling_real_data": 6.998689126675572,
+  "D_mean": 2.046139918177272,
+  "D_median": 1.5241240531435096,
+  "ks_p_against_chi2_2dof": 0.08755603013135083,
+  "quantiles": {
+   "0.9": {
+    "estimate": 4.461742443827439,
+    "ci95": [
+     4.097244819132012,
+     5.0263890499117005
+    ],
+    "chi2_2dof": 4.605170185988092
+   },
+   "0.95": {
+    "estimate": 5.997194276851734,
+    "ci95": [
+     5.52177653494394,
+     6.499985204114296
+    ],
+    "chi2_2dof": 5.991464547107979
+   },
+   "0.99": {
+    "estimate": 9.326330414168057,
+    "ci95": [
+     8.04703774635883,
+     10.375853603744872
+    ],
+    "chi2_2dof": 9.21034037197618
+   }
+  },
+  "null_fraction_at_or_above_ceiling": {
+   "count": 27,
+   "p": 0.027972027972027972,
+   "ci95": [
+    0.01786690592540478,
+    0.03904174680591375
+   ],
+   "wilks_p_chi2_2dof": 0.030217182382289744
+  },
+  "ceiling_exceeds_quantile": {
+   "0.9": true,
+   "0.95": true,
+   "0.99": false
+  },
+  "cpl_fits_at_a_bound_or_at_the_w0_plus_wa_edge": 0,
+  "rule_N_null_times_one_minus_q_at_least_10": {
+   "0.9": true,
+   "0.95": true,
+   "0.99": true
+  },
+  "resolution_in_the_w0_wa_plane": {
+   "mean_w0": -0.9961398507475326,
+   "mean_wa": -0.013960007299036431,
+   "sd_w0": 0.05488189770026337,
+   "sd_wa": 0.20683531711229985,
+   "correlation": -0.8892021170648315,
+   "note": "scatter of the CPL best fit over LambdaCDM mocks: two candidates closer than this cannot be told apart by the judge"
+  }
+ },
+ "cross_check": {
+  "n": 12,
+  "two_start_minus_best_of_five_and_powell": {
+   "max": 1.5916157281026244e-12,
+   "n_above_1e-3": 0
+  },
+  "nelder_mead_minus_powell": {
+   "max": -2.2737367544323206e-12,
+   "min": -4.717094270745292e-09
+  }
+ },
+ "single_point": {
+  "bestfit": {
+   "w0": -0.8576736686923067,
+   "wa": -0.5095790201555982,
+   "n_mocks": 1000,
+   "S_mean": -6.519275714911887,
+   "S_std": 5.340590873513533,
+   "S_max": 10.948666558562763,
+   "gaussian_expectation_if_exact": {
+    "mean": -6.998689126675572,
+    "std": 5.291007135385691,
+    "z_of_real_value": 2.6455035676928453
+   },
+   "quantiles": {
+    "0.9": 0.45386284064504717,
+    "0.95": 1.9962412003853587,
+    "0.99": 6.038666564392912
+   },
+   "null_fraction_at_or_above_real_S": {
+    "count": 6,
+    "p": 0.006993006993006993,
+    "ci95": [
+     0.0022049824851513773,
+     0.01301342327097445
+    ]
+   },
+   "z_empirical": 2.531174014588782
+  }
+ },
+ "env": {
+  "python": "3.10.12",
+  "numpy": "2.2.6"
+ },
+ "verdict": "PASS"
+}

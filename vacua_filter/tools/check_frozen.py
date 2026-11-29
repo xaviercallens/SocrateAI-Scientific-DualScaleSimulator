@@ -1,0 +1,70 @@
+"""Frozen-layer check: every file listed in vacua_filter/FROZEN.json must have its recorded sha256.
+
+    python3 vacua_filter/tools/check_frozen.py           verify; exit 0 only if every hash matches
+    python3 vacua_filter/tools/check_frozen.py --write   re-record the hashes (a HUMAN act: it is the freeze)
+
+Run at the start of every iteration of a campaign; a non-zero exit stops the campaign.
+Fail-closed: a missing file is a failure. The list also covers this script and the write-scope hook.
+FROZEN.json itself is protected by the commit that carries the register.
+"""
+import hashlib
+import json
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+FROZEN = ROOT / "vacua_filter" / "FROZEN.json"
+
+FILES = [
+    "audit/reverse_zero_r2/X4-bao-cmb-sn/x4_core.py",
+    "audit/reverse_zero_r2/X4-bao-cmb-sn/data/camb_rd_table.npz",
+    "vacua_filter/judge/judge.py",
+    "vacua_filter/judge/PIN.json",
+    "vacua_filter/calib/mocks.py",
+    "vacua_filter/calib/bic.py",
+    "vacua_filter/calib/identifiability.py",
+    "vacua_filter/data/MANIFEST.json",
+    "vacua_filter/lean/VacuaFilter/Statements.lean",
+    "vacua_filter/tools/check_frozen.py",
+    "vacua_filter/tools/write_scope_hook.py",
+    "vacua_filter/tools/inputs.py",
+]
+
+
+def sha256(path):
+    return hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest()
+
+
+def verify(root=ROOT, frozen=FROZEN, override=None):
+    """Return (ok, rows). `override` maps a listed path to another file (used by the controls)."""
+    rec = json.loads(pathlib.Path(frozen).read_text())["files"]
+    rows = []
+    for rel, want in rec.items():
+        p = pathlib.Path((override or {}).get(rel, root / rel))
+        if not p.exists():
+            rows.append({"path": rel, "status": "MISSING"})
+        else:
+            rows.append({"path": rel, "status": "OK" if sha256(p) == want else "CHANGED"})
+    missing_from_list = [f for f in FILES if f not in rec]
+    return all(r["status"] == "OK" for r in rows) and not missing_from_list, rows
+
+
+def guard(**kw):
+    """Call at the start of an iteration. Raises SystemExit(1) if the frozen layer has moved."""
+    ok, rows = verify(**kw)
+    if not ok:
+        bad = [f"{r['status']} {r['path']}" for r in rows if r["status"] != "OK"]
+        raise SystemExit("FROZEN LAYER CHANGED -- campaign stopped: " + "; ".join(bad))
+    return True
+
+
+if __name__ == "__main__":
+    if "--write" in sys.argv:
+        FROZEN.write_text(json.dumps({"comment": "sha256 of the frozen layer; written by check_frozen.py --write (a human act)",
+                                      "files": {f: sha256(ROOT / f) for f in FILES}}, indent=1) + "\n")
+        print("recorded", len(FILES), "files")
+    ok, rows = verify()
+    for r in rows:
+        print(r["status"].ljust(8), r["path"])
+    print("FROZEN:", "OK" if ok else "FAIL")
+    sys.exit(0 if ok else 1)

@@ -1,0 +1,143 @@
+{
+ "checks": [
+  {
+   "name": "J0.1 five inputs match the manifest",
+   "passed": true,
+   "detail": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": "OK",
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": "OK",
+    "pantheon_plus_sh0es.dat": "OK",
+    "Pantheon+SH0ES_STAT+SYS.cov": "OK",
+    "camb_rd_table.npz": "OK"
+   }
+  },
+  {
+   "name": "J0.2 judge reproduces the recorded R, l_A, z*, Omega_r (relative 1e-10)",
+   "passed": true,
+   "detail": {
+    "R": 0.0,
+    "lA": 0.0,
+    "zstar": 0.0,
+    "Or": 0.0
+   }
+  },
+  {
+   "name": "J0.2 real data vectors are blanked on construction",
+   "passed": true,
+   "detail": {
+    "data_kind": "none",
+    "n_sn": 1580,
+    "n_bao": 13
+   }
+  },
+  {
+   "name": "J0.2 predict() equals the judge's own model vector (chi2 = 0 at data := prediction)",
+   "passed": true,
+   "detail": {
+    "chi2": 1.4190195339326338e-23,
+    "sn_offset": 43.05000000000001
+   }
+  },
+  {
+   "name": "J0.2 predict() also exact for a CPL point",
+   "passed": true,
+   "detail": {
+    "chi2": 0.0
+   }
+  }
+ ],
+ "controls": [
+  {
+   "name": "J0.1 a copy altered by one byte is rejected",
+   "failed_as_designed": true,
+   "detail": [
+    "OK",
+    "MISMATCH",
+    "OK",
+    "OK",
+    "OK"
+   ]
+  },
+  {
+   "name": "J0.1 a missing input is a failure, not a skip",
+   "failed_as_designed": true,
+   "detail": [
+    "OK",
+    "OK",
+    "OK",
+    "MISSING",
+    "OK"
+   ]
+  },
+  {
+   "name": "J0.2 an edited judge is refused by the pin",
+   "failed_as_designed": true,
+   "detail": "x4_core.py: sha256 2bbec1e50e096b8fdf58cf848890606471017aae6dd160bcb03c056b55268518 differ"
+  },
+  {
+   "name": "J0.2 the prose coefficient 0.0738 moves z* out of the 1e-10 tolerance",
+   "failed_as_designed": true,
+   "detail": {
+    "zstar_altered": 1090.700080492188,
+    "relative_shift": 0.0011853392799102724
+   }
+  },
+  {
+   "name": "J0.2 chi2 refuses to run with no data vector installed",
+   "failed_as_designed": true,
+   "detail": "no data vector installed"
+  },
+  {
+   "name": "J0.2 the real data vector cannot be installed without allow_real",
+   "failed_as_designed": true,
+   "detail": "real data vectors are not available: the judge was not built with allo"
+  },
+  {
+   "name": "J0.2 a 0.1 % shift of one BAO point is seen (chi2 > 0)",
+   "failed_as_designed": true,
+   "detail": {
+    "chi2": 0.010910319832882674
+   }
+  }
+ ],
+ "timing": {
+  "build_judge_s": 1.6609241962432861,
+  "chi2_eval_ms": 9.417357444763184,
+  "chi2_eval_cpl_ms": 10.541156530380249,
+  "fit_lcdm_s": 3.7661244869232178,
+  "fit_lcdm_nfev": 384,
+  "score_fit_s": 3.488863468170166,
+  "score_fit_nfev": 368,
+  "fit_cpl_one_start_s": 13.102068901062012,
+  "fit_cpl_nfev": 1229,
+  "peak_rss_mb": 248.57421875,
+  "mock0": {
+   "chi2_at_truth": 1617.8880728264746,
+   "lcdm_fit": {
+    "w0": -1.0,
+    "wa": 0.0,
+    "Om": 0.29911895918169495,
+    "h": 0.6872705648429954,
+    "wb": 0.02266033031383239,
+    "chi2": 1615.3303893383638
+   },
+   "score_at_(-0.9,-0.3)": -4.786819212954015,
+   "cpl_fit": {
+    "Om": 0.29898024191605377,
+    "h": 0.685763557318547,
+    "wb": 0.02271384915541466,
+    "w0": -1.021406627769328,
+    "wa": 0.13129274981319533,
+    "chi2": 1614.6706444909619
+   },
+   "cpl_improvement": 0.6597448474019529
+  },
+  "tolerance": 1e-07,
+  "threads_note": "numpy default threading"
+ },
+ "env": {
+  "python": "3.10.12",
+  "numpy": "2.2.6"
+ },
+ "verdict": "PASS"
+}
