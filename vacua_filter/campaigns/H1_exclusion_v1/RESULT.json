@@ -1,0 +1,432 @@
+{
+ "campaign": "H1-exclusion-v1",
+ "stopped": null,
+ "registration_commit": "30cd50f9442f6f32d1ec8de2ee56a19a1cbbd11d",
+ "remote_branches_containing_it": [
+  "origin/vf/charter-2026-11-29"
+ ],
+ "cuts": {
+  "1580": {
+   "cut": 1580,
+   "regression": {
+    "lcdm": {
+     "recorded": 1404.2795311183224,
+     "evaluated": 1404.2795311183224
+    },
+    "cpl": {
+     "recorded": 1397.2808419916469,
+     "evaluated": 1397.2808419916466
+    }
+   },
+   "reference": {
+    "chi2_lcdm": 1404.2795311183224,
+    "chi2_cpl": 1397.2808419916466,
+    "improvement": 6.998689126675799,
+    "lcdm_fit": {
+     "w0": -1.0,
+     "wa": 0.0,
+     "Om": 0.3027699652374178,
+     "h": 0.6843158106435483,
+     "wb": 0.022509004290376094,
+     "chi2": 1404.2795311183224
+    },
+    "cpl_fit": {
+     "Om": 0.3114756016180625,
+     "h": 0.6770871792429363,
+     "wb": 0.022434570221233584,
+     "w0": -0.8576736686923067,
+     "wa": -0.5095790201555982,
+     "chi2": 1397.2808419916466
+    },
+    "cpl_chi2_by_start": [
+     1397.2808419916466,
+     1397.2808419916494
+    ],
+    "found_below_recorded": {
+     "lcdm": false,
+     "cpl": false
+    }
+   },
+   "consistency": {
+    "lcdm_point": {
+     "chi2": 1404.2795311183224,
+     "nuisance": {
+      "Om": 0.3027699652374178,
+      "h": 0.6843158106435483,
+      "wb": 0.022509004290376094
+     },
+     "chi2_by_start": [
+      1404.2795311183224,
+      1404.27953111894
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 6.998689126675799,
+     "S": 0.0
+    },
+    "recorded_cpl_point": {
+     "chi2": 1397.2808419916466,
+     "nuisance": {
+      "Om": 0.3114756016180625,
+      "h": 0.6770871792429363,
+      "wb": 0.022434570221233584
+     },
+     "chi2_by_start": [
+      1397.2808419919957,
+      1397.2808419916466
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 0.0,
+     "S": 6.998689126675799
+    },
+    "ok": true
+   },
+   "candidates": [
+    {
+     "label": "sqrt(2/7): two-moduli IIB limit (caveated example below the conjectured bound)",
+     "lam": 0.5345224838248488,
+     "caveated": true,
+     "w0": -0.9565710055871027,
+     "wa": -0.06402770577758651,
+     "chi2": 1401.9982794545115,
+     "nuisance": {
+      "Om": 0.30748714073201144,
+      "h": 0.6781367166906278,
+      "wb": 0.022541303078612226
+     },
+     "chi2_by_start": [
+      1401.9982794545115,
+      1401.99827945495
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 4.717437462864837,
+     "S": 2.281251663810963,
+     "verdict": "not disfavoured at 99 %",
+     "above_dense_99_threshold": false
+    },
+    {
+     "label": "sqrt(2/3): type IV limit, V ~ A3/s",
+     "lam": 0.816496580927726,
+     "caveated": false,
+     "w0": -0.896961438333477,
+     "wa": -0.14884156362249018,
+     "chi2": 1403.5939692042252,
+     "nuisance": {
+      "Om": 0.31427310977440315,
+      "h": 0.6695065388111039,
+      "wb": 0.022586537516861075
+     },
+     "chi2_by_start": [
+      1403.5939692042252,
+      1403.5939692043075
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 6.313127212578593,
+     "S": 0.6855619140972067,
+     "verdict": "not disfavoured at 99 %",
+     "above_dense_99_threshold": false
+    },
+    {
+     "label": "2/sqrt(5): two-moduli F-theory limit (caveated example below the conjectured bound)",
+     "lam": 0.8944271909999159,
+     "caveated": true,
+     "w0": -0.875599728675668,
+     "wa": -0.17834723517006795,
+     "chi2": 1405.5472930668539,
+     "nuisance": {
+      "Om": 0.31679611095188975,
+      "h": 0.6663717971832586,
+      "wb": 0.02260303385440756
+     },
+     "chi2_by_start": [
+      1405.5472930668957,
+      1405.5472930668539
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 8.266451075207215,
+     "S": -1.2677619485314153,
+     "verdict": "not disfavoured at 99 %",
+     "above_dense_99_threshold": false
+    },
+    {
+     "label": "sqrt(2): type II limit, V ~ f^2/s",
+     "lam": 1.4142135623730951,
+     "caveated": false,
+     "w0": -0.6690596809007945,
+     "wa": -0.43791600749605547,
+     "chi2": 1465.848343205257,
+     "nuisance": {
+      "Om": 0.34391912908951694,
+      "h": 0.6349016009659654,
+      "wb": 0.022772839951037308
+     },
+     "chi2_by_start": [
+      1465.848343205478,
+      1465.848343205257
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 68.56750121361029,
+     "S": -61.568812086934486,
+     "verdict": "disfavoured at 99 %",
+     "above_dense_99_threshold": false
+    },
+    {
+     "label": "sqrt(8/3): 6d volume, negatively curved Einstein manifold",
+     "lam": 1.632993161855452,
+     "caveated": false,
+     "w0": -0.5394422122486928,
+     "wa": -0.5749636565814957,
+     "chi2": 1547.8443970614608,
+     "nuisance": {
+      "Om": 0.3638174223648185,
+      "h": 0.6140183071747165,
+      "wb": 0.022892785037140047
+     },
+     "chi2_by_start": [
+      1547.8443970614608,
+      1547.8443970614828
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 150.56355506981413,
+     "S": -143.56486594313833,
+     "verdict": "disfavoured at 99 %",
+     "above_dense_99_threshold": false
+    },
+    {
+     "label": "sqrt(6): type IV limit, V ~ A1/s^3",
+     "lam": 2.449489742783178,
+     "caveated": false,
+     "verdict": "REFUSED (not evaluated)",
+     "reason": "lambda = 2.449489742783178: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.2766)"
+    },
+    {
+     "label": "sqrt(26/3): consistent truncation of type II supergravity",
+     "lam": 2.943920288775949,
+     "caveated": false,
+     "verdict": "REFUSED (not evaluated)",
+     "reason": "lambda = 2.943920288775949: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.4665)"
+    }
+   ]
+  },
+  "1590": {
+   "cut": 1590,
+   "regression": {
+    "lcdm": {
+     "recorded": 1420.7124430578413,
+     "evaluated": 1420.7124430578413
+    },
+    "cpl": {
+     "recorded": 1413.9441507464358,
+     "evaluated": 1413.9441507464355
+    }
+   },
+   "reference": {
+    "chi2_lcdm": 1420.7124430578413,
+    "chi2_cpl": 1413.9441507464355,
+    "improvement": 6.76829231140573,
+    "lcdm_fit": {
+     "w0": -1.0,
+     "wa": 0.0,
+     "Om": 0.3027267739115142,
+     "h": 0.684348584921686,
+     "wb": 0.022509615845754227,
+     "chi2": 1420.7124430578413
+    },
+    "cpl_fit": {
+     "Om": 0.3111930985450648,
+     "h": 0.6773771794629948,
+     "wb": 0.022435124793242587,
+     "w0": -0.8605025876994784,
+     "wa": -0.5020117401659578,
+     "chi2": 1413.9441507464355
+    },
+    "cpl_chi2_by_start": [
+     1413.9441507464355,
+     1413.9441507464367
+    ],
+    "found_below_recorded": {
+     "lcdm": false,
+     "cpl": false
+    }
+   },
+   "consistency": {
+    "lcdm_point": {
+     "chi2": 1420.7124430578413,
+     "nuisance": {
+      "Om": 0.3027267739115142,
+      "h": 0.684348584921686,
+      "wb": 0.022509615845754227
+     },
+     "chi2_by_start": [
+      1420.7124430578413,
+      1420.7124430580195
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 6.76829231140573,
+     "S": 0.0
+    },
+    "recorded_cpl_point": {
+     "chi2": 1413.9441507464355,
+     "nuisance": {
+      "Om": 0.3111930985450648,
+      "h": 0.6773771794629948,
+      "wb": 0.022435124793242587
+     },
+     "chi2_by_start": [
+      1413.9441507469169,
+      1413.9441507464355
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 0.0,
+     "S": 6.76829231140573
+    },
+    "ok": true
+   },
+   "candidates": [
+    {
+     "label": "sqrt(2/7): two-moduli IIB limit (caveated example below the conjectured bound)",
+     "lam": 0.5345224838248488,
+     "caveated": true,
+     "w0": -0.9565710055871027,
+     "wa": -0.06402770577758651,
+     "chi2": 1418.5373604358085,
+     "nuisance": {
+      "Om": 0.30744286365902607,
+      "h": 0.6781692440005005,
+      "wb": 0.022541930336185914
+     },
+     "chi2_by_start": [
+      1418.5373604358085,
+      1418.5373604358272
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 4.593209689372998,
+     "S": 2.1750826220327326,
+     "verdict": "disclosed variant: no verdict"
+    },
+    {
+     "label": "sqrt(2/3): type IV limit, V ~ A3/s",
+     "lam": 0.816496580927726,
+     "caveated": false,
+     "w0": -0.896961438333477,
+     "wa": -0.14884156362249018,
+     "chi2": 1420.2919452716992,
+     "nuisance": {
+      "Om": 0.31422762804840143,
+      "h": 0.6695384361124171,
+      "wb": 0.02258718132365456
+     },
+     "chi2_by_start": [
+      1420.2919452718322,
+      1420.2919452716992
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 6.34779452526368,
+     "S": 0.42049778614205024,
+     "verdict": "disclosed variant: no verdict"
+    },
+    {
+     "label": "2/sqrt(5): two-moduli F-theory limit (caveated example below the conjectured bound)",
+     "lam": 0.8944271909999159,
+     "caveated": true,
+     "w0": -0.875599728675668,
+     "wa": -0.17834723517006795,
+     "chi2": 1422.3059334455181,
+     "nuisance": {
+      "Om": 0.3167502176098997,
+      "h": 0.6664034266503727,
+      "wb": 0.022603682695610357
+     },
+     "chi2_by_start": [
+      1422.3059334455181,
+      1422.3059334457719
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 8.361782699082596,
+     "S": -1.5934903876768658,
+     "verdict": "disclosed variant: no verdict"
+    },
+    {
+     "label": "sqrt(2): type II limit, V ~ f^2/s",
+     "lam": 1.4142135623730951,
+     "caveated": false,
+     "w0": -0.6690596809007945,
+     "wa": -0.43791600749605547,
+     "chi2": 1483.2949837909723,
+     "nuisance": {
+      "Om": 0.34387204896082585,
+      "h": 0.6349286584918923,
+      "wb": 0.022773509620485313
+     },
+     "chi2_by_start": [
+      1483.2949837909723,
+      1483.2949837909807
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 69.35083304453678,
+     "S": -62.582540733131054,
+     "verdict": "disclosed variant: no verdict"
+    },
+    {
+     "label": "sqrt(8/3): 6d volume, negatively curved Einstein manifold",
+     "lam": 1.632993161855452,
+     "caveated": false,
+     "w0": -0.5394422122486928,
+     "wa": -0.5749636565814957,
+     "chi2": 1565.81576877333,
+     "nuisance": {
+      "Om": 0.3637720490954194,
+      "h": 0.6140411485427147,
+      "wb": 0.02289343479268341
+     },
+     "chi2_by_start": [
+      1565.81576877333,
+      1565.8157687733433
+     ],
+     "converged": true,
+     "nuisance_at_bound": [],
+     "E": 151.87161802689457,
+     "S": -145.10332571548884,
+     "verdict": "disclosed variant: no verdict"
+    },
+    {
+     "label": "sqrt(6): type IV limit, V ~ A1/s^3",
+     "lam": 2.449489742783178,
+     "caveated": false,
+     "verdict": "REFUSED (not evaluated)",
+     "reason": "lambda = 2.449489742783178: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.2766)"
+    },
+    {
+     "label": "sqrt(26/3): consistent truncation of type II supergravity",
+     "lam": 2.943920288775949,
+     "caveated": false,
+     "verdict": "REFUSED (not evaluated)",
+     "reason": "lambda = 2.943920288775949: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.4665)"
+    }
+   ]
+  }
+ },
+ "thresholds": {
+  "E_disfavoured_99": 10.38,
+  "S_dense_99": 9.33
+ },
+ "gates": {
+  "VF-F": "not applicable: no geometric datum enters hypothesis set H1",
+  "VF-D": "INCONCLUSIVE: the coupling of the rolling modulus to matter is unspecified",
+  "VF-P": "flag: no statement on moduli stabilisation",
+  "VF-I": "not applicable: the slope does not depend on the candidate",
+  "VF-R": "one hypothesis set run (H1); H2 not run"
+ }
+}

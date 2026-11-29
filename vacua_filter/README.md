@@ -2,11 +2,11 @@
 
 **Status: VF-J0 was run on 2026-11-29, on the owner's "Go". The register is NOT frozen.** Results
 and the stop point: `VF_J0_REPORT.md`. The owner chose option (b) there; its screen was run the
-same day and is **not met** (`VF_J0B_REPORT.md`), which leaves an exclusion run (a) and the Lean
-layer (c), both described in that report. No real data vector has been evaluated for any
-candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). Nothing in
-this directory is in force until `REGISTER_DRAFT.md` is frozen as `REGISTER.md`; that step needs
-the owner's choices listed in the report.
+same day and is **not met** (`VF_J0B_REPORT.md`). The exclusion run (a) was then registered and
+run on the owner's "freeze and run": `campaigns/H1_exclusion_v1/RESULT.md`. The Lean layer (c) is
+still empty. The general loop register (`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
+candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). The only
+registration in force is that of campaign H1-exclusion-v1; the loop at large is not registered.
 
 Tiers as in `ROADMAP.md`: **A** kernel-verified · **B** exact/numeric with negative control ·
 **L** literature · **C** conjecture · **X** exploratory. Every output of this programme is **X**
