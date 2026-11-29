@@ -1,0 +1,280 @@
+{
+ "checks": [
+  {
+   "name": "solver: E(a=1) = 1, w >= -1 everywhere, field frozen early",
+   "passed": true,
+   "detail": {
+    "E2_today_minus_1": 7.771561172376096e-15,
+    "w_min": -1.0,
+    "w_initial_plus_1": 0.0,
+    "w_today": -0.8443583278302174
+   }
+  },
+  {
+   "name": "solver: for small lambda, 1 + w today matches the slow-roll thawing formula within 5 %",
+   "passed": true,
+   "detail": {
+    "exact": 0.01367719289895919,
+    "formula": 0.013648913774493088
+   }
+  },
+  {
+   "name": "plumbing: a CPL E^2 passed through the replaced E2_fn gives the judge's own CPL vector",
+   "passed": true,
+   "detail": {
+    "bao": 0.0,
+    "sn": 0.0,
+    "cmb": 1.1247691666937953e-10
+   }
+  },
+  {
+   "name": "solver: lambda -> 0 gives the LambdaCDM vector (chi2 distance below 1e-4)",
+   "passed": true,
+   "detail": {
+    "chi2_distance": 9.0865697252851e-06
+   }
+  },
+  {
+   "name": "table: w0 increases with lambda and the distance from LambdaCDM grows with lambda (admitted rows)",
+   "passed": true,
+   "detail": {
+    "n_admitted": 8,
+    "n_refused": 2
+   }
+  }
+ ],
+ "controls": [
+  {
+   "name": "projection: a model the (w0, wa) form cannot mimic (a 15 % step in the dark-energy density) is REFUSED",
+   "failed_as_designed": true,
+   "detail": {
+    "residual": 2.492467328568048,
+    "tolerance": 0.1
+   }
+  },
+  {
+   "name": "projection: a slope with no solution at the required density is REFUSED, not approximated",
+   "failed_as_designed": true,
+   "detail": {
+    "verdict": "REFUSED",
+    "reason": "lambda = 6.0: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.6565)"
+   }
+  }
+ ],
+ "table": [
+  {
+   "lam": 0.2,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.9939820526344405,
+   "wa": -0.008982328462569758,
+   "residual": 5.967263613110521e-06,
+   "residual_by_start": [
+    5.96726365159019e-06,
+    5.967263613110521e-06
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.3027712910216287,
+    "h": 0.6843178278174483,
+    "wb": 0.022508899807523255
+   },
+   "w_today_exact": -0.9939284768721237,
+   "distance2_from_lcdm_asimov": 0.026332677764343216,
+   "v_ini": 0.7032994886870744,
+   "seconds": 14.544773817062378
+  },
+  {
+   "lam": 0.4,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.9758082832463895,
+   "wa": -0.035894456229358454,
+   "residual": 8.787429905227892e-05,
+   "residual_by_start": [
+    8.787429910051366e-05,
+    8.787429905227892e-05
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.3027753101638879,
+    "h": 0.6843233283994437,
+    "wb": 0.022508601994898597
+   },
+   "w_today_exact": -0.9756439834491313,
+   "distance2_from_lcdm_asimov": 0.4309058906867589,
+   "v_ini": 0.7224128489637954,
+   "seconds": 14.754853010177612
+  },
+  {
+   "lam": 0.6,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.9451053568879442,
+   "wa": -0.08062049732295973,
+   "residual": 0.00038191672552481253,
+   "residual_by_start": [
+    0.00038191672552481253,
+    0.000381916725530737
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.3027821165687824,
+    "h": 0.6843305674178324,
+    "wb": 0.02250816199304894
+   },
+   "w_today_exact": -0.9449274489534385,
+   "distance2_from_lcdm_asimov": 2.266927954490949,
+   "v_ini": 0.7565689053185777,
+   "seconds": 15.433473825454712
+  },
+  {
+   "lam": 0.816496580927726,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.896961438333477,
+   "wa": -0.14884156362249018,
+   "residual": 0.0009963420917712548,
+   "residual_by_start": [
+    0.0009963420917951788,
+    0.0009963420917712548
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.3027926496788002,
+    "h": 0.6843366259127427,
+    "wb": 0.02250764003203467
+   },
+   "w_today_exact": -0.8971972279257784,
+   "distance2_from_lcdm_asimov": 8.266548780863028,
+   "v_ini": 0.815360570448955,
+   "seconds": 15.766671180725098
+  },
+  {
+   "lam": 1.0,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.843034124866727,
+   "wa": -0.22240423277540777,
+   "residual": 0.001573527777240513,
+   "residual_by_start": [
+    0.0015735277774909808,
+    0.001573527777240513
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.30280392648912596,
+    "h": 0.6843354741393513,
+    "wb": 0.02250731597932292
+   },
+   "w_today_exact": -0.8443583278302174,
+   "distance2_from_lcdm_asimov": 19.960274966888324,
+   "v_ini": 0.8899916725713304,
+   "seconds": 14.96719741821289
+  },
+  {
+   "lam": 1.2,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.7689685195186436,
+   "wa": -0.318335937171181,
+   "residual": 0.00204312516220137,
+   "residual_by_start": [
+    0.00204312516220137,
+    0.0020431251623380317
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.30281806213425116,
+    "h": 0.6843193361482003,
+    "wb": 0.022507355510783807
+   },
+   "w_today_exact": -0.7728546255296036,
+   "distance2_from_lcdm_asimov": 45.7594462342708,
+   "v_ini": 1.0109940352685676,
+   "seconds": 15.833872079849243
+  },
+  {
+   "lam": 1.4142135623730951,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.6690596809007945,
+   "wa": -0.43791600749605547,
+   "residual": 0.004808012738926615,
+   "residual_by_start": [
+    0.004808012739096536,
+    0.004808012738926615
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.30283464022145207,
+    "h": 0.6842676543747641,
+    "wb": 0.022508372472433813
+   },
+   "w_today_exact": -0.6783446652099583,
+   "distance2_from_lcdm_asimov": 101.79049438360371,
+   "v_ini": 1.2191309946729934,
+   "seconds": 17.05286455154419
+  },
+  {
+   "lam": 1.632993161855452,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.5394422122486928,
+   "wa": -0.5749636565814957,
+   "residual": 0.032876176636887716,
+   "residual_by_start": [
+    0.03287617663698862,
+    0.032876176636887716
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.302856710405094,
+    "h": 0.6841365005656674,
+    "wb": 0.02251148599065613
+   },
+   "w_today_exact": -0.5590352381710673,
+   "distance2_from_lcdm_asimov": 220.95429354067505,
+   "v_ini": 1.6052571072306858,
+   "seconds": 16.580519914627075
+  },
+  {
+   "lam": 2.0,
+   "verdict": "REFUSED",
+   "reason": "projection residual 0.882 above 0.1",
+   "w0": -0.21698609527594276,
+   "wa": -0.8072947495043934,
+   "residual": 0.8817368980428151,
+   "residual_by_start": [
+    545.0446324668105,
+    0.8817368980428151
+   ],
+   "nuisance_at_projection": {
+    "Om": 0.3031138247290664,
+    "h": 0.6831391545901153,
+    "wb": 0.02253033014695195
+   },
+   "w_today_exact": -0.27787425546011696,
+   "distance2_from_lcdm_asimov": 976.3477961555914,
+   "v_ini": 4.131862763507723,
+   "seconds": 15.63662600517273
+  },
+  {
+   "lam": 2.449489742783178,
+   "verdict": "REFUSED",
+   "reason": "lambda = 2.449489742783178: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.2766)",
+   "seconds": 0.8927872180938721
+  }
+ ],
+ "reference_point_sensitivity": {
+  "lam": 1.0,
+  "Om_ref": 0.3027699652374178,
+  "Om_alt": 0.31,
+  "w0": [
+   -0.843034124866727,
+   -0.8459362666650014
+  ],
+  "wa": [
+   -0.22240423277540777,
+   -0.21959847343817845
+  ]
+ },
+ "reference_nuisance_point": {
+  "Om": 0.3027699652374178,
+  "h": 0.6843158106435483,
+  "wb": 0.022509004290376094
+ },
+ "verdict": "PASS"
+}

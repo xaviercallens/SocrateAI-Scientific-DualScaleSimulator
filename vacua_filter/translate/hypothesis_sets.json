@@ -1,0 +1,28 @@
+{
+  "status": "DRAFT -- not frozen, not reviewed by the owner. Tier C throughout. Slopes are taken from the literature (LITERATURE_PINS.md, section 4), never from data.",
+  "convention": "V = V0 exp(-lambda phi), canonical phi, reduced Planck units (the convention of arXiv:2405.09323, eqs. 1.1 and 1.4)",
+  "H1": {
+    "name": "single runaway",
+    "rule": "lambda as printed in a source for a runaway limit; where the source gives a one-modulus limit with metric d/(2 s^2) and V ~ s^(-k), lambda = k sqrt(2/d)",
+    "geometry_enters": "no: the slope belongs to the type of limit, not to the candidate",
+    "draws": [
+      {"label": "sqrt(2/7): two-moduli IIB limit (caveated example below the conjectured bound)", "lam": 0.5345224838248488, "caveated": true, "source": "arXiv:2209.11821v3, Table 2 and p. 42"},
+      {"label": "sqrt(2/3): type IV limit, V ~ A3/s", "n": 3, "k": 1, "lam": 0.816496580927726, "source": "arXiv:2209.11821v3, section 3.2, eq. (3.13)"},
+      {"label": "2/sqrt(5): two-moduli F-theory limit (caveated example below the conjectured bound)", "lam": 0.8944271909999159, "caveated": true, "source": "arXiv:2209.11821v3, Table 5 and p. 42"},
+      {"label": "sqrt(2): type II limit, V ~ f^2/s", "n": 1, "k": 1, "lam": 1.4142135623730951, "source": "arXiv:2209.11821v3, section 3.2, eq. (3.12)"},
+      {"label": "sqrt(8/3): 6d volume, negatively curved Einstein manifold", "n": 3, "k": 2, "lam": 1.632993161855452, "source": "arXiv:2405.09323v2, p. 50"},
+      {"label": "sqrt(6): type IV limit, V ~ A1/s^3", "n": 3, "k": 3, "lam": 2.449489742783178, "source": "arXiv:2209.11821v3, section 3.2, eq. (3.13)"},
+      {"label": "sqrt(26/3): consistent truncation of type II supergravity", "lam": 2.943920288775949, "source": "arXiv:2405.09323v2, p. 50"}
+    ]
+  },
+  "H2": {
+    "name": "assisted runaway",
+    "rule": "1/lambda_eff^2 = sum of 1/lambda_i^2 (arXiv:astro-ph/0506076v2, eq. 6); for N identical exponentials lambda_eff = lambda_1 / sqrt(N)",
+    "geometry_enters": "yes: N is a Hodge number of the candidate. Reading N as a Hodge number is this draft's assumption; no source read makes it.",
+    "draws": [
+      {"label": "lambda_1 = sqrt(2), N = h11", "lambda_1": 1.4142135623730951, "N_from": "h11"},
+      {"label": "lambda_1 = sqrt(2), N = h21", "lambda_1": 1.4142135623730951, "N_from": "h21"},
+      {"label": "lambda_1 = sqrt(8/3), N = h11", "lambda_1": 1.632993161855452, "N_from": "h11"}
+    ]
+  }
+}

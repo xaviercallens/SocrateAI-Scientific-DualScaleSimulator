@@ -56,6 +56,39 @@ So the bound depends on the decay-width coefficient c and on the reheating tempe
 10, 30 and 50 TeV all appear. The register must fix **one value with its (c, T_RH)**; that choice is
 the owner's, and it stays `TBD` in `REGISTER_DRAFT.md`.
 
+## 4. Layer T: slopes of exponential runaways (VF-J0b)
+
+Convention used: V = V0 exp(−λφ), canonical φ, reduced Planck units (arXiv:2405.09323v2, eqs. (1.1),
+(1.4) [A]). One source prints the exponent with the opposite sign (arXiv:1806.09718v2, eq. (12) [A]).
+
+| what | value as printed | source | sha256 (PDF) | page | status |
+|---|---|---|---|---|---|
+| one-modulus limit, type II (Δd = 1), V ∼ f²/s, G_ss = 1/(2s²) | γ = √2 | Calderón-Infante, Ruiz, Valenzuela, arXiv:2209.11821v3, §3.2, eq. (3.12) | `dc9fc67b3c91d68cb8b330100b9087da51750c1384896ad868715ab0d77fd0dd` | printed 26–27 | [S] |
+| one-modulus limit, type IV (Δd = 3), V ∼ A₃/s | γ = √(2/3) | same, eq. (3.13) | same | printed 27 | [S] |
+| one-modulus limit, type IV, V ∼ A₁/s³ | γ = √6 | same | same | printed 27 | [S] |
+| two-moduli examples below the conjectured bound | γ = √(2/7), γ = 2/√5; "not enough to conclude one way or another" | same, Tables 2 and 5 | same | PDF 33, 40, 42–43 | [A] |
+| general relation for K = −log Π (sⁱ)^{dᵢ}, V = Σ A_l Π (s^k)^{l_k} | μ_lⁱ = −√(2/dᵢ) lᵢ | same, eqs. (2.51), (2.53), (4.4) | same | PDF 18–19, 44 | [A] |
+| explicit compactifications | λ = √(8/3) and λ = √(26/3) | Andriot, Parameswaran, Tsimpis, Wrase, Zavala, arXiv:2405.09323v2 | `dbd4d73baacc35ccb7164902b4a68a0e9f6b6bd8e026d07d7314d1a38eae27b0` | PDF 50 | [A] |
+| conjectured bound in asymptotic limits | "λ ≥ √2"; "to this day there is no known counter-example to this claim" | same | same | PDF 5 | [A] |
+| the same bound, general dimension | c_d^strong = 2/√(d−2) | arXiv:2209.11821v3, eq. (2.13) | as above | PDF 9 | [A] |
+| assisted relation | 1/λ_eff² = 1/λ₁² + 1/λ₂²; p_eff = 2/λ_eff² = Σ pᵢ; valid in the presence of a perfect fluid | Kim, Liddle, Tsujikawa, arXiv:astro-ph/0506076v2, eq. (6) | `2563db56edf414cacc842c8b325c32e54bd09bcd2a65ec5c95783f9aa80cee10` | 2 | [S] |
+| (w0, wa) of the exponential potential, least-squares over 0.2 ≤ a ≤ 1, Ω_φ0 = 0.685 | λ = 1: (−0.8559, −0.1914); √2: (−0.6885, −0.4034); √(8/3): (−0.5584, −0.5586) | arXiv:2405.09323v2, Table 8 | as above | PDF 37 | [A] |
+| thawing calibration | w_a ≈ −1.58 (1 + w₀) | Linder, arXiv:1501.01634v1, eq. (1) | `3a95c4ed34ba501263312bf06279e79fee9c87cc4836518a035f30f56c5f8a67` | 2 | [A]; the coefficient was not found in the paper it is attributed to (arXiv:0808.0189) |
+
+Published constraints on λ in a flat universe, as quoted [A]: 0.42 ± 0.22 at 68 % (CMB + DESI +
+Pantheon+; arXiv:2405.17396v2, PDF p. 17, which also states that the string values "conjectured to be
+always greater than √2 … are excluded"); 0.60 +0.38/−0.27 (CMB + DESI + Union3; arXiv:2405.18747v1,
+Table I); 0.698 +0.173/−0.202 (DESI DR2 + Planck distance priors + DESY5; arXiv:2504.04226v2,
+Table I). These are other groups' fits on other data combinations, recorded for comparison only.
+
+Caveats printed in the source and carried here [S]: the one-modulus examples embed in a
+four-dimensional theory only if the remaining complex-structure moduli are stabilised, and they
+"will not describe accelerated cosmologies until Kähler moduli stabilization is also achieved"
+(arXiv:2209.11821v3, printed p. 27).
+
+Not found in any source read: a general-N statement of the assisted relation (it is printed for
+two fields and as a sum of power-law indices); any reading of N as a Hodge number.
+
 ## Not opened
 
 Nikulin's 1979/1983 papers and the originals of Voisin and Borcea (not on arXiv); references [6–8]

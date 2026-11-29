@@ -1,10 +1,12 @@
 # Vacua filter (VF) — charter
 
 **Status: VF-J0 was run on 2026-11-29, on the owner's "Go". The register is NOT frozen.** Results
-and the open stop point: `VF_J0_REPORT.md`. No real data vector has been evaluated for any
-candidate. Local branch `vf/charter-2026-11-29` (not pushed: `ROADMAP.md` requires explicit
-confirmation for a push). Nothing in this directory is in force until `REGISTER_DRAFT.md` is frozen
-as `REGISTER.md`; that step needs the owner's choices listed in the report.
+and the stop point: `VF_J0_REPORT.md`. The owner chose option (b) there; its screen was run the
+same day and is **not met** (`VF_J0B_REPORT.md`), which leaves an exclusion run (a) and the Lean
+layer (c), both described in that report. No real data vector has been evaluated for any
+candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). Nothing in
+this directory is in force until `REGISTER_DRAFT.md` is frozen as `REGISTER.md`; that step needs
+the owner's choices listed in the report.
 
 Tiers as in `ROADMAP.md`: **A** kernel-verified · **B** exact/numeric with negative control ·
 **L** literature · **C** conjecture · **X** exploratory. Every output of this programme is **X**
@@ -34,6 +36,7 @@ Taken by the owner on 2026-11-29, in the sentence "Separate program and the simu
 | VF-D1 | The vacua filter is a **separate programme with its own register**. |
 | VF-D2 | Its home is **this repository**. |
 | VF-D8 | "Go" (same day): VF-J0 starts. Read as covering the run, not a push. |
+| VF-D9 | At the stop point of VF-J0 (report §3.4): "I prefer b and go on a or c depending on the results and push." — option (b) first: continue toward a positive result only if Layer T predicts a sparse set; then (a) or (c) according to what (b) shows. The push is confirmed. |
 
 Open. Each line has a working default, which one sentence from the owner overrules:
 
