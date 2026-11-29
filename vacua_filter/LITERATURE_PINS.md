@@ -93,6 +93,38 @@ four-dimensional theory only if the remaining complex-structure moduli are stabi
 Not found in any source read: a general-N statement of the assisted relation (it is printed for
 two fields and as a sum of power-law indices); any reading of N as a Hodge number.
 
+## 5. Elliptic fibrations over toric threefold bases (VF-J4)
+
+| what | as printed | source | sha256 (PDF) | page | status |
+|---|---|---|---|---|---|
+| monomials of f, g | "the elements of the dual lattice M = N* that satisfy ⟨m, v_i⟩ ≥ −4, −6 for f, g respectively" | Morrison, Taylor, "Non-Higgsable clusters for 4D F-theory models", arXiv:1412.6112v4 | `3739c13886385053379d9ce31abc047d867061748304ae38cc8b1da108e62247` | PDF 22 | [A] |
+| orders on a divisor | deg_{Dα} f = min_{m∈F} ⟨m, w_α⟩ + 4, deg_{Dα} g = min_{m∈G} ⟨m, w_α⟩ + 6 | Anderson, Taylor, arXiv:1405.2074v4, eq. (4.2) | `8de2f7b970f9b8f9282b64b6424875313b71827b8ed0198f7c2b5ea9ba0b8d1d` | PDF 24 | [A] |
+| orders on a curve D_i ∩ D_j | min(⟨u,v_i⟩ + ⟨u,v_j⟩ + 8) for f, + 12 for g | same, eq. (4.3); Taylor, Wang, arXiv:1510.04978v3, eq. (2.16) | as above; `747f3d4d30ea874992a49e9262013e021a5a842c76db70b0201ecad36e6a68d4` | PDF 24; PDF 9 | [A] |
+| orders at a point D_i ∩ D_j ∩ D_k | min(⟨u,v_i⟩ + ⟨u,v_j⟩ + ⟨u,v_k⟩ + 12) for f, + 18 for g | Taylor, Wang, eq. (2.17) | as above | PDF 9 | [A] |
+| excluded orders | (4, 6) on a divisor: "excluded" (2.18); the same on D_iD_j (2.19); (8, 12) at a point: "excluded" (2.20) | Taylor, Wang | as above | PDF 9–10 | [A] |
+| the same, in words | (4, 6) on a divisor: "a 'non-minimal singularity' that cannot be resolved to give a total space that is Calabi-Yau"; on a codimension two locus: "again a non-minimal singularity"; at a point: "the degree of vanishing is not sufficient … for this we would need additional vanishing to order (8, 12)" | Morrison, Taylor | as above | printed 5–6 | [S] |
+| orders-to-type table | I₀ (≥0, ≥0, 0); II (≥1, 1, 2); III (1, ≥2, 3); IV (≥2, 2, 4); I₀* (≥2, ≥3, 6); IV* (≥3, 4, 8); III* (3, ≥5, 9); II* (≥4, 5, 10); non-min (≥4, ≥6, ≥12) | Morrison, Taylor, Table 1 | as above | printed 5 | [S] |
+| P¹ bundles over P² | "for n = 4 … (1, 2) … type III … su₂ … for n = 5, 6, …, 12, the associated gauge algebras are g₂, so₈, f₄, f₄, e₆, e₇, e₇, e₇, and for n = 18 the gauge algebra is e₈. For 13 ≤ n ≤ 17, there is a codimension two (4, 6) locus associated with a curve on S" | Morrison, Taylor, §5.1 | as above | printed 15–16 | [S] |
+| the same family, count | "valid model with t = 18 … valid models for 0 ≤ t ≤ 12"; "a total of 14 distinct bases" | Anderson, Taylor | as above | PDF 47 | [A] |
+
+**Comparison with the oracle (tier B against tier L).** For the family P(O ⊕ O(n)) over P², the
+generator's oracle (`generators/toric_bases.py`) admits exactly n = 0, …, 12 and n = 18 — 14
+bases — and gives the types III (n = 4), I₀* (5, 6), IV* (7, 8, 9), III* (10, 11, 12), II* (18),
+each compatible with the algebra printed above; for 13 ≤ n ≤ 17 it finds the (4, 6) curve inside
+the divisor. The printed list was not used to build the oracle.
+
+**Not printed in any source read, and derived for this programme:** the criterion used for curves
+*inside* a divisor — where the orders are (≥4, 5) [or (3, ≥6)], two distinct leading monomials of g
+[of f] make the leading coefficient a section of a non-trivial bundle, which vanishes on a curve,
+where the orders reach (4, 6). It reproduces the printed statement for 13 ≤ n ≤ 17.
+
+Pinned, not yet used: the Euler number of a smooth Weierstrass fourfold, "χ = 12 ∫_B c₁(c₂ + 30c₁²)",
+valid "precisely for elliptic four-folds with (i) a section, and (ii) a smooth Weierstrass model"
+(Sethi, Vafa, Witten, arXiv:hep-th/9606122v1, `c82ba4003758068daefeeabdcab8c57be3c8c319f53609160f2e3fe867e1da41`,
+PDF 8–9 [A]); the fourfold over P³: χ = 23328, h¹¹ = 2, h³¹ = 3878, h²¹ = 0 and
+χ = 6(8 + h¹¹ + h³¹ − h²¹) (Klemm, Lian, Roan, Yau, arXiv:hep-th/9701023v2,
+`078ddc08f929741a615c8341e14188104771fef05c3dcb94cfaf48c683f06ce2`, PDF 8 and 24 [A]).
+
 ## Not opened
 
 Nikulin's 1979/1983 papers and the originals of Voisin and Borcea (not on arXiv); references [6–8]

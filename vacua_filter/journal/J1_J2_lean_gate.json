@@ -3,14 +3,15 @@
   "exit_codes": {
    "G0_data_generated": 0,
    "G0_k3k3_data_generated": 0,
+   "G0_toric_data_generated": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "\u2714 [10/11] Built VacuaFilter (381ms)\nBuild completed successfully (11 jobs).",
-  "G3_tail": "OK      VacuaFilter.k3_unimodular  ['propext']\nOK      VacuaFilter.k3_signature  ['propext']\n\n20 theorems audited, 0 failing",
-  "theorems_audited": 20,
+  "G1_tail": "\u2714 [14/15] Built VacuaFilter (423ms)\nBuild completed successfully (15 jobs).",
+  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n29 theorems audited, 0 failing",
+  "theorems_audited": 29,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -26,9 +27,13 @@
    "tampered_inverse_entry": 1,
    "false_statement_57_flux_rows": 1,
    "false_statement_14_rows_at_24": 1,
-   "tampered_flux_of_first_row": 1
+   "tampered_flux_of_first_row": 1,
+   "false_statement_38_toric_bases": 1,
+   "false_statement_26_admitted": 1,
+   "tampered_ray_of_P3": 1,
+   "weakened_rule_admits_4_6_curves": 1
   },
   "as_designed": true,
-  "G3_tail": "OK      VacuaFilter.k3_signature  ['propext']\nFAIL    VacuaFilter.g3_negative_control  ['sorryAx']\n\n21 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n30 theorems audited, 1 failing"
  }
 }

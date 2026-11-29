@@ -69,6 +69,12 @@ def main():
             "false_statement_57_flux_rows": ("K3K3Statements.lean", "fluxRows.length = 56", "fluxRows.length = 57"),
             "false_statement_14_rows_at_24": ("K3K3Statements.lean", "r.flux == 24).length = 13", "r.flux == 24).length = 14"),
             "tampered_flux_of_first_row": ("K3K3Data.lean", "def fluxRows : List FluxRow :=\n  [⟨3, ", "def fluxRows : List FluxRow :=\n  [⟨4, "),
+            "false_statement_38_toric_bases": ("ToricStatements.lean", "toricBases.length = 37", "toricBases.length = 38"),
+            "false_statement_26_admitted": ("ToricStatements.lean", "b.admitted).length = 25", "b.admitted).length = 26"),
+            "tampered_ray_of_P3": ("ToricData.lean", "⟨\"P3\", [[1, 0, 0], [0, 1, 0], [0, 0, 1], [-1, -1, -1]],",
+                                   "⟨\"P3\", [[1, 0, 0], [0, 1, 0], [0, 0, 1], [-1, -1, -2]],"),
+            "weakened_rule_admits_4_6_curves": ("ToricDefs.lean", "b.faces.all (fun f => !f.nonMinimal) && b.resid.all (fun r => r.unique)",
+                                                "b.faces.all (fun f => !f.nonMinimal)"),
         }
         builds = {}
         for name, (fname, old, new) in mutations.items():
@@ -89,9 +95,10 @@ def main():
     else:
         g0 = run([sys.executable, VF / "tools" / "gen_lean_data.py", "--check"], VF.parent)
         g0b = run([sys.executable, VF / "tools" / "k3k3_census.py", "--check"], VF.parent)
+        g0c = run([sys.executable, VF / "generators" / "toric_bases.py", "--check"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
-        allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, **g, "G4_frozen": g4}
+        allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

@@ -4,9 +4,9 @@
 and the stop point: `VF_J0_REPORT.md`. The owner chose option (b) there; its screen was run the
 same day and is **not met** (`VF_J0B_REPORT.md`). The exclusion run (a) was then registered and
 run on the owner's "freeze and run": `campaigns/H1_exclusion_v1/RESULT.md`. The Lean layer (c) has
-20 gated theorems — the K3 lattice, Nikulin's 75 triples with their Hodge numbers, and the 56
-K3 × K3 flux rows — with the statements awaiting the owner's review: `VF_J1_J2_REPORT.md`,
-`VF_J3_REPORT.md`. The general loop register
+29 gated theorems — the K3 lattice, Nikulin's 75 triples with their Hodge numbers, the 56
+K3 × K3 flux rows, and 37 toric threefold bases with their vanishing orders — with the statements
+awaiting the owner's review: `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`. The general loop register
 (`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
 candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). The only
 registration in force is that of campaign H1-exclusion-v1; the loop at large is not registered.
@@ -52,6 +52,7 @@ Open. Each line has a working default, which one sentence from the owner overrul
 | VF-D7 | is family VF-E3 scored by Layer C | **no**: certificates only (see §3, last line) |
 
 | VF-D10 | After the screen of option (b): **"freeze and run"**, accepting three stated points (Layer T as drafted; gate VF-D INCONCLUSIVE for a rolling modulus; the result is an exclusion record). Campaign H1-exclusion-v1 is registered in `campaigns/H1_exclusion_v1/REGISTRATION.md`; addendum A11 of `audit/PRE_REGISTRATION.md` points to it. |
+| VF-D11 | On the fourth family: **"go for 1"** — build its generator as a formal-layer exercise only, with no real-data campaign (`VF_J4_REPORT.md`). Two earlier "continue" replies let the Lean milestones proceed; neither is recorded as a review of the frozen statements, which remain unreviewed. |
 
 ## 3. What "separate" means
 
@@ -98,7 +99,7 @@ prefix `VF-`.
 | VF-J1 | VF-E1 through F → T → C, one candidate — **Layer F half done** (`VF_J1_J2_REPORT.md`); T → C not run | every gate writes a journaled verdict |
 | VF-J2 | VF-E2: Lean reproduces the 75 Hodge and Euler numbers from a pinned table — **done at file level, statements awaiting the owner's review** | 75 of 75, plus a mirror-symmetry negative control |
 | VF-J3 | VF-E3: the 56 rows as Lean certificates — **done at file level** (`VF_J3_REPORT.md`), statements awaiting the owner's review | certificates for all rows; no score |
-| VF-J4 | VF-E4: generator, null calibration, injection–recovery, then real data | thresholds registered before the first real-data run |
+| VF-J4 | VF-E4: generator, null calibration, injection–recovery, then real data — **generator and formal certificates done for a first family of 37 bases** (`VF_J4_REPORT.md`), by the owner's choice as a formal-layer exercise only; no campaign | thresholds registered before the first real-data run |
 
 One step is not taken before the previous exit is met.
 

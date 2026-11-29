@@ -45,6 +45,11 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/K3K3Data.lean",
     "vacua_filter/lean/VacuaFilter/K3K3Statements.lean",
     "vacua_filter/tools/k3k3_census.py",
+    # Layer F, VF-J4 (2026-11-29)
+    "vacua_filter/lean/VacuaFilter/ToricDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricStatements.lean",
+    "vacua_filter/generators/toric_bases.py",
 ]
 
 
