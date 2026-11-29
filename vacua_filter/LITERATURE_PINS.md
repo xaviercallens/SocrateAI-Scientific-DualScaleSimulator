@@ -128,6 +128,13 @@ where the orders reach (4, 6). It reproduces the printed statement for 13 ≤ n 
 | Hodge relation | "χ(X) = 6(8 + h^{1,1} + h^{3,1} − h^{2,1}). (2.6)" | Klemm, Lian, Roan, Yau, arXiv:hep-th/9701023v2 | `078ddc08f929741a615c8341e14188104771fef05c3dcb94cfaf48c683f06ce2` | PDF 8 | [A] |
 | fourfolds over toric Fano bases, X₆ fibre: (c₁³)_B, χ, h¹¹, h³¹ | P³: 64, 23328, 2, 3878 · F₀⁽²⁾: 54, 19728, 3, 3277 · F₁⁽²⁾: 56, 20448, 3, 3397 · F₂⁽²⁾: 62, 22608, 3, 3757 · (P¹)³: 48, 17568, 4, 2916 · P¹ × F₁⁽¹⁾: 48, 17568, 4, 2916; "∫_B c₁c₂ = 24"; "h₂₁ = 0 for all fibre types and all bases" | same, Tab. 6.1 | same | printed 23 | [S] |
 
+**The whole table (VF-J4c), read on the page [S].** Its 18 rows, as (h₁₁ of the base, c₁³, χ of the
+X₆ fibration): (1, 64, 23328) · (2, 54, 19728) · (2, 56, 20448) · (2, 62, 22608) · (2, 54, 19728) ·
+(3, 48, 17568) · (3, 52, 19008) · (3, 44, 16128) · (3, 48, 17568) · (3, 50, 18288) · (3, 50, 18288) ·
+(3, 46, 16848) · (4, 42, 15408) · (4, 44, 16128) · (4, 40, 14688) · (4, 46, 16848) · (5, 36, 13248) ·
+(5, 36, 13248). The blow-up generator (`generators/toric_blowups.py`) finds 18 Fano fans carrying
+exactly these triples; the table was used only to compare.
+
 **Comparison with the oracle (tier B against tier L).** `generators/toric_intersections.py` computes
 c₁³ from the fan and finds c₁·c₂ = 24 on all 37 bases. For the six bases above it gives the same
 c₁³ and, through the formula, the same χ. The table was not used to build the oracle. F₀ × P¹ is

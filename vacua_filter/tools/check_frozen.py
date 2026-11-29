@@ -55,6 +55,11 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricInterData.lean",
     "vacua_filter/lean/VacuaFilter/ToricInterStatements.lean",
     "vacua_filter/generators/toric_intersections.py",
+    # Layer F, VF-J4c (2026-11-29)
+    "vacua_filter/lean/VacuaFilter/ToricFanoDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricFanoData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricFanoStatements.lean",
+    "vacua_filter/generators/toric_blowups.py",
 ]
 
 

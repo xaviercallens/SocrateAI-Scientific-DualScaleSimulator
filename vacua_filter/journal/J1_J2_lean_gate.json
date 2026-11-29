@@ -5,14 +5,15 @@
    "G0_k3k3_data_generated": 0,
    "G0_toric_data_generated": 0,
    "G0_toric_intersections_generated": 0,
+   "G0_toric_fano_generated": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "\u2714 [18/19] Built VacuaFilter (411ms)\nBuild completed successfully (19 jobs).",
-  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n36 theorems audited, 0 failing",
-  "theorems_audited": 36,
+  "G1_tail": "\u2714 [22/23] Built VacuaFilter (570ms)\nBuild completed successfully (23 jobs).",
+  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n45 theorems audited, 0 failing",
+  "theorems_audited": 45,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -38,13 +39,19 @@
    "tampered_intersection_number": 1,
    "c1c2_required_to_be_25": 1,
    "published_euler_number_altered": 1,
-   "published_hodge_number_altered": 1
+   "published_hodge_number_altered": 1,
+   "false_statement_19_fano": 1,
+   "published_fano_entry_altered": 1,
+   "false_statement_8_fano_in_first_family": 1,
+   "fano_test_weakened_to_nef": 1
   },
   "as_designed": true,
   "run_now": [
-   "published_euler_number_altered",
-   "published_hodge_number_altered"
+   "false_statement_19_fano",
+   "false_statement_8_fano_in_first_family",
+   "fano_test_weakened_to_nef",
+   "published_fano_entry_altered"
   ],
-  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n37 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.toric_admitted_count  []\nOK      VacuaFilter.toric_labels  []\n\n46 theorems audited, 1 failing"
  }
 }

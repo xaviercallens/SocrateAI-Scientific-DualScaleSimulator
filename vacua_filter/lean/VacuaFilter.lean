@@ -14,3 +14,7 @@ import VacuaFilter.ToricInterDefs
 import VacuaFilter.ToricInterData
 import VacuaFilter.ToricInterStatements
 import VacuaFilter.ToricInterProofs
+import VacuaFilter.ToricFanoDefs
+import VacuaFilter.ToricFanoData
+import VacuaFilter.ToricFanoStatements
+import VacuaFilter.ToricFanoProofs

@@ -82,6 +82,11 @@ def main():
             "c1c2_required_to_be_25": ("ToricInterDefs.lean", "if i < j then t.k i j k else 0) == 24)", "if i < j then t.k i j k else 0) == 25)"),
             "published_euler_number_altered": ("ToricInterStatements.lean", "(2, 54, 19728, 3, 3277)", "(2, 54, 19729, 3, 3277)"),
             "published_hodge_number_altered": ("ToricInterStatements.lean", "(4, 62, 22608, 3, 3757)", "(4, 62, 22608, 3, 3758)"),
+            "false_statement_19_fano": ("ToricFanoStatements.lean", "toricFano.length = 18 ∧", "toricFano.length = 19 ∧"),
+            "published_fano_entry_altered": ("ToricFanoStatements.lean", "(3, 52, 19008)", "(3, 52, 19009)"),
+            "false_statement_8_fano_in_first_family": ("ToricFanoStatements.lean", "(toricBases.filter Base.fano).length = 7",
+                                                       "(toricBases.filter Base.fano).length = 8"),
+            "fano_test_weakened_to_nef": ("ToricFanoDefs.lean", "decide (dot u (b.ray i) ≤ 0))", "decide (dot u (b.ray i) ≤ 1))"),
         }
         if "--only" in sys.argv:                                   # run a named subset; earlier results are kept in the journal
             wanted = sys.argv[sys.argv.index("--only") + 1].split(",")
@@ -110,10 +115,11 @@ def main():
         g0b = run([sys.executable, VF / "tools" / "k3k3_census.py", "--check"], VF.parent)
         g0c = run([sys.executable, VF / "generators" / "toric_bases.py", "--check"], VF.parent)
         g0d = run([sys.executable, VF / "generators" / "toric_intersections.py", "--check"], VF.parent)
+        g0e = run([sys.executable, VF / "generators" / "toric_blowups.py", "--check"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
         allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
-                "G0_toric_intersections_generated": g0d, **g, "G4_frozen": g4}
+                "G0_toric_intersections_generated": g0d, "G0_toric_fano_generated": g0e, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

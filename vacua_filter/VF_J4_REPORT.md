@@ -139,10 +139,49 @@ each failing to build, plus the `sorry` control.
 - **The other 28 bases.** No Euler number is given where the model is not smooth: the formula
   "does not hold" there, in its authors' words.
 
-## 7. Reproduce
+## 7. Third step (VF-J4c): a generator that produces bases, and the 18 Fano threefolds
+
+Done after a further "Continue" from the owner. Still formal layer only.
+
+**The generator** (`generators/toric_blowups.py`) no longer takes a hand-written list. It starts from
+projective bundles with small twists and closes them under toric blow-ups of points and of curves,
+identifying fans up to lattice isomorphism by a canonical form. Up to 8 rays it produces **4 639
+fans**: 1, 8, 44, 359 and 4 227 with 4, 5, 6, 7 and 8 rays.
+
+**Benchmark.** Among them the Fano test selects **18**. The classification of smooth toric Fano
+threefolds has 18 members, and Klemm–Lian–Roan–Yau print, for each, the Picard number, c₁³ and the
+Euler number of the Weierstrass fourfold (Tab. 6.1, read on the page). **The generated 18 carry
+exactly the 18 printed triples.** The table was used only to compare. Earlier steps had covered
+six of these rows; this covers all of them, and it also tests the blow-up moves and the
+isomorphism test, since a wrong count or a wrong c₁³ on any of the twelve new rows would show.
+
+**Nine more Lean theorems** (`lean/VacuaFilter/ToricFano{Defs,Data,Statements,Proofs}.lean`): 18 fans
+are listed; each passes the fan checks and has a certificate for every stratum; none has forced
+orders (≥1, ≥2); `reflexive_certified` — each passes the Fano test, so its ray polytope is reflexive
+with the cones as facets; each table of intersection numbers satisfies its relations; in order, the
+(Picard number, c₁³, Euler number by the formula) are the 18 printed triples; the 18 are pairwise
+non-isomorphic, separated by six numbering-independent invariants; and of the 37 bases of the first
+family only 7 pass the Fano test, so the test can fail.
+
+**Gates.** Five data files regenerate identically. `lake build`: 0 (23 jobs). No `sorry`: 0. Axiom
+audit: 0 — **45 theorems audited, 0 failing**. Lock: 0. Four new negative controls seen red: "18" →
+"19"; one printed triple altered; "7" → "8"; the Fano test weakened from "≤ 0" to "≤ 1". Twenty
+mutations in all across the layer, each failing to build, plus the `sorry` control.
+
+**What this third step does not certify.**
+- **That there are only 18.** That is the classification theorem. Lean certifies the list it is given;
+  that the generator finds 18 and no more is a Python result.
+- **The generator itself**: the closure under blow-ups, the seed list and the isomorphism test are
+  Python. They are validated by the benchmark, not proved.
+- **The other 4 621 fans.** Only the 18 Fano ones were analysed and certified. The rest are generated
+  and counted, nothing more.
+- **The Fano test as a geometric statement**, the Euler formula and its smoothness hypothesis: as before.
+
+## 8. Reproduce
 
     python3 vacua_filter/generators/toric_bases.py
     python3 vacua_filter/generators/toric_intersections.py
+    python3 vacua_filter/generators/toric_blowups.py --max-rays 8
     python3 vacua_filter/tools/lean_gate.py
     python3 vacua_filter/tools/lean_gate.py --negative-control
 
