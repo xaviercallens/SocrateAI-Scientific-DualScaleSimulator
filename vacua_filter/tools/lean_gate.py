@@ -1,0 +1,109 @@
+"""Proof gate for the vacua filter's Lean package (vacua_filter/lean), after the owner's
+lean-proof-gate skill. Runs the gates, reads each exit code itself, never through a pipe.
+
+    python3 vacua_filter/tools/lean_gate.py                       G0-G4 on the package
+    python3 vacua_filter/tools/lean_gate.py --negative-control    the same gates on a temporary copy with a
+                                                                  `sorry` added: G1 must pass, G2 and G3 must fail
+
+  G0  Data.lean is what tools/gen_lean_data.py generates
+  G1  lake build VacuaFilter                 (a sorry does NOT fail this gate)
+  G2  LeanMaster tools/sorry_grep.py         no sorry / admit / native_decide in the sources
+  G3  LeanMaster tools/axiom_audit.py        every theorem depends on the three standard axioms only
+  G4  tools/check_frozen.py                  the frozen statements, definitions and data are unchanged
+
+LeanMaster's tools are used read-only, with LEAN_PROJECT_ROOT pointing at this package.
+Writes journal/J1_J2_lean_gate.json. The Lean build runs as a subprocess of this script.
+"""
+import json
+import os
+import pathlib
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+VF = pathlib.Path(__file__).resolve().parents[1]
+PKG = VF / "lean"
+LIB = "VacuaFilter"
+LM = pathlib.Path(os.environ.get("LEANMASTER_ROOT", pathlib.Path.home() / "SocrateAI-Scientific-Agora-LeanMaster"))
+
+
+def run(cmd, cwd, env=None):
+    p = subprocess.run([str(c) for c in cmd], cwd=cwd, capture_output=True, text=True, env=env)
+    return p.returncode, (p.stdout + p.stderr).strip()
+
+
+def gates(pkg):
+    env = {**os.environ, "LEAN_PROJECT_ROOT": str(pkg)}
+    out = {}
+    out["G1_build"] = run(["lake", "build", LIB], pkg)
+    out["G2_sorry_grep"] = run([sys.executable, LM / "tools" / "sorry_grep.py", LIB], pkg, env)
+    out["G3_axiom_audit"] = run([sys.executable, LM / "tools" / "axiom_audit.py", LIB], pkg, env)
+    return out
+
+
+def tail(text, n=6):
+    return "\n".join(text.splitlines()[-n:])
+
+
+def main():
+    if "--negative-control" in sys.argv:
+        with tempfile.TemporaryDirectory() as td:
+            pkg = pathlib.Path(td) / "lean"
+            shutil.copytree(PKG, pkg, ignore=shutil.ignore_patterns(".lake"))
+            proofs = pkg / LIB / "Proofs.lean"
+            proofs.write_text(proofs.read_text(encoding="utf-8").replace(
+                "end VacuaFilter", "theorem g3_negative_control : (0 : Nat) = 1 := by sorry\n\nend VacuaFilter"), encoding="utf-8")
+            g = gates(pkg)
+        codes = {k: v[0] for k, v in g.items()}
+        ok = codes["G1_build"] == 0 and codes["G2_sorry_grep"] == 1 and codes["G3_axiom_audit"] == 1
+        for k, (rc, text) in g.items():
+            print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))
+        print("NEGATIVE CONTROL 1 (a sorry):", "gates go red as designed (G1 0, G2 1, G3 1)" if ok else "BROKEN", codes)
+        # a false statement and a tampered datum must not build at all
+        mutations = {
+            "false_statement_76_triples": ("Statements.lean", "table.length = 75", "table.length = 76"),
+            "false_statement_signature_4_18": ("Statements.lean", "(0 < x)).length = 3", "(0 < x)).length = 4"),
+            "tampered_inverse_entry": ("Data.lean", "def k3Inverse : Mat :=\n  [[0, 1,", "def k3Inverse : Mat :=\n  [[0, 2,"),
+        }
+        builds = {}
+        for name, (fname, old, new) in mutations.items():
+            with tempfile.TemporaryDirectory() as td:
+                pkg = pathlib.Path(td) / "lean"
+                shutil.copytree(PKG, pkg, ignore=shutil.ignore_patterns(".lake"))
+                f = pkg / LIB / fname
+                text = f.read_text(encoding="utf-8")
+                assert text.count(old) == 1, (name, text.count(old))
+                f.write_text(text.replace(old, new), encoding="utf-8")
+                rc, log = run(["lake", "build", LIB], pkg)
+            builds[name] = rc
+            print(f"NEGATIVE CONTROL 2 ({name}): build exit {rc}", "(fails as designed)" if rc != 0 else "BROKEN: it built")
+        ok = ok and all(rc != 0 for rc in builds.values())
+        result = {"negative_control": {"sorry_exit_codes": codes, "mutation_build_exit_codes": builds, "as_designed": ok,
+                                       "G3_tail": tail(g["G3_axiom_audit"][1], 4)}}
+        rc_all = 0 if ok else 1
+    else:
+        g0 = run([sys.executable, VF / "tools" / "gen_lean_data.py", "--check"], VF.parent)
+        g = gates(PKG)
+        g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
+        allg = {"G0_data_generated": g0, **g, "G4_frozen": g4}
+        codes = {k: v[0] for k, v in allg.items()}
+        for k, (rc, text) in allg.items():
+            print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))
+        audited = re.search(r"(\d+)\s+theorems? audited", allg["G3_axiom_audit"][1])
+        toolchain = (PKG / "lean-toolchain").read_text().strip()
+        result = {"gates": {"exit_codes": codes, "G1_tail": tail(allg["G1_build"][1], 2), "G3_tail": tail(allg["G3_axiom_audit"][1], 4),
+                            "theorems_audited": int(audited.group(1)) if audited else None, "toolchain": toolchain,
+                            "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"}}
+        rc_all = 0 if all(c == 0 for c in codes.values()) else 1
+        print("GATES:", "all exit 0" if rc_all == 0 else "NOT all green", codes)
+    path = VF / "journal" / "J1_J2_lean_gate.json"
+    old = json.loads(path.read_text()) if path.exists() else {}
+    old.update(result)
+    path.write_text(json.dumps(old, indent=1) + "\n")
+    return rc_all
+
+
+if __name__ == "__main__":
+    sys.exit(main())

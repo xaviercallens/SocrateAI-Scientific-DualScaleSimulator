@@ -82,14 +82,16 @@ lean = VF / "lean"
 present = all((lean / f).exists() for f in ("lakefile.lean", "lean-toolchain", "VacuaFilter.lean", "VacuaFilter/Statements.lean"))
 same_tc = (lean / "lean-toolchain").read_text().strip() == (ROOT / "lean-toolchain").read_text().strip()
 src = (lean / "VacuaFilter" / "Statements.lean").read_text()
-no_decl = not any(src.count(k) for k in ("theorem ", "lemma ", "axiom ", "sorry", "def "))
+import re                                        # noqa: E402
+code = re.sub(r"/-.*?-/", "", src, flags=re.S)   # comments and docstrings removed
+no_decl = not any(re.search(rf"\b{k}\b", code) for k in ("theorem", "lemma", "axiom", "sorry", "admit", "native_decide"))
 root_lake = (ROOT / "lakefile.lean").read_text()
-check("J0.9 package files present, toolchain equal to the root's, no declaration yet, root lakefile does not mention it",
+check("J0.9 package files present, toolchain equal to the root's, the statements file holds propositions only "
+      "(no theorem, lemma, axiom or sorry), root lakefile does not mention the package",
       present and same_tc and no_decl and "vacua_filter" not in root_lake and "VacuaFilter" not in root_lake,
-      {"present": present, "toolchain_equal": same_tc, "no_declaration": no_decl})
-OUT["note"] = ("J0.9: the package was NOT built. The `lake` command is refused by the permission mode of the session "
-               "that wrote it; build with `lake build` from vacua_filter/lean/. The statement lock is the "
-               "FROZEN.json hash of Statements.lean, exercised above.")
+      {"present": present, "toolchain_equal": same_tc, "propositions_only": no_decl})
+OUT["note"] = ("The package is built and gated by tools/lean_gate.py (journal/J1_J2_lean_gate.json). The statement "
+               "lock is the FROZEN.json hash of Statements.lean, Defs.lean and Data.lean, exercised above.")
 
 ok_all = all(c["passed"] for c in OUT["checks"]) and all(c["failed_as_designed"] for c in OUT["controls"])
 OUT["verdict"] = "PASS" if ok_all else "FAIL"

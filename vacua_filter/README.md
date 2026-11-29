@@ -3,8 +3,10 @@
 **Status: VF-J0 was run on 2026-11-29, on the owner's "Go". The register is NOT frozen.** Results
 and the stop point: `VF_J0_REPORT.md`. The owner chose option (b) there; its screen was run the
 same day and is **not met** (`VF_J0B_REPORT.md`). The exclusion run (a) was then registered and
-run on the owner's "freeze and run": `campaigns/H1_exclusion_v1/RESULT.md`. The Lean layer (c) is
-still empty. The general loop register (`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
+run on the owner's "freeze and run": `campaigns/H1_exclusion_v1/RESULT.md`. The Lean layer (c) has
+its first 13 theorems — the K3 lattice and Nikulin's 75 triples with their Hodge numbers — gated,
+with the statements awaiting the owner's review: `VF_J1_J2_REPORT.md`. The general loop register
+(`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
 candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). The only
 registration in force is that of campaign H1-exclusion-v1; the loop at large is not registered.
 
@@ -92,8 +94,8 @@ prefix `VF-`.
 | id | content | exit |
 |---|---|---|
 | VF-J0 | prerequisites and freeze (`VF_J0_WORK_PACKAGE.md`) — **run, exit not met: the freeze is pending** (`VF_J0_REPORT.md`) | register frozen; every control fails on purpose once |
-| VF-J1 | VF-E1 through F → T → C, one candidate | every gate writes a journaled verdict |
-| VF-J2 | VF-E2: Lean reproduces the 75 Hodge and Euler numbers from a pinned table | 75 of 75, plus a mirror-symmetry negative control |
+| VF-J1 | VF-E1 through F → T → C, one candidate — **Layer F half done** (`VF_J1_J2_REPORT.md`); T → C not run | every gate writes a journaled verdict |
+| VF-J2 | VF-E2: Lean reproduces the 75 Hodge and Euler numbers from a pinned table — **done at file level, statements awaiting the owner's review** | 75 of 75, plus a mirror-symmetry negative control |
 | VF-J3 | VF-E3: the 56 rows as Lean certificates | certificates for all rows; no score |
 | VF-J4 | VF-E4: generator, null calibration, injection–recovery, then real data | thresholds registered before the first real-data run |
 

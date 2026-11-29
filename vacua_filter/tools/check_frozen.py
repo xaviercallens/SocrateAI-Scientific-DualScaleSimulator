@@ -36,6 +36,10 @@ FILES = [
     "vacua_filter/campaigns/H1_exclusion_v1/candidates.json",
     "vacua_filter/campaigns/H1_exclusion_v1/build_candidates.py",
     "vacua_filter/campaigns/H1_exclusion_v1/run.py",
+    # Layer F, VF-J1 and VF-J2 (2026-11-29): the statements rest on these two files
+    "vacua_filter/lean/VacuaFilter/Defs.lean",
+    "vacua_filter/lean/VacuaFilter/Data.lean",
+    "vacua_filter/tools/gen_lean_data.py",
 ]
 
 

@@ -4,7 +4,7 @@
    "name": "J0.8 the frozen layer matches FROZEN.json",
    "passed": true,
    "detail": {
-    "files": 12,
+    "files": 22,
     "not_ok": []
    }
   },
@@ -36,12 +36,12 @@
    ]
   },
   {
-   "name": "J0.9 package files present, toolchain equal to the root's, no declaration yet, root lakefile does not mention it",
+   "name": "J0.9 package files present, toolchain equal to the root's, the statements file holds propositions only (no theorem, lemma, axiom or sorry), root lakefile does not mention the package",
    "passed": true,
    "detail": {
     "present": true,
     "toolchain_equal": true,
-    "no_declaration": true
+    "propositions_only": true
    }
   }
  ],
@@ -149,6 +149,6 @@
    }
   }
  ],
- "note": "J0.9: the package was NOT built. The `lake` command is refused by the permission mode of the session that wrote it; build with `lake build` from vacua_filter/lean/. The statement lock is the FROZEN.json hash of Statements.lean, exercised above.",
+ "note": "The package is built and gated by tools/lean_gate.py (journal/J1_J2_lean_gate.json). The statement lock is the FROZEN.json hash of Statements.lean, Defs.lean and Data.lean, exercised above.",
  "verdict": "PASS"
 }
