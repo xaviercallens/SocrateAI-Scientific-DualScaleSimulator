@@ -73,6 +73,17 @@ FILES = [
     # Layer F, VF-J4e completion (2026-11-30)
     "vacua_filter/lean/VacuaFilter/ToricTight8Data.lean",
     "vacua_filter/lean/VacuaFilter/ToricTight8Statements.lean",
+    # Layer F, VF-J4f (2026-11-30): the 7- and 8-ray fans certified by the first oracle
+    "vacua_filter/lean/VacuaFilter/ToricRayDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay7Data.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay7Statements.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay8Data.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay8Statements.lean",
+    "vacua_filter/generators/toric_rays.py",
+    # Layer F, VF-J5 (2026-11-30): the flux layer
+    "vacua_filter/lean/VacuaFilter/ToricFluxDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricFluxStatements.lean",
+    "vacua_filter/generators/toric_flux.py",
 ]
 
 

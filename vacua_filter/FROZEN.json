@@ -10,7 +10,7 @@
   "vacua_filter/calib/identifiability.py": "f43e99e476576d107fcd7e8c60316fd2b638a0eedae130ea29ba76d77d85bc6a",
   "vacua_filter/data/MANIFEST.json": "86e40bbb55da24db5d4757c298a487da0d46601a313e08850d75f48522a1c7d0",
   "vacua_filter/lean/VacuaFilter/Statements.lean": "f29c6671dc5191360aa1deeccd99519b428d00138fbf0f81bb6d2e9f1f2acae3",
-  "vacua_filter/tools/check_frozen.py": "dc20a5f7ed715c142ae5720f3fac240b301b1bc8a3eb4fa8c9fdb93e13c01d25",
+  "vacua_filter/tools/check_frozen.py": "43f530f243caeb6de9c9474c971099bd34e446799429d454d2d41fcf32ead360",
   "vacua_filter/tools/write_scope_hook.py": "77fedf9501da760f5d483bd4e201b70d234331d80157fcd3ab830886c16e33da",
   "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9",
   "vacua_filter/translate/quintessence.py": "fa555e1247732c2099aae7f854bb7225c8d6e5691537ea4136afa81187ec534b",
@@ -48,6 +48,15 @@
   "vacua_filter/lean/VacuaFilter/ToricTightStatements.lean": "e56e12b40d9b0ea6522980fbb883d136e64ac0d90ce34ac15c2a02362fa6148d",
   "vacua_filter/generators/toric_tight.py": "2044793a0348003cc801cf43954201fe7af13bdcb9e49fa25979c82e690ec0a8",
   "vacua_filter/lean/VacuaFilter/ToricTight8Data.lean": "e069def40cf06db838385d9f486af4fd0bf0312f0d4efa07a4b34b0d571d999c",
-  "vacua_filter/lean/VacuaFilter/ToricTight8Statements.lean": "3a1a8bf18139fcb3106c1404cb4c76799630935467d1a11af1a38b5b422dfab4"
+  "vacua_filter/lean/VacuaFilter/ToricTight8Statements.lean": "3a1a8bf18139fcb3106c1404cb4c76799630935467d1a11af1a38b5b422dfab4",
+  "vacua_filter/lean/VacuaFilter/ToricRayDefs.lean": "8780e8bc67ca58b64c4d6a4fa7abcead2c68e000448a99e40cb4c524517b910c",
+  "vacua_filter/lean/VacuaFilter/ToricRay7Data.lean": "5b5142f351ea07cdcb66cb756b707bb20310abee67f1972e5cdc263a6ca07ba3",
+  "vacua_filter/lean/VacuaFilter/ToricRay7Statements.lean": "4b3d109072e9e0eadb40372bc6f18ccfaae1da89a9b2da2a8aaa697b1fa3459b",
+  "vacua_filter/lean/VacuaFilter/ToricRay8Data.lean": "934d623046bb06125cd34f2fffbb6974cae161fd9930be18223ab1693a318a75",
+  "vacua_filter/lean/VacuaFilter/ToricRay8Statements.lean": "25cdefead2bae3f42a43cc1c3ad7f98c57a7236dc84ea40fda45387c64cf5129",
+  "vacua_filter/generators/toric_rays.py": "c649d4aee9fc91ed73878af57ac25ceedc9e90ae3bfdb8b48fac408a22d9bda5",
+  "vacua_filter/lean/VacuaFilter/ToricFluxDefs.lean": "04ac1f15af9efdda90402e57c36ef6c61bac8010a28857073a0a7e91be34cb9f",
+  "vacua_filter/lean/VacuaFilter/ToricFluxStatements.lean": "6ed5eeb403f188a9e66db0e84fccf35fa79b67a131b718620cdd64ca224b53c4",
+  "vacua_filter/generators/toric_flux.py": "8925d68f81f29be4a41202512f9c1a2466d74248248457a34e207457c2e462ce"
  }
 }

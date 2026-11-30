@@ -51,7 +51,7 @@ def main():
     if "--negative-control" in sys.argv:
         with tempfile.TemporaryDirectory() as td:
             pkg = pathlib.Path(td) / "lean"
-            shutil.copytree(PKG, pkg, ignore=shutil.ignore_patterns(".lake"))
+            shutil.copytree(PKG, pkg, ignore=None if "--reuse-cache" in sys.argv else shutil.ignore_patterns(".lake"))
             proofs = pkg / LIB / "Proofs.lean"
             proofs.write_text(proofs.read_text(encoding="utf-8").replace(
                 "end VacuaFilter", "theorem g3_negative_control : (0 : Nat) = 1 := by sorry\n\nend VacuaFilter"), encoding="utf-8")
@@ -101,6 +101,14 @@ def main():
             "false_statement_345_tight8_admitted": ("ToricTight8Statements.lean", "x.core.admitted).length = 344", "x.core.admitted).length = 345"),
             "tampered_cut_bound_in_8ray_data": ("ToricTight8Data.lean", "]⟩,\n   [⟨[-8, -2, -1], -2, 15, [8, 0, 0, 0, 0, 1, 2, 0]⟩",
                                                 "]⟩,\n   [⟨[-8, -2, -1], -1, 15, [8, 0, 0, 0, 0, 1, 2, 0]⟩"),
+            "false_statement_342_ray7_fans": ("ToricRay7Statements.lean", "toricRay7.length = 341 ∧", "toricRay7.length = 342 ∧"),
+            "false_statement_ray8_admitted_2199": ("ToricRay8Statements.lean", "b.admitted).length = 2198", "b.admitted).length = 2199"),
+            "verdict_check_inverted": ("ToricRayDefs.lean", "(b.admitted == b.minimal)", "(b.admitted != b.minimal)"),
+            "tampered_witness_in_ray7_data": ("ToricRay7Data.lean", "def toricRay7_0 : List Base :=\n  [⟨\"ray7_0\", [[",
+                                              "def toricRay7_0 : List Base :=\n  [⟨\"ray7_0\", [[9, "),
+            "false_flux_c2_squared_constant": ("ToricFluxStatements.lean", "576 + 120 * c = 480", "576 + 121 * c = 480"),
+            "false_flux_p3_charge": ("ToricFluxStatements.lean", "tadpoleSVW 64 = 972", "tadpoleSVW 64 = 973"),
+            "parity_check_inverted": ("ToricFluxDefs.lean", ") % 2 == 0", ") % 2 == 1"),
             "tampered_cut_bound_in_data": ("ToricTightData.lean", "\n   [⟨[-2, -2, 1], -1, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,",
                                            "\n   [⟨[-2, -2, 1], 0, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,"),
         }
@@ -111,7 +119,7 @@ def main():
         for name, (fname, old, new) in mutations.items():
             with tempfile.TemporaryDirectory() as td:
                 pkg = pathlib.Path(td) / "lean"
-                shutil.copytree(PKG, pkg, ignore=shutil.ignore_patterns(".lake"))
+                shutil.copytree(PKG, pkg, ignore=None if "--reuse-cache" in sys.argv else shutil.ignore_patterns(".lake"))
                 f = pkg / LIB / fname
                 text = f.read_text(encoding="utf-8")
                 assert text.count(old) == 1, (name, text.count(old))
@@ -135,11 +143,14 @@ def main():
         g0f = run([sys.executable, VF / "generators" / "toric_survey.py", "--max-rays", "6", "--check-lean"], VF.parent)
         g0g = run([sys.executable, VF / "generators" / "toric_tight.py", "--check-lean"], VF.parent)
         g0h = run([sys.executable, VF / "generators" / "toric_tight.py", "--check-lean8", "--workers", "4"], VF.parent)
+        g0i = run([sys.executable, VF / "generators" / "toric_rays.py", "--check-lean", "--workers", "4"], VF.parent)
+        g0j = run([sys.executable, VF / "generators" / "toric_flux.py"], VF.parent)
+        g0k = run([sys.executable, VF / "generators" / "toric_flux.py", "--selftest"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
         allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
                 "G0_toric_intersections_generated": g0d, "G0_toric_fano_generated": g0e, "G0_toric_small_generated": g0f,
-                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, **g, "G4_frozen": g4}
+                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, "G0_toric_rays_generated": g0i, "G0_flux_checks": g0j, "G0_flux_selftest": g0k, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

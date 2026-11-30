@@ -4,13 +4,13 @@
 and the stop point: `VF_J0_REPORT.md`. The owner chose option (b) there; its screen was run the
 same day and is **not met** (`VF_J0B_REPORT.md`). The exclusion run (a) was then registered and
 run on the owner's "freeze and run": `campaigns/H1_exclusion_v1/RESULT.md`. The Lean layer (c) has
-73 gated theorems — the K3 lattice, Nikulin's 75 triples with their Hodge numbers, the 56
+135 gated theorems — the K3 lattice, Nikulin's 75 triples with their Hodge numbers, the 56
 K3 × K3 flux rows, 37 toric threefold bases with their vanishing orders, intersection numbers
 and (where the formula applies) Euler numbers, the 18 smooth toric Fano threefolds found by the
 blow-up generator, matching the published table, every generated fan with at most 6 rays, and
-682 seven- and eight-ray fans whose lower bounds need cutting-plane proofs —
+all 4 639 generated toric fans (up to 8 rays), the 682 whose lower bounds need cutting-plane proofs among them, and the first flux layer for smooth Weierstrass fourfolds —
 with the statements
-reviewed by the owner on 2026-11-30 (VF-D12): `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`. The general loop register
+reviewed by the owner on 2026-11-30 (VF-D12): `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`, `VF_J5_REPORT.md` (flux). The statements added after VF-D12 (VF-J4f, VF-J5) are new and not covered by that review. The general loop register
 (`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
 candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). The only
 registration in force is that of campaign H1-exclusion-v1; the loop at large is not registered.
@@ -58,6 +58,7 @@ Open. Each line has a working default, which one sentence from the owner overrul
 | VF-D10 | After the screen of option (b): **"freeze and run"**, accepting three stated points (Layer T as drafted; gate VF-D INCONCLUSIVE for a rolling modulus; the result is an exclusion record). Campaign H1-exclusion-v1 is registered in `campaigns/H1_exclusion_v1/REGISTRATION.md`; addendum A11 of `audit/PRE_REGISTRATION.md` points to it. |
 | VF-D11 | On the fourth family: **"go for 1"** — build its generator as a formal-layer exercise only, with no real-data campaign (`VF_J4_REPORT.md`). Two earlier "continue" replies let the Lean milestones proceed; neither is recorded as a review of the frozen statements (superseded by VF-D12). |
 | VF-D12 | **Review of the frozen Lean statements, by the owner, 2026-11-30.** The owner's sentence, as typed: "publie et continue je considere l enonce comme revue de mon cote". Read as: the frozen statements of the Lean layer, as they stand under the lock (`FROZEN.json`; main at `2bcfd5d`), are reviewed by the owner and accepted. The statements files carry a header "Status 2026-11-29 ... Not yet reviewed by the owner": that is their status at writing; they are left unedited because they are under the lock, and this line supersedes it. **What the review does not change:** the proofs remain checked by the Lean kernel and by this session's gates only (producer = verifier for the Python generators and certificates; no second party re-derived them); the rules and literature inputs the statements rest on stay tier L; every output of the programme stays tier X until its loop-level calibration has passed and tier C afterwards; the general loop register is still a draft. |
+| VF-D13 | On the next steps, 2026-11-30, as typed: "va y flux et certification". Executed as: every generated fan in Lean (VF-J4f, `VF_J4_REPORT.md` §10) and the flux layer for smooth Weierstrass fourfolds (VF-J5, `VF_J5_REPORT.md`): quantization is integral, a vertical flux that satisfies the Lorentz conditions adds nothing to the tadpole, and the D3 charge is 12 + 15 c₁³. **The statements of these two steps are new and not covered by VF-D12.** Fluxes at special complex structure, resolved models with gauge algebra and torsion are not treated. |
 
 ## 3. What "separate" means
 
