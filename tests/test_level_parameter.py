@@ -4,8 +4,9 @@ Test Suite for Level Parameter and Potential Selection
 Implements specs/LEANFLOW_ARCHITECTURE.md L5 precondition and audit/K3_SELECTION.md section 6.
 
 Tests:
-(a) DEFAULT BYTE-IDENTITY: with defaults, run_quintessence_simulation(t_max=20, num_points=100)
-    equals the pre-change output to 1e-12 on every array
+(a) DEFAULT IDENTITY: with defaults, run_quintessence_simulation(t_max=20, num_points=100)
+    equals the pre-change output on every array, to a tolerance set by the integrator's own
+    (REF_RTOL, REF_ATOL below), not to machine precision
 (b) LEVEL SENSITIVITY, modular_log: different levels must give observably different forces
 (c) LEVEL INSENSITIVITY, double_well: double_well level reaches only the constant term
 (d) NEGATIVE CONTROL: invalid potential names raise ValueError
@@ -23,6 +24,17 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")
 import workshopcosmo as wc
 
 
+# The fixture was produced on one machine. run_quintessence_simulation integrates with Radau at
+# rtol=1e-8, atol=1e-10, so another machine (BLAS, libm, FMA, scipy build) can legitimately differ from
+# it by amounts of the order of the integrator's tolerance: the CI runners differed by 1.9e-10 on `a`,
+# against a former limit of 1e-12 that was tighter than the solver itself (the test passed or failed
+# on the same code depending on the runner). The limit is now ten times the solver's tolerances. A real
+# change of the physics (a coefficient, a potential, an initial condition) moves the arrays far
+# beyond it, and test_reference_tolerance_is_not_vacuous checks that a 1e-6 relative shift is caught.
+REF_RTOL = 1e-7
+REF_ATOL = 1e-9
+
+
 class TestLevelParameter:
     """Tests for level parameter in compute_potential and run_quintessence_simulation."""
 
@@ -33,7 +45,8 @@ class TestLevelParameter:
     def test_default_byte_identity(self):
         """
         Test (a): With defaults, run_quintessence_simulation(t_max=20, num_points=100)
-        equals the pre-change output to 1e-12 on every array.
+        equals the pre-change output on every array, to the tolerance REF_RTOL/REF_ATOL
+        (see the comment above the class: the former 1e-12 was tighter than the integrator).
 
         This test computes a reference from a fresh checkout of the code, then verifies
         byte-level identity with the current implementation when using all defaults.
@@ -71,9 +84,21 @@ class TestLevelParameter:
                 f"Shape mismatch for {key}: current {current_arr.shape} vs ref {ref_arr.shape}"
             )
             max_diff = np.max(np.abs(current_arr - ref_arr))
-            assert max_diff < 1e-12, (
-                f"Array {key} differs from reference: max diff = {max_diff:.2e}"
+            assert np.allclose(current_arr, ref_arr, rtol=REF_RTOL, atol=REF_ATOL), (
+                f"Array {key} differs from reference: max diff = {max_diff:.2e} "
+                f"(allowed: rtol={REF_RTOL:g}, atol={REF_ATOL:g})"
             )
+
+    def test_reference_tolerance_is_not_vacuous(self):
+        """Negative control for the tolerance of the test above: a relative shift of 1e-6 on any
+        non-trivial array of the reference is rejected, while platform-level drift (1.9e-10) is accepted."""
+        ref_path = os.path.join(os.path.dirname(__file__), "fixtures", "quintessence_ref_t20.json")
+        with open(ref_path) as f:
+            ref_res = json.load(f)
+        ref = np.array(ref_res["a"])
+        assert np.max(np.abs(ref)) > 1e-3, "reference array is degenerate"
+        assert not np.allclose(ref * (1 + 1e-6), ref, rtol=REF_RTOL, atol=REF_ATOL)
+        assert np.allclose(ref + 1.9e-10, ref, rtol=REF_RTOL, atol=REF_ATOL)
 
     def test_potential_parameter_accepted(self):
         """Verify compute_potential accepts potential parameter."""
