@@ -9,14 +9,17 @@
    "G0_toric_small_generated": 0,
    "G0_toric_tight_generated": 0,
    "G0_toric_tight8_generated": 0,
+   "G0_toric_rays_generated": 0,
+   "G0_flux_checks": 0,
+   "G0_flux_selftest": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "\u2714 [41/42] Built VacuaFilter (453ms)\nBuild completed successfully (42 jobs).",
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n73 theorems audited, 0 failing",
-  "theorems_audited": 73,
+  "G1_tail": "\u2714 [99/100] Built VacuaFilter (523ms)\nBuild completed successfully (100 jobs).",
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n135 theorems audited, 0 failing",
+  "theorems_audited": 135,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -60,14 +63,25 @@
    "tampered_cut_bound_in_data": 1,
    "false_statement_665_tight8_fans": 1,
    "false_statement_345_tight8_admitted": 1,
-   "tampered_cut_bound_in_8ray_data": 1
+   "tampered_cut_bound_in_8ray_data": 1,
+   "false_statement_342_ray7_fans": 1,
+   "false_statement_ray8_admitted_2199": 1,
+   "verdict_check_inverted": 1,
+   "tampered_witness_in_ray7_data": 1,
+   "false_flux_c2_squared_constant": 1,
+   "false_flux_p3_charge": 1,
+   "parity_check_inverted": 1
   },
   "as_designed": true,
   "run_now": [
-   "false_statement_345_tight8_admitted",
-   "false_statement_665_tight8_fans",
-   "tampered_cut_bound_in_8ray_data"
+   "false_flux_c2_squared_constant",
+   "false_flux_p3_charge",
+   "false_statement_342_ray7_fans",
+   "false_statement_ray8_admitted_2199",
+   "parity_check_inverted",
+   "tampered_witness_in_ray7_data",
+   "verdict_check_inverted"
   ],
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n74 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n136 theorems audited, 1 failing"
  }
 }

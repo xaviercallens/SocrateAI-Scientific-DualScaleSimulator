@@ -298,7 +298,20 @@ other, and assembled with `List.forall_mem_append`. Gates: eight data files rege
   many rays.
 - The regularity is observed on 4 639 fans and proved in Lean on 108 only.
 
-## 10. Reproduce
+## 10. Sixth step (VF-J4f): every generated fan in Lean
+
+On the owner's "va y flux et certification" (2026-11-30). The 341 seven-ray and 3 563 eight-ray fans that the first oracle certified now have Lean data and
+proofs too, so **Lean covers all 4 639 generated fans**: 53 with at most 6 rays (VF-J4d), 359 with 7 rays (18 by cuts, 341 by the first oracle's single bounds),
+4 227 with 8 rays (664 by cuts, 3 563 by single bounds). `ToricRayDefs`, `ToricRay{7,8}{Data,Statements,Proofs}` and `ToricRay{7,8}ProofsG*` (generator `generators/toric_rays.py`).
+Per size, four theorems: the count; every fan, stratum certificate, leading-coefficient examination and verdict checks (`Base.rayOK`); the admitted count (273 of 341;
+2 198 of 3 563); and the types (80 and 917 admitted fans with a forced singular fibre; III 14 / 160, IV 40 / 393, I₀\* 22 / 295, II 0 / 5, IV\* 4 / 86). The data is
+12.7 MB, in blocks of 12 fans, with one proof module per 84 fans (5 + 43 modules chained by imports so that Lake builds them one after the other; 69 minutes in all, no memory failure).
+Gates: eleven data files regenerate identically; `lake build` 0; no `sorry` 0; axiom audit 0; lock 0. **Negative controls for these files were run on 2026-11-30: each of the four mutations makes `lake build` exit 1, and the `sorry` control goes red** (`VF_J5_REPORT.md` §3 has the command and the limit of what the run shows).
+
+**Not in Lean for these fans:** intersection numbers (so c₁³ and the smoothness flag of the 85 + 343 smooth-flagged seven- and eight-ray fans remain Python's), and completeness of
+the generated list. The statements of this step are new: the owner's review of 2026-11-30 (VF-D12) covers the statements frozen before them.
+
+## 11. Reproduce
 
     python3 vacua_filter/generators/toric_bases.py
     python3 vacua_filter/generators/toric_intersections.py
@@ -307,6 +320,7 @@ other, and assembled with `List.forall_mem_append`. Gates: eight data files rege
     python3 vacua_filter/generators/toric_tight.py --selftest
     python3 vacua_filter/generators/toric_tight.py --consistency 300 --workers 2
     python3 vacua_filter/generators/toric_tight.py --refused --workers 4 --emit          # the 682 refused fans
+    python3 vacua_filter/generators/toric_rays.py --emit-lean --workers 4                # the 3 904 other 7- and 8-ray fans, as Lean
     python3 vacua_filter/tools/lean_gate.py
     python3 vacua_filter/tools/lean_gate.py --negative-control
 

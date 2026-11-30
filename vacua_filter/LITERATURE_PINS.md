@@ -141,6 +141,38 @@ c₁³ and, through the formula, the same χ. The table was not used to build th
 (P¹)³ in another presentation and gives the same numbers. For the two remaining flagged bases
 (n = 3 and F₂ × P¹, which are not Fano) no published value was read.
 
+## 6. Four-form flux on smooth Weierstrass elliptic fourfolds (VF-J5)
+
+Fetched from arXiv on 2026-11-30 by a reading agent; the passages marked **[S]** here were re-read by the session's main author on
+the PDF pages given (PDF page = printed page + 1 for Collinucci–Savelli and Krause–Mayrhofer–Weigand). Everything not so marked is
+**[A]**. Tier L.
+
+| what | source | sha256 (PDF) | page | status |
+|---|---|---|---|---|
+| Weierstrass model `Y² = X³ + fXZ⁴ + gZ⁶` in a WP²,₃,₁ bundle over B₃, F = c₁(O(1)⊗K⁻¹), the section Z = 0 has Poincaré dual F − c₁(B₃); total Chern class c(Z₄) = c(B₃)(1+2F)(1+3F)(1+F−c₁)/(1+6F) (eq. (9)); constraint F²(F − c₁) = 0 so on Z₄, F² = F·c₁ (eq. (10)); c₂(Z₄) = 12F² + c₂(B₃) − c₁²(B₃) (eq. (11)) | Collinucci, Savelli, arXiv:1011.6388 (v2) | `d5b43f8a08045d792d2c7fe3fe09f9b90fa3553b0094e11c0f839d61ce35c4d1` | 5–6 (PDF 6–7) | [S] |
+| a Poincaré-preserving G₄ satisfies ∫G₄·D·D′ = 0 for all D, D′ ∈ H¹'¹ ∩ H²(Z₄, Z) (eq. (12)); "if G₄ is to preserve Poincaré invariance … c₂(Z₄) must always be even, so that G₄ can be shifted back to zero" | same | same | 6 (PDF 7) | [S] |
+| **Proposition**: for any smooth complex manifold of complex dimension at most three, c₂ − c₁² of its tangent bundle is always even (proof by Wu classes); the term 12F² is twice a Poincaré dual of an integral 4-cycle | same | same | 6–7 (PDF 7–8) | [S] |
+| abstract: "for smooth, elliptically fibered Calabi–Yau fourfolds with a Weierstrass representation, the flux is always integrally quantized"; conclusion c₂(Z₄)/2 ∈ H⁴(Z₄, Z); "the hypotheses … constitute no restriction on the base B₃"; resolved fourfolds "will evade our proposition, and may induce half-integrally quantized fluxes"; minimal flux gives ½∫G₄∧G₄ = ⅛∫c₂² = χ/24 + 60 (eq. (17)) | same | same | 1, 9, 32 | [A] |
+| smooth models "can be constructed in practice (even if sometimes it could be not sufficient)" from an almost Fano base (anticanonical bundle nef and big); "if c₁(B₃) becomes negative on some 2-cycle" the total space is singular | same | same | 5 (PDF 6) | [S] |
+| quantization G₄ + ½c₂(Ŷ₄) ∈ H⁴(Ŷ₄, Z) (eq. (4.5)); Lorentz-invariance conditions ∫G₄∧π*[D_a]∧π*[D_b] = 0 and ∫G₄∧[Z]∧π*[D_a] = 0 (eq. (4.4)); tadpole N_D3 + ½∫G₄∧G₄ = χ(Ŷ₄)/24 (eq. (4.12)) | Krause, Mayrhofer, Weigand, arXiv:1109.3454 | `c75d5ab6dc3d872dfd234ad6a3f9a1f155509f7da1ea36ce30ada101a8a16371` | 23, 24, 25 (PDF 24–26) | [S] |
+| intersection numbers: ∫D_a D_b D_c Z = ∫_B D_a D_b D_c (B.4); ∫D_a D_b Z Z = −∫_B D_a D_b c₁(B₃) (B.5) | same | same | 47 (PDF 48) | [S] |
+| the paper's eq. (4.7), c₂(Y₄) = c₂(B₃) − c₁² + 12[Z]², differs from Collinucci–Savelli (11) (it gives ∫c₂² = −8256 on P³, not +8256): **not used** | same | same | 24 | [A] |
+| a G₄ ∈ H⁴_V (vertical): G₄ = m^{AB} ω_A∧ω_B; Θ_{AB} = ∫G₄∧ω_A∧ω_B; Lorentz invariance Θ_{0α} = 0, Θ_{αβ} = 0 (eqs. (2.15)–(2.18)); a minimal integral basis of H⁴_V is "a hard question" (footnote 3) | Grimm, Hayashi, arXiv:1111.1232 | `c2162598e955a649dbee9eeaae848e7e941a9737d09511191ff5b3cd2e44e01b` | 8–10 | [A] |
+| a smooth fourfold with G₄ of type (2,2), primitive, one leg on the fibre; condition γ·D_i·D_j = 0 and γ·D_i·(F+K) = 0 (eq. (4.6)); H_V spanned by products of H¹'¹; for generic a₆ the horizontal flux is trivial in homology | Braun, Collinucci, Valandro, arXiv:1107.5337 (v3) | `2d80d0a664a066c1ac1403ad08b12705da4d260eadf28cb5e5da66788f2e474a` | 5, 11–14 | [A] |
+| quantization of the M-theory flux G/2π − λ/2 ∈ H⁴(Y, Z), λ = p₁/2, for spin Y; λ/2 integral iff the intersection form on H⁴ is even | Witten, hep-th/9609122 (v2) | `47ef4175ee8844f48d93972ca2dcb39619912e520e1394e4f8d9c37a874d92d2` | 2–3, 9 | [A] |
+| ∫c₂² = 480 + χ/3; I = χ/24 = 12 + 15∫c₁³ (with ∫c₁c₂ = 24); χ = 12∫c₁(c₂ + 30c₁²); valid "precisely for elliptic fourfolds with (i) a section, and (ii) a smooth Weierstrass model"; **the flux term is not in this paper** | Sethi, Vafa, Witten, hep-th/9606122 | `c82ba4003758068daefeeabdcab8c57be3c8c319f53609160f2e3fe867e1da41` | 3, 5–6, 8–9 | [A] |
+| the flux tadpole χ/24 = (1/8π²)∫G∧G + n | Dasgupta, Rajesh, Sethi, hep-th/9908088 | `b8c3c546f14093412b89997a5768861955ed265d96357f1d8caf6b116527e411` | 2 | [A] |
+
+Correction recorded: arXiv:1006.0226 is Grimm–Weigand, *On Abelian Gauge Symmetries and Proton Decay in Global F-theory GUTs*, not Grimm–Krause–Weigand
+(that is arXiv:0912.3524, not fetched); nothing was used from it.
+
+**Derived here (tier B, not in any source as written).** (i) With F = S + c₁ and S·S = −c₁·S (CS (10)–(11) by substitution; KMW (B.5)),
+c₂(Y) = c₂(B) + 11c₁² + 12 S·c₁. (ii) For a vertical flux G = aⁱ S·D_i + bⁱʲ D_iD_j, the two Lorentz conditions are the pairings of G with
+its own generators, so ∫G² = aⁱ(G·S·D_i) + bⁱʲ(G·D_iD_j) = 0 for every vertical flux that satisfies them: the vertical sector adds nothing to the tadpole. That such a
+flux vanishes as a class follows from the positivity of ∫G∧G on self-dual fluxes (Hodge–Riemann), which is standard but was **not read** here.
+(iii) Not covered by any of these sources and not treated: horizontal fluxes at special complex structure (BCV, where a non-vertical Lorentz-invariant flux exists on a smooth
+fourfold), resolved models with gauge algebra, and torsion in H⁴(Y, Z).
+
 ## Not opened
 
 Nikulin's 1979/1983 papers and the originals of Voisin and Borcea (not on arXiv); references [6–8]
