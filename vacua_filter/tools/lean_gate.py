@@ -97,6 +97,10 @@ def main():
             "stratum_bound_shifted_by_one": ("ToricTightDefs.lean", "(b.vsum f.S) (f.multF - 4 * k) lf.mu lf.l",
                                              "(b.vsum f.S) (f.multF - 4 * k + 1) lf.mu lf.l"),
             "cuts_ignored_in_stratum_proof": ("ToricTightDefs.lean", "stepOK (b.consAll 4 cutsF) (b.vsum f.S)", "stepOK (b.cons0 4) (b.vsum f.S)"),
+            "false_statement_665_tight8_fans": ("ToricTight8Statements.lean", "toricTight8.length = 664 ∧", "toricTight8.length = 665 ∧"),
+            "false_statement_345_tight8_admitted": ("ToricTight8Statements.lean", "x.core.admitted).length = 344", "x.core.admitted).length = 345"),
+            "tampered_cut_bound_in_8ray_data": ("ToricTight8Data.lean", "]⟩,\n   [⟨[-8, -2, -1], -2, 15, [8, 0, 0, 0, 0, 1, 2, 0]⟩",
+                                                "]⟩,\n   [⟨[-8, -2, -1], -1, 15, [8, 0, 0, 0, 0, 1, 2, 0]⟩"),
             "tampered_cut_bound_in_data": ("ToricTightData.lean", "\n   [⟨[-2, -2, 1], -1, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,",
                                            "\n   [⟨[-2, -2, 1], 0, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,"),
         }
@@ -130,11 +134,12 @@ def main():
         g0e = run([sys.executable, VF / "generators" / "toric_blowups.py", "--check"], VF.parent)
         g0f = run([sys.executable, VF / "generators" / "toric_survey.py", "--max-rays", "6", "--check-lean"], VF.parent)
         g0g = run([sys.executable, VF / "generators" / "toric_tight.py", "--check-lean"], VF.parent)
+        g0h = run([sys.executable, VF / "generators" / "toric_tight.py", "--check-lean8", "--workers", "4"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
         allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
                 "G0_toric_intersections_generated": g0d, "G0_toric_fano_generated": g0e, "G0_toric_small_generated": g0f,
-                "G0_toric_tight_generated": g0g, **g, "G4_frozen": g4}
+                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

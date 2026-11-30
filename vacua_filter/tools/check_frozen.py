@@ -70,6 +70,9 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricTightData.lean",
     "vacua_filter/lean/VacuaFilter/ToricTightStatements.lean",
     "vacua_filter/generators/toric_tight.py",
+    # Layer F, VF-J4e completion (2026-11-30)
+    "vacua_filter/lean/VacuaFilter/ToricTight8Data.lean",
+    "vacua_filter/lean/VacuaFilter/ToricTight8Statements.lean",
 ]
 
 
