@@ -224,12 +224,68 @@ mutations in all across the layer, each failing to build, plus the `sorry` contr
 - **The 682 refused fans.** Nothing is known about them from this work.
 - **The regularity as a theorem.** It is checked on the fans listed, in Lean on 108 of them.
 
-## 9. Reproduce
+## 9. Fifth step (VF-J4e): a sharper certificate for the 682 refused fans
+
+Done on 2026-11-30, with the commit step of the owner's "commit, push, merge and release and update
+memory". Formal layer only; tier B; **not in Lean.**
+
+**Why the first oracle refused them.** The verdict of a fan never depended on a certificate: the exact
+multiplicities are minima over an enumerated list of lattice points. A certificate is the
+enumeration-free proof of the lower bound, the form a Lean check can repeat. The first oracle's proof
+is one linear combination of the inequalities ⟨m, v_j⟩ ≥ −n, rounded up; on a curve or a point it
+falls short of the true minimum by one or two. "Refused" in §8 therefore meant "no certificate in the
+form Lean can check", not "verdict unknown".
+
+**The sharper certificate** (`generators/toric_tight.py`): Chvátal–Gomory cuts. A cut is an integer
+vector t, a bound b and integers μ > 0, l ≥ 0 over the constraints before it, with Σ l_j u_j = μ t and
+μ (b − 1) < Σ l_j b_j; for an integer m this gives ⟨m, t⟩ ≥ b. The first oracle's certificate is the
+case with no cut. Cuts are found by exact vertex enumeration of the monomial polytope, in directions
+from the rays, the strata, and the primitive vectors of [−K, K]³ (K raised 2, 3, 4 only while a gap
+remains). Every certificate is then re-checked by a separate exact verifier (`verify_n`, integer
+arithmetic, independent of the polytope code).
+
+| of the 682 | 7 rays | 8 rays | all |
+|---|---|---|---|
+| fans | 18 | 664 | 682 |
+| certified | 18 | 664 | **682** |
+| still refused | 0 | 0 | 0 |
+| admitted | 14 | 344 | 358 |
+| rejected | 4 | 320 | 324 |
+| admitted with a forced singular fibre | 12 | 312 | 324 |
+| direction pool K = 2 / 3 / 4 | 18 / 0 / 0 | 661 / 1 / 2 | 679 / 1 / 2 |
+| most cuts for one fan | 4 | 10 | 10 |
+
+**Controls.** Consistency: on the first 300 fans the first oracle had certified, the new one returns
+the same status, orders and types (300 of 300). Verifier: seven corruptions of a certificate — a cut one
+too strong, a wrong μ, a changed combination, a negative multiplier, a stratum bound one too strong, a
+changed stratum combination, a certificate of the wrong length — are all rejected, and the clean one is
+accepted (`--selftest`).
+
+**Over all 4 639 fans** (first oracle's 3 957 plus these 682; `data/toric_survey_rays_le_8.json` and
+`data/toric_survey_refused_resolved.json`): **2 879 admitted, 1 760 rejected, 0 refused.** 1 327 of
+the admitted carry a forced singular fibre, 1 552 do not. Types over toric divisors of the admitted:
+IV 638, I₀* 389, III 260, IV* 104, II 61; none of type III* or II*. By rays, admitted/rejected:
+4: 1/0 · 5: 8/0 · 6: 41/3 · 7: 287/72 · 8: 2 542/1 685. The regularity of §8 ("no forced orders
+(≥1, ≥2)" ⟺ weak Fano) now holds on all 4 639 fans, 682 of them new; none of the 682 is weak Fano.
+
+**What this fifth step does not certify.**
+- **Nothing here is in Lean.** The 682 certificates are checked by Python only, by code written in this
+  session: producer = verifier for the method, with the two codepaths kept separate. Putting the cut
+  format into Lean (a `Step` structure and a check against the earlier constraints) is the next
+  formal step; it was not done.
+- **The generated set is still not a classification** of smooth complete toric threefolds with that
+  many rays.
+- The regularity is observed on 4 639 fans and proved in Lean on 108 only.
+
+## 10. Reproduce
 
     python3 vacua_filter/generators/toric_bases.py
     python3 vacua_filter/generators/toric_intersections.py
     python3 vacua_filter/generators/toric_blowups.py --max-rays 8
     python3 vacua_filter/generators/toric_survey.py --max-rays 8 --workers 4 --emit      # about 11 minutes
+    python3 vacua_filter/generators/toric_tight.py --selftest
+    python3 vacua_filter/generators/toric_tight.py --consistency 300 --workers 2
+    python3 vacua_filter/generators/toric_tight.py --refused --workers 4 --emit          # the 682 refused fans
     python3 vacua_filter/tools/lean_gate.py
     python3 vacua_filter/tools/lean_gate.py --negative-control
 
