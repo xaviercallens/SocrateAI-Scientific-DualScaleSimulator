@@ -60,6 +60,11 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricFanoData.lean",
     "vacua_filter/lean/VacuaFilter/ToricFanoStatements.lean",
     "vacua_filter/generators/toric_blowups.py",
+    # Layer F, VF-J4d (2026-11-30)
+    "vacua_filter/lean/VacuaFilter/ToricSmallDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricSmallData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricSmallStatements.lean",
+    "vacua_filter/generators/toric_survey.py",
 ]
 
 

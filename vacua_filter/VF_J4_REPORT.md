@@ -177,11 +177,59 @@ mutations in all across the layer, each failing to build, plus the `sorry` contr
   and counted, nothing more.
 - **The Fano test as a geometric statement**, the Euler formula and its smoothness hypothesis: as before.
 
-## 8. Reproduce
+## 8. Fourth step (VF-J4d): the survey of the generated fans
+
+Done after a further "Continue" from the owner (2026-11-30). Still formal layer only.
+
+**Survey** (`generators/toric_survey.py`, tier B; `data/toric_survey_rays_le_8.json`). The
+vanishing-order oracle run over all 4 639 fans of the blow-up generator:
+
+| rays | fans | admitted | rejected | refused | admitted with a forced singular fibre | no forced orders (≥1, ≥2) | Fano |
+|---|---|---|---|---|---|---|---|
+| 4 | 1 | 1 | 0 | 0 | 0 | 1 | 1 |
+| 5 | 8 | 8 | 0 | 0 | 0 | 7 | 4 |
+| 6 | 44 | 41 | 3 | 0 | 6 | 26 | 7 |
+| 7 | 359 | 273 | 68 | 18 | 80 | 85 | 4 |
+| 8 | 4 227 | 2 198 | 1 365 | 664 | 917 | 343 | 2 |
+| all | 4 639 | 2 521 | 1 436 | 682 | 1 003 | 462 | 18 |
+
+- **Rejected** means orders (4, 6) on a divisor or a curve, or (8, 12) at a point: every rejection
+  in this set is on a toric stratum; none comes only from a curve inside a divisor.
+- **Refused** means the oracle could not produce a certificate: its lower bound did not meet its
+  witness. It refuses rather than approximate. 682 fans, 15 % of the set, all with 7 or 8 rays.
+  A sharper lower-bound certificate would be needed for them.
+- **Types** over toric divisors of the admitted fans with 8 rays: IV 393, I₀* 295, III 160, IV* 86,
+  II 5. No III* or II* appears up to 8 rays in this set.
+- **An observed regularity.** On all 3 957 analysed fans, "no forced orders (≥1, ≥2) on any stratum"
+  holds exactly when the weak Fano test passes (the anticanonical class is nef). Counts: 1, 7, 26,
+  85, 343. Observed, not proved.
+
+**Eleven more Lean theorems** (`lean/VacuaFilter/ToricSmall{Defs,Data,Statements,Proofs}.lean`), on
+**every fan with at most 6 rays** — 53 of them, none refused: fan checks; a certificate for every
+stratum; leading coefficients; verdicts (50 admitted, 3 rejected); intersection numbers with
+c₁·c₂ = 24; 12 Fano and 34 weak Fano; among the admitted, 6 with a forced singular fibre (2 of type
+III, 3 of type IV, 1 of type I₀*); and `smooth_iff_weak_fano` — the regularity above, proved on the
+three certified lists (53 + 37 + 18 fans).
+
+**Gates.** Six data files regenerate identically. `lake build`: 0 (27 jobs). No `sorry`: 0. Axiom
+audit: 0 — **56 theorems audited, 0 failing**. Lock: 0. Four new negative controls seen red: "53" →
+"54"; "50" → "51"; the count of type IV altered; the weak Fano test tightened. Twenty-four
+mutations in all across the layer, each failing to build, plus the `sorry` control.
+
+**What this fourth step does not certify.**
+- **The fans with 7 and 8 rays.** Their verdicts are Python (tier B, each with the oracle's own
+  certificates, none re-checked in Lean). Lean covers the 53 with at most 6 rays.
+- **Completeness of the set.** These are the fans the seeds and blow-ups reach. Nothing shows they
+  are all the smooth complete toric threefolds with that many rays.
+- **The 682 refused fans.** Nothing is known about them from this work.
+- **The regularity as a theorem.** It is checked on the fans listed, in Lean on 108 of them.
+
+## 9. Reproduce
 
     python3 vacua_filter/generators/toric_bases.py
     python3 vacua_filter/generators/toric_intersections.py
     python3 vacua_filter/generators/toric_blowups.py --max-rays 8
+    python3 vacua_filter/generators/toric_survey.py --max-rays 8 --workers 4 --emit      # about 11 minutes
     python3 vacua_filter/tools/lean_gate.py
     python3 vacua_filter/tools/lean_gate.py --negative-control
 
