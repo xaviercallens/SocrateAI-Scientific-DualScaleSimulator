@@ -10,7 +10,7 @@ and (where the formula applies) Euler numbers, the 18 smooth toric Fano threefol
 blow-up generator, matching the published table, every generated fan with at most 6 rays, and
 682 seven- and eight-ray fans whose lower bounds need cutting-plane proofs —
 with the statements
-awaiting the owner's review: `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`. The general loop register
+reviewed by the owner on 2026-11-30 (VF-D12): `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`. The general loop register
 (`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
 candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). The only
 registration in force is that of campaign H1-exclusion-v1; the loop at large is not registered.
@@ -56,7 +56,8 @@ Open. Each line has a working default, which one sentence from the owner overrul
 | VF-D7 | is family VF-E3 scored by Layer C | **no**: certificates only (see §3, last line) |
 
 | VF-D10 | After the screen of option (b): **"freeze and run"**, accepting three stated points (Layer T as drafted; gate VF-D INCONCLUSIVE for a rolling modulus; the result is an exclusion record). Campaign H1-exclusion-v1 is registered in `campaigns/H1_exclusion_v1/REGISTRATION.md`; addendum A11 of `audit/PRE_REGISTRATION.md` points to it. |
-| VF-D11 | On the fourth family: **"go for 1"** — build its generator as a formal-layer exercise only, with no real-data campaign (`VF_J4_REPORT.md`). Two earlier "continue" replies let the Lean milestones proceed; neither is recorded as a review of the frozen statements, which remain unreviewed. |
+| VF-D11 | On the fourth family: **"go for 1"** — build its generator as a formal-layer exercise only, with no real-data campaign (`VF_J4_REPORT.md`). Two earlier "continue" replies let the Lean milestones proceed; neither is recorded as a review of the frozen statements (superseded by VF-D12). |
+| VF-D12 | **Review of the frozen Lean statements, by the owner, 2026-11-30.** The owner's sentence, as typed: "publie et continue je considere l enonce comme revue de mon cote". Read as: the frozen statements of the Lean layer, as they stand under the lock (`FROZEN.json`; main at `2bcfd5d`), are reviewed by the owner and accepted. The statements files carry a header "Status 2026-11-29 ... Not yet reviewed by the owner": that is their status at writing; they are left unedited because they are under the lock, and this line supersedes it. **What the review does not change:** the proofs remain checked by the Lean kernel and by this session's gates only (producer = verifier for the Python generators and certificates; no second party re-derived them); the rules and literature inputs the statements rest on stay tier L; every output of the programme stays tier X until its loop-level calibration has passed and tier C afterwards; the general loop register is still a draft. |
 
 ## 3. What "separate" means
 
@@ -101,8 +102,8 @@ prefix `VF-`.
 |---|---|---|
 | VF-J0 | prerequisites and freeze (`VF_J0_WORK_PACKAGE.md`) — **run, exit not met: the freeze is pending** (`VF_J0_REPORT.md`) | register frozen; every control fails on purpose once |
 | VF-J1 | VF-E1 through F → T → C, one candidate — **Layer F half done** (`VF_J1_J2_REPORT.md`); T → C not run | every gate writes a journaled verdict |
-| VF-J2 | VF-E2: Lean reproduces the 75 Hodge and Euler numbers from a pinned table — **done at file level, statements awaiting the owner's review** | 75 of 75, plus a mirror-symmetry negative control |
-| VF-J3 | VF-E3: the 56 rows as Lean certificates — **done at file level** (`VF_J3_REPORT.md`), statements awaiting the owner's review | certificates for all rows; no score |
+| VF-J2 | VF-E2: Lean reproduces the 75 Hodge and Euler numbers from a pinned table — **done at file level, statements reviewed by the owner (VF-D12)** | 75 of 75, plus a mirror-symmetry negative control |
+| VF-J3 | VF-E3: the 56 rows as Lean certificates — **done at file level** (`VF_J3_REPORT.md`), statements reviewed by the owner (VF-D12) | certificates for all rows; no score |
 | VF-J4 | VF-E4: generator, null calibration, injection–recovery, then real data — **generator and formal certificates done for a first family of 37 bases** (`VF_J4_REPORT.md`), by the owner's choice as a formal-layer exercise only; no campaign | thresholds registered before the first real-data run |
 
 One step is not taken before the previous exit is met.
@@ -136,4 +137,4 @@ re-checks the five inputs of the judge.
 ---
 Generated-by: Claude (Fable 5.2) | Verified-by: owner sentence quoted from the session; `ROADMAP.md`,
 `audit/PRE_REGISTRATION.md`, `x4_core.py`, `X4_RESULT.md` and `data/real2/MANIFEST.json` read at
-`772212f` on 2026-11-29; hashes by `sha256sum` | Reviewed-by: N
+`772212f` on 2026-11-29; hashes by `sha256sum` | Reviewed-by: N (charter text); the Lean statements: owner, VF-D12
