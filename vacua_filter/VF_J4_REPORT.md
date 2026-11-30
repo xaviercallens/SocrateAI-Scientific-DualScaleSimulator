@@ -280,10 +280,20 @@ a cut required one too strong; a stratum bound shifted by one; cuts ignored in t
 cut bound tampered in the data. One planned control did not fail — relaxing "l ≥ 0" still builds,
 because the genuine data has no negative multiplier; it tests nothing and was replaced.
 
+**The 664 eight-ray fans in Lean (added 2026-11-30, on the owner's "complete the certification").**
+`ToricTight8{Data,Statements,Proofs}.lean` and `ToricTight8ProofsG0..G7.lean`: four theorems on the **664 fans with
+8 rays** that the first oracle refused — they are 664 (`tight8_count`); every cut, stratum step, fan, residual and verdict checks
+(`tight8_ok`); 344 admitted, 320 rejected (`tight8_admitted_count`); 312 of the admitted carry a forced singular fibre, with 81 of
+type III, 194 of IV, 69 of I₀*, 55 of II and 14 of IV* (`tight8_types`). Two engineering facts, neither a soundness matter:
+the data file is 3.5 MB, so it is split into blocks of 12 fans (a block of 80 exceeded Lean's default elaboration limit of 200 000
+heartbeats, which was left unchanged), and a single kernel check of all 664 fans was killed for memory (exit 137, after 1 477 s),
+so `tight8_ok` is proved in eight modules of 84 fans each (66–101 s apiece), chained by imports so that Lake builds them one after the
+other, and assembled with `List.forall_mem_append`. Gates: eight data files regenerate identically; `lake build` 0 (42 jobs); no
+`sorry` 0; axiom audit 0, **73 theorems audited, 0 failing**; lock 0.
+
 **What this fifth step does not certify.**
-- **The 664 eight-ray fans are not in Lean.** Their cut certificates are checked by Python only, by
-  code written in this session: producer = verifier for the method, the two codepaths kept separate.
-  Their data would be about 2 MB of Lean; not attempted.
+- **The 3 563 eight-ray and 341 seven-ray fans that the first oracle certified are not in Lean** (their
+  verdicts are Python's, tier B). With the 53 fans of at most 6 rays and the 682 above, Lean now covers 735 of the 4 639 fans.
 - **The generated set is still not a classification** of smooth complete toric threefolds with that
   many rays.
 - The regularity is observed on 4 639 fans and proved in Lean on 108 only.

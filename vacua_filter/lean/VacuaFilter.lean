@@ -26,3 +26,14 @@ import VacuaFilter.ToricTightDefs
 import VacuaFilter.ToricTightData
 import VacuaFilter.ToricTightStatements
 import VacuaFilter.ToricTightProofs
+import VacuaFilter.ToricTight8Data
+import VacuaFilter.ToricTight8Statements
+import VacuaFilter.ToricTight8ProofsG0
+import VacuaFilter.ToricTight8ProofsG1
+import VacuaFilter.ToricTight8ProofsG2
+import VacuaFilter.ToricTight8ProofsG3
+import VacuaFilter.ToricTight8ProofsG4
+import VacuaFilter.ToricTight8ProofsG5
+import VacuaFilter.ToricTight8ProofsG6
+import VacuaFilter.ToricTight8ProofsG7
+import VacuaFilter.ToricTight8Proofs
