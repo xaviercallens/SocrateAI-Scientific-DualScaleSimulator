@@ -22,3 +22,7 @@ import VacuaFilter.ToricSmallDefs
 import VacuaFilter.ToricSmallData
 import VacuaFilter.ToricSmallStatements
 import VacuaFilter.ToricSmallProofs
+import VacuaFilter.ToricTightDefs
+import VacuaFilter.ToricTightData
+import VacuaFilter.ToricTightStatements
+import VacuaFilter.ToricTightProofs

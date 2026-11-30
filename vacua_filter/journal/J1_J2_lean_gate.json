@@ -7,14 +7,15 @@
    "G0_toric_intersections_generated": 0,
    "G0_toric_fano_generated": 0,
    "G0_toric_small_generated": 0,
+   "G0_toric_tight_generated": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "\u2714 [26/27] Built VacuaFilter (740ms)\nBuild completed successfully (27 jobs).",
-  "G3_tail": "OK      VacuaFilter.small_types  []\nOK      VacuaFilter.smooth_iff_weak_fano  ['propext']\n\n56 theorems audited, 0 failing",
-  "theorems_audited": 56,
+  "G1_tail": "\u2714 [30/31] Built VacuaFilter (546ms)\nBuild completed successfully (31 jobs).",
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n61 theorems audited, 0 failing",
+  "theorems_audited": 61,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -48,15 +49,19 @@
    "false_statement_54_small_fans": 1,
    "false_statement_51_admitted": 1,
    "false_statement_type_IV_count": 1,
-   "weak_fano_test_tightened": 1
+   "weak_fano_test_tightened": 1,
+   "false_statement_19_tight_fans": 1,
+   "false_statement_15_tight_admitted": 1,
+   "cut_required_one_too_strong": 1,
+   "stratum_bound_shifted_by_one": 1,
+   "cuts_ignored_in_stratum_proof": 1,
+   "negative_multiplier_allowed": 0,
+   "tampered_cut_bound_in_data": 1
   },
   "as_designed": true,
   "run_now": [
-   "false_statement_51_admitted",
-   "false_statement_54_small_fans",
-   "false_statement_type_IV_count",
-   "weak_fano_test_tightened"
+   "tampered_cut_bound_in_data"
   ],
-  "G3_tail": "OK      VacuaFilter.small_types  []\nOK      VacuaFilter.smooth_iff_weak_fano  ['propext']\n\n57 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n62 theorems audited, 1 failing"
  }
 }

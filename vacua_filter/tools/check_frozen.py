@@ -65,6 +65,11 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricSmallData.lean",
     "vacua_filter/lean/VacuaFilter/ToricSmallStatements.lean",
     "vacua_filter/generators/toric_survey.py",
+    # Layer F, VF-J4e (2026-11-30)
+    "vacua_filter/lean/VacuaFilter/ToricTightDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricTightData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricTightStatements.lean",
+    "vacua_filter/generators/toric_tight.py",
 ]
 
 

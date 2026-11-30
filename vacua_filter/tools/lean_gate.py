@@ -91,6 +91,14 @@ def main():
             "false_statement_51_admitted": ("ToricSmallStatements.lean", "b.admitted).length = 50", "b.admitted).length = 51"),
             "false_statement_type_IV_count": ("ToricSmallStatements.lean", "countType toricSmall .IV = 3", "countType toricSmall .IV = 4"),
             "weak_fano_test_tightened": ("ToricSmallDefs.lean", "decide (dot u (b.ray i) ≤ 1))", "decide (dot u (b.ray i) ≤ 0))"),
+            "false_statement_19_tight_fans": ("ToricTightStatements.lean", "toricTight.length = 18 ∧", "toricTight.length = 19 ∧"),
+            "false_statement_15_tight_admitted": ("ToricTightStatements.lean", "x.core.admitted).length = 14", "x.core.admitted).length = 15"),
+            "cut_required_one_too_strong": ("ToricTightDefs.lean", "decide (mu * (b - 1) < sumLB cs l)", "decide (mu * b < sumLB cs l)"),
+            "stratum_bound_shifted_by_one": ("ToricTightDefs.lean", "(b.vsum f.S) (f.multF - 4 * k) lf.mu lf.l",
+                                             "(b.vsum f.S) (f.multF - 4 * k + 1) lf.mu lf.l"),
+            "cuts_ignored_in_stratum_proof": ("ToricTightDefs.lean", "stepOK (b.consAll 4 cutsF) (b.vsum f.S)", "stepOK (b.cons0 4) (b.vsum f.S)"),
+            "tampered_cut_bound_in_data": ("ToricTightData.lean", "\n   [⟨[-2, -2, 1], -1, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,",
+                                           "\n   [⟨[-2, -2, 1], 0, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,"),
         }
         if "--only" in sys.argv:                                   # run a named subset; earlier results are kept in the journal
             wanted = sys.argv[sys.argv.index("--only") + 1].split(",")
@@ -121,11 +129,12 @@ def main():
         g0d = run([sys.executable, VF / "generators" / "toric_intersections.py", "--check"], VF.parent)
         g0e = run([sys.executable, VF / "generators" / "toric_blowups.py", "--check"], VF.parent)
         g0f = run([sys.executable, VF / "generators" / "toric_survey.py", "--max-rays", "6", "--check-lean"], VF.parent)
+        g0g = run([sys.executable, VF / "generators" / "toric_tight.py", "--check-lean"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
         allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
                 "G0_toric_intersections_generated": g0d, "G0_toric_fano_generated": g0e, "G0_toric_small_generated": g0f,
-                **g, "G4_frozen": g4}
+                "G0_toric_tight_generated": g0g, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

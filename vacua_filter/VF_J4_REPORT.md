@@ -227,7 +227,7 @@ mutations in all across the layer, each failing to build, plus the `sorry` contr
 ## 9. Fifth step (VF-J4e): a sharper certificate for the 682 refused fans
 
 Done on 2026-11-30, with the commit step of the owner's "commit, push, merge and release and update
-memory". Formal layer only; tier B; **not in Lean.**
+memory". Formal layer only; tier B for all 682 fans, and tier A (Lean) for the 18 with seven rays.
 
 **Why the first oracle refused them.** The verdict of a fan never depended on a certificate: the exact
 multiplicities are minima over an enumerated list of lattice points. A certificate is the
@@ -268,11 +268,22 @@ IV 638, I₀* 389, III 260, IV* 104, II 61; none of type III* or II*. By rays, a
 4: 1/0 · 5: 8/0 · 6: 41/3 · 7: 287/72 · 8: 2 542/1 685. The regularity of §8 ("no forced orders
 (≥1, ≥2)" ⟺ weak Fano) now holds on all 4 639 fans, 682 of them new; none of the 682 is weak Fano.
 
+**In Lean (added later the same day, on "Continue").** `ToricTightDefs/Data/Statements/Proofs.lean`:
+the cut format (`Cut`, `Low`, `BaseT`; `stepOK` checks μ > 0, l ≥ 0, Σ l_j u_j = μ t and
+μ (b − 1) < Σ l_j b_j against the constraints before it) and five theorems on the **18 seven-ray
+fans**: they are 18 (`tight_count`); every cut, every stratum step, every fan, residual and verdict
+checks (`tight_ok`); every one carries a cut (`tight_has_cuts`); 14 admitted (`tight_admitted_count`);
+12 of the admitted carry a forced singular fibre, with 3 of type III, 8 of IV, 2 of I₀*, 1 of II
+(`tight_types`). Gates: seven data files regenerate identically; `lake build` 0 (31 jobs); no `sorry` 0;
+axiom audit 0, **61 theorems audited, 0 failing**; lock 0. Controls seen red: "18" → "19"; "14" → "15";
+a cut required one too strong; a stratum bound shifted by one; cuts ignored in the stratum proof; a
+cut bound tampered in the data. One planned control did not fail — relaxing "l ≥ 0" still builds,
+because the genuine data has no negative multiplier; it tests nothing and was replaced.
+
 **What this fifth step does not certify.**
-- **Nothing here is in Lean.** The 682 certificates are checked by Python only, by code written in this
-  session: producer = verifier for the method, with the two codepaths kept separate. Putting the cut
-  format into Lean (a `Step` structure and a check against the earlier constraints) is the next
-  formal step; it was not done.
+- **The 664 eight-ray fans are not in Lean.** Their cut certificates are checked by Python only, by
+  code written in this session: producer = verifier for the method, the two codepaths kept separate.
+  Their data would be about 2 MB of Lean; not attempted.
 - **The generated set is still not a classification** of smooth complete toric threefolds with that
   many rays.
 - The regularity is observed on 4 639 fans and proved in Lean on 108 only.

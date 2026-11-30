@@ -10,7 +10,7 @@
   "vacua_filter/calib/identifiability.py": "f43e99e476576d107fcd7e8c60316fd2b638a0eedae130ea29ba76d77d85bc6a",
   "vacua_filter/data/MANIFEST.json": "86e40bbb55da24db5d4757c298a487da0d46601a313e08850d75f48522a1c7d0",
   "vacua_filter/lean/VacuaFilter/Statements.lean": "f29c6671dc5191360aa1deeccd99519b428d00138fbf0f81bb6d2e9f1f2acae3",
-  "vacua_filter/tools/check_frozen.py": "3324c1bce6f0bcb2098fb0c567452db3140bcb0468560ad887f080564b22680f",
+  "vacua_filter/tools/check_frozen.py": "017c590a467b214af45720ababb40a15402a52c70cb03af0209e3cf21597e8c9",
   "vacua_filter/tools/write_scope_hook.py": "77fedf9501da760f5d483bd4e201b70d234331d80157fcd3ab830886c16e33da",
   "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9",
   "vacua_filter/translate/quintessence.py": "fa555e1247732c2099aae7f854bb7225c8d6e5691537ea4136afa81187ec534b",
@@ -42,6 +42,10 @@
   "vacua_filter/lean/VacuaFilter/ToricSmallDefs.lean": "da9407e5665380540eb732ee7c696e923e7f3397049f133261fe7739a9de3243",
   "vacua_filter/lean/VacuaFilter/ToricSmallData.lean": "ef55e31795ffea32cdc10a2d0d49656992da72f6107233bae4df635722358b1e",
   "vacua_filter/lean/VacuaFilter/ToricSmallStatements.lean": "1663dd52b67fca197966e4f9837740d9e2c95e0c113b539480dc4b90e19112e4",
-  "vacua_filter/generators/toric_survey.py": "6b419261cbbac23673b5d5755268fc5a29596e92ae7df29cf1645a3d8107c15b"
+  "vacua_filter/generators/toric_survey.py": "6b419261cbbac23673b5d5755268fc5a29596e92ae7df29cf1645a3d8107c15b",
+  "vacua_filter/lean/VacuaFilter/ToricTightDefs.lean": "76ac1528bf14f50e4a3caa702769dc4d876cb618c2e5fe7751492a0c1ebcf4b9",
+  "vacua_filter/lean/VacuaFilter/ToricTightData.lean": "24f0170d739b640bba614e5bf72b8a1ee1ab6af25be4429a4a95787837b40611",
+  "vacua_filter/lean/VacuaFilter/ToricTightStatements.lean": "e56e12b40d9b0ea6522980fbb883d136e64ac0d90ce34ac15c2a02362fa6148d",
+  "vacua_filter/generators/toric_tight.py": "4d811b0ab4172a1f11751892e369f2ac1733ed0c01e4c77e871d163a02a4a515"
  }
 }
