@@ -1,0 +1,15 @@
+{
+  "comment": "sha256 pins of the frozen judge (Layer C, version 0). judge.py refuses to load a file whose hash differs.",
+  "x4_core.py": {
+    "path": "audit/reverse_zero_r2/X4-bao-cmb-sn/x4_core.py",
+    "sha256": "5cf99ce6d366395696d92b12aafa332dbbbb6b6bad7e853954cfae7c4699d50f"
+  },
+  "camb_rd_table.npz": {
+    "path": "audit/reverse_zero_r2/X4-bao-cmb-sn/data/camb_rd_table.npz",
+    "sha256": "25fde55c8e9c6c79c51500ad83bb820a49d2412afe56ed584804d7527ac11111"
+  },
+  "x4_results.json": {
+    "path": "audit/reverse_zero_r2/X4-bao-cmb-sn/x4_results.json",
+    "sha256": "87e2c31543b73b03bd30fa803e327c4863833e8289e7464808832b55b7c415e8"
+  }
+}

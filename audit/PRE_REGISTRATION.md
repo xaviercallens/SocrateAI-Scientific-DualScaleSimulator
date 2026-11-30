@@ -184,3 +184,16 @@ and reproduction commands: `audit/STREAM1_BRIDGE.md`.
   negative control `sym2_not_covariant`; and the two rank-3 lattices of signature (2,1) —
   `⟨1⟩ + U(2N)` with `det = −4N²` and `U + ⟨2N⟩` with `det = −2N` — are **not isometric**
   (`no_isometry_G0N_TN`) and must not be named interchangeably.
+
+## Addendum 2026-11-29 (appended; A1-A10 and the original rules above unchanged)
+
+**A11. Vacua filter — no prediction of this file is registered or amended by this addendum.** A
+separate programme, the vacua filter (owner's decision of 2026-11-29), keeps its own register under
+`vacua_filter/`. Its first registered run, campaign H1-exclusion-v1, is registered in
+`vacua_filter/campaigns/H1_exclusion_v1/REGISTRATION.md`, frozen by the commit that adds this
+addendum and pushed before its data are loaded; its statistic, thresholds and decision rule are
+stated there, as A5 asks of any new test. It uses the data combination of X4 (A6) on
+hypothesis-level candidates: slopes of an exponential potential taken from the literature. It
+amends nothing above: P1-P3 and A1-A10 keep their text and verdicts. Its outputs are exclusion
+records about slopes; none is a statement about K3 x T2, about a level, or about any parameter of
+this file.

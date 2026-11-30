@@ -1,0 +1,31 @@
+{
+  "comment": "The five inputs of the vacua-filter judge. tools/inputs.py verifies them. The covariance is git-ignored by the repository's 5 MB rule; fetch it with the command of data/real2/FETCH_COMMANDS.md section 2.",
+  "inputs": [
+    {
+      "role": "BAO mean (DESI DR2 ALL_GCcomb, 13 points)",
+      "path": "data/real2/dark_energy/desi_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+      "sha256": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585"
+    },
+    {
+      "role": "BAO covariance (13x13)",
+      "path": "data/real2/dark_energy/desi_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+      "sha256": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+    },
+    {
+      "role": "Pantheon+SH0ES data vector (1701 rows used)",
+      "path": "data/real/dark_energy/pantheon_plus_sh0es.dat",
+      "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8"
+    },
+    {
+      "role": "Pantheon+SH0ES STAT+SYS covariance (1701x1701, 33 MB, not in git)",
+      "path": "data/real2/dark_energy/Pantheon+SH0ES_STAT+SYS.cov",
+      "sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES_STAT%2BSYS.cov"
+    },
+    {
+      "role": "sound-horizon table r_drag(omega_b, omega_m), built with CAMB 2.0.4 by x4_camb_check.py",
+      "path": "audit/reverse_zero_r2/X4-bao-cmb-sn/data/camb_rd_table.npz",
+      "sha256": "25fde55c8e9c6c79c51500ad83bb820a49d2412afe56ed584804d7527ac11111"
+    }
+  ]
+}

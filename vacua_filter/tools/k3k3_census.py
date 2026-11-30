@@ -1,0 +1,171 @@
+"""VF-J3 -- the G1-type flux rows on K3 x K3, re-enumerated here and turned into Lean certificates.
+
+An independent re-derivation of the census of Stream 2 (Zenodo 10.5281/zenodo.24651646, WP-KK1): own
+code, brute force over the whole box, integer conditions derived below. Nothing is imported from
+Stream 2; its certificate is used only as a comparison when a path to it is given.
+
+Setting (tier L: Aspinwall-Kallosh hep-th/0506014, Braun-Kimura-Watari arXiv:1401.5908). Two
+attractive K3 surfaces with transcendental forms q_j = (a_j, b_j, c_j), Gram Q_j = ((2a, b), (b, 2c)),
+D_j = 4ac - b^2 > 0, tau_j = (-b_j + i sqrt D_j) / (2 c_j). A flux G = sum N_ij e_i (x) f_j, N an
+integer 2 x 2 matrix. G^2 = tr(N^T Q_1 N Q_2). Tadpole: G^2 / 2 <= 24.
+
+Type condition <G, Omega_1 (x) Omega_2> = 0, with M = Q_1 N Q_2 and s^2 = D_1 D_2:
+    (1, tau_1) M (1, tau_2)^T = 0.  If D_1 D_2 is not a square, 1, sqrt(D_1 D_2), i sqrt D_1, i sqrt D_2
+    are independent over Q and the equation forces M = 0, hence N = 0: no flux. If D_1 D_2 = s^2,
+    clearing denominators (4 c_1 c_2) gives two integer equations:
+      c1:  4 c_1 c_2 M00 - 2 c_1 b_2 M01 - 2 c_2 b_1 M10 + (b_1 b_2 - s) M11 = 0
+      c2:  (2 c_2 M10 - b_2 M11) D_1 + (2 c_1 M01 - b_1 M11) s = 0
+Search box (tier B bound of the Stream 2 checker, after Aspinwall-Kallosh eqs. (26)-(31)): reduced
+forms with c <= 10 and |N_ij| <= 3 suffice for G^2 <= 48.
+
+A row is (flux, unordered pair of classes up to simultaneous conjugation), with one witness N.
+NOT a gate, NOT scored (charter VF-D7). Base rate, to be quoted with any use of the list: every
+reduced class with D <= 24 occurs in some row, so the list selects no surface.
+
+    python3 vacua_filter/tools/k3k3_census.py [--emit] [--stream2-cert PATH]
+    python3 vacua_filter/tools/k3k3_census.py --check     exit 1 if the generated files on disk differ
+"""
+import hashlib
+import itertools
+import json
+import pathlib
+import sys
+from math import isqrt
+
+VF = pathlib.Path(__file__).resolve().parents[1]
+OUT_JSON = VF / "data" / "k3k3_flux_rows.json"
+OUT_LEAN = VF / "lean" / "VacuaFilter" / "K3K3Data.lean"
+G2_MAX, C_MAX, R = 48, 10, 3
+
+
+def disc(q):
+    return 4 * q[0] * q[2] - q[1] * q[1]
+
+
+def reduced_forms(cmax):
+    return sorted((a, b, c) for c in range(1, cmax + 1) for a in range(1, c + 1) for b in range(-a + 1, a + 1)
+                  if not (a == c and b < 0))
+
+
+def conj(q):
+    a, b, c = q
+    return (a, -b, c) if (0 < abs(b) < a and a < c) else q
+
+
+def pair_key(q1, q2):
+    return min(tuple(sorted(p)) for p in ((q1, q2), (conj(q1), conj(q2))))
+
+
+def checks(N, q1, q2, s, use_type=True):
+    """(G^2, type condition holds) for an integer matrix N = (n11, n12, n21, n22)."""
+    (a1, b1, c1), (a2, b2, c2) = q1, q2
+    n11, n12, n21, n22 = N
+    x00, x01 = 2 * a1 * n11 + b1 * n21, 2 * a1 * n12 + b1 * n22          # X = Q1 N
+    x10, x11 = b1 * n11 + 2 * c1 * n21, b1 * n12 + 2 * c1 * n22
+    m00, m01 = 2 * a2 * x00 + b2 * x01, b2 * x00 + 2 * c2 * x01          # M = X Q2
+    m10, m11 = 2 * a2 * x10 + b2 * x11, b2 * x10 + 2 * c2 * x11
+    g2 = n11 * m00 + n12 * m01 + n21 * m10 + n22 * m11                    # tr(N^T Q1 N Q2)
+    if not use_type:
+        return g2, True
+    t1 = 4 * c1 * c2 * m00 - 2 * c1 * b2 * m01 - 2 * c2 * b1 * m10 + (b1 * b2 - s) * m11
+    t2 = (2 * c2 * m10 - b2 * m11) * disc(q1) + (2 * c1 * m01 - b1 * m11) * s
+    return g2, (t1 == 0 and t2 == 0)
+
+
+def census(cmax=C_MAX, box=R, use_type=True, forms=None):
+    forms = forms or reduced_forms(cmax)
+    grid = [n for n in itertools.product(range(-box, box + 1), repeat=4) if any(n)]
+    res = {}
+    for i, q1 in enumerate(forms):
+        d1 = disc(q1)
+        for q2 in forms[i:]:
+            p = d1 * disc(q2)
+            s = isqrt(p)
+            if s * s != p:
+                continue
+            for N in grid:
+                g2, ok = checks(N, q1, q2, s, use_type)
+                if ok and 0 < g2 <= G2_MAX:
+                    assert g2 % 2 == 0
+                    key = (g2 // 2, pair_key(q1, q2))
+                    slot = res.setdefault(key, {}).setdefault((q1, q2), [])
+                    slot.append(N)
+    rows = []
+    for (flux, key), reps in sorted(res.items()):
+        counts = {len(v) for v in reps.values()}
+        assert len(counts) == 1, (flux, key, {k: len(v) for k, v in reps.items()})
+        assert key in reps, (flux, key)
+        rows.append({"flux": flux, "q1": list(key[0]), "q2": list(key[1]), "s": isqrt(disc(key[0]) * disc(key[1])),
+                     "witness": list(min(reps[key])), "n_integer_matrices": counts.pop()})
+    return rows
+
+
+def render_lean(rows):
+    def form(q):
+        return f"⟨{q[0]}, {q[1]}, {q[2]}⟩"
+    body = ",\n   ".join(f"⟨{r['flux']}, {form(r['q1'])}, {form(r['q2'])}, {r['witness'][0]}, {r['witness'][1]}, "
+                         f"{r['witness'][2]}, {r['witness'][3]}, {r['s']}⟩" for r in rows)
+    return ("/-\nGENERATED by vacua_filter/tools/k3k3_census.py -- do not edit by hand.\n"
+            "The G1-type flux rows on K3 x K3 with flux <= 24, one witness matrix per row, as enumerated in\n"
+            "Python. The theorems of K3K3Proofs.lean check every row again in the kernel.\n-/\n"
+            "import VacuaFilter.K3K3Defs\n\nnamespace VacuaFilter\n\n"
+            f"def fluxRows : List FluxRow :=\n  [{body}]\n\nend VacuaFilter\n")
+
+
+def main(argv):
+    rows = census()
+    ok = True
+
+    def check(name, cond, detail=""):
+        nonlocal ok
+        ok = ok and bool(cond)
+        print(("PASS " if cond else "FAIL ") + name, detail)
+
+    per_flux = {}
+    for r in rows:
+        per_flux[r["flux"]] = per_flux.get(r["flux"], 0) + 1
+    absent = [n for n in range(1, 25) if n not in per_flux]
+    check("56 rows", len(rows) == 56, f"(got {len(rows)})")
+    check("13 rows at flux 24", per_flux.get(24) == 13, f"(got {per_flux.get(24)})")
+    check("no row at flux 1, 2, 5, 10, 13, 17, and a row at every other flux up to 24", absent == [1, 2, 5, 10, 13, 17], f"(absent: {absent})")
+    occurring = {tuple(q) for r in rows for q in (r["q1"], r["q2"])} | {conj(tuple(q)) for r in rows for q in (r["q1"], r["q2"])}
+    small = [q for q in reduced_forms(C_MAX) if disc(q) <= 24]
+    check("base rate: every reduced class with D <= 24 occurs in some row", all(q in occurring for q in small),
+          f"({sum(q in occurring for q in small)} of {len(small)})")
+    for r in rows:
+        g2, t = checks(tuple(r["witness"]), tuple(r["q1"]), tuple(r["q2"]), r["s"])
+        assert t and g2 == 2 * r["flux"]
+    # controls: the count must depend on the type condition, and a larger box must add nothing where it is cheap to check
+    small_forms = reduced_forms(4)
+    base = {(r["flux"], tuple(r["q1"]), tuple(r["q2"])) for r in census(forms=small_forms)}
+    wide = {(r["flux"], tuple(r["q1"]), tuple(r["q2"])) for r in census(box=4, forms=small_forms)}
+    check("CONTROL a wider box (|N| <= 4, forms with c <= 4) adds no row", base == wide, f"({len(base)} rows either way)")
+    n_free = sum(1 for _ in census(use_type=False, forms=small_forms))
+    check("CONTROL without the type condition the list is different (forms with c <= 4)", n_free != len(base), f"({n_free} against {len(base)})")
+    cert = None
+    if "--stream2-cert" in argv:
+        cert = pathlib.Path(argv[argv.index("--stream2-cert") + 1])
+        theirs = json.loads(cert.read_text())["result"]["census"]
+        a = {(r["flux"], tuple(map(tuple, r["forms"])), r["n_integer_matrices"]) for r in theirs}
+        b = {(r["flux"], (tuple(r["q1"]), tuple(r["q2"])), r["n_integer_matrices"]) for r in rows}
+        check("equal to the Stream 2 certificate, row by row, including the number of integer matrices", a == b, f"({len(a)} and {len(b)} rows)")
+    out = {"source": "own enumeration (tools/k3k3_census.py); setting and bounds as cited in its docstring",
+           "bounds": {"g2_max": G2_MAX, "c_max": C_MAX, "entry_bound": R}, "n_rows": len(rows), "rows_per_flux": {str(k): v for k, v in sorted(per_flux.items())},
+           "flux_values_with_no_row": absent, "base_rate": f"{sum(q in occurring for q in small)} of {len(small)} reduced classes with D <= 24 occur",
+           "compared_with_stream2_certificate_sha256": hashlib.sha256(cert.read_bytes()).hexdigest() if cert else None, "rows": rows}
+    text_json = json.dumps(out, indent=1) + "\n"
+    text_lean = render_lean(rows)
+    if "--check" in argv:
+        same = OUT_LEAN.exists() and OUT_LEAN.read_text(encoding="utf-8") == text_lean
+        print("K3K3Data.lean:", "up to date" if same else "DIFFERS from the generator")
+        return 0 if (ok and same) else 1
+    if "--emit" in argv and ok:
+        OUT_JSON.write_text(text_json)
+        OUT_LEAN.write_text(text_lean, encoding="utf-8")
+        print("wrote data/k3k3_flux_rows.json and lean/VacuaFilter/K3K3Data.lean")
+    print("VERDICT:", "PASS" if ok else "FAIL")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

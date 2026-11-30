@@ -1,0 +1,88 @@
+{
+ "campaign": "H1-exclusion-v1",
+ "hypothesis_set": "H1 (single runaway)",
+ "reference_nuisance_point": {
+  "Om": 0.3027699652374178,
+  "h": 0.6843158106435483,
+  "wb": 0.022509004290376094
+ },
+ "projection_tolerance": 0.1,
+ "candidates": [
+  {
+   "label": "sqrt(2/7): two-moduli IIB limit (caveated example below the conjectured bound)",
+   "source": "arXiv:2209.11821v3, Table 2 and p. 42",
+   "caveated": true,
+   "lam": 0.5345224838248488,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.9565710055871027,
+   "wa": -0.06402770577758651,
+   "projection_residual": 0.00025515030187817106,
+   "chi2_against_it_if_lcdm_is_true": 1.4074582594623537
+  },
+  {
+   "label": "sqrt(2/3): type IV limit, V ~ A3/s",
+   "source": "arXiv:2209.11821v3, section 3.2, eq. (3.13)",
+   "caveated": false,
+   "lam": 0.816496580927726,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.896961438333477,
+   "wa": -0.14884156362249018,
+   "projection_residual": 0.0009963420917712548,
+   "chi2_against_it_if_lcdm_is_true": 8.266548780863028
+  },
+  {
+   "label": "2/sqrt(5): two-moduli F-theory limit (caveated example below the conjectured bound)",
+   "source": "arXiv:2209.11821v3, Table 5 and p. 42",
+   "caveated": true,
+   "lam": 0.8944271909999159,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.875599728675668,
+   "wa": -0.17834723517006795,
+   "projection_residual": 0.0012535673322735326,
+   "chi2_against_it_if_lcdm_is_true": 12.238530426233343
+  },
+  {
+   "label": "sqrt(2): type II limit, V ~ f^2/s",
+   "source": "arXiv:2209.11821v3, section 3.2, eq. (3.12)",
+   "caveated": false,
+   "lam": 1.4142135623730951,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.6690596809007945,
+   "wa": -0.43791600749605547,
+   "projection_residual": 0.004808012738926615,
+   "chi2_against_it_if_lcdm_is_true": 101.79049438360371
+  },
+  {
+   "label": "sqrt(8/3): 6d volume, negatively curved Einstein manifold",
+   "source": "arXiv:2405.09323v2, p. 50",
+   "caveated": false,
+   "lam": 1.632993161855452,
+   "verdict": "OK",
+   "reason": null,
+   "w0": -0.5394422122486928,
+   "wa": -0.5749636565814957,
+   "projection_residual": 0.032876176636887716,
+   "chi2_against_it_if_lcdm_is_true": 220.95429354067505
+  },
+  {
+   "label": "sqrt(6): type IV limit, V ~ A1/s^3",
+   "source": "arXiv:2209.11821v3, section 3.2, eq. (3.13)",
+   "caveated": false,
+   "lam": 2.449489742783178,
+   "verdict": "REFUSED",
+   "reason": "lambda = 2.449489742783178: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.2766)"
+  },
+  {
+   "label": "sqrt(26/3): consistent truncation of type II supergravity",
+   "source": "arXiv:2405.09323v2, p. 50",
+   "caveated": false,
+   "lam": 2.943920288775949,
+   "verdict": "REFUSED",
+   "reason": "lambda = 2.943920288775949: E(a=1) = 1 cannot be reached (max E^2(1) - 1 = -0.4665)"
+  }
+ ]
+}
