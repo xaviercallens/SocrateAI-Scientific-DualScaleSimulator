@@ -44,9 +44,7 @@ All exit codes read from the run: the thirteen generator checks 0 (the new inter
 (155 jobs); no `sorry` 0; axiom audit 0, **199 theorems audited, 0 failing** (the earlier 135 and 64 new ones: 48 group theorems and 16 assembled statements); lock 0.
 
 **Negative controls** (`--negative-control --reuse-cache`, the `sorry` control red as designed: G1 0, G2 1, G3 1; with one failing theorem, the control itself: 149 audited in the seven-ray-only run, 200 in the final one):
-seven mutations, each makes `lake build` exit 1 — a false fan count (342 and 3 564), a false flagged count (86), a tampered κ entry in the seven- and in the eight-ray data, the flag
-check inverted, the builder reading the wrong entry. The build exit shows that the build fails, not which line failed. The flagged count 344 for eight rays, defined in the gate, was **not run** (it
-duplicates the mechanism of 86 and costs 1.6 hours).
+eight mutations, each makes `lake build` exit 1 — a false fan count (342 and 3 564), a false flagged count (86 and 344), a tampered κ entry in the seven- and in the eight-ray data, the flag check inverted, the builder reading the wrong entry. The build exit shows that the build fails, not which line failed. The flagged count 344 was run on 2026-12-01 after the others (it rebuilds the whole eight-ray chain, about 1.6 hours).
 
 ## 4. What this step does not do
 
