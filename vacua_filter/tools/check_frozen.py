@@ -84,6 +84,13 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricFluxDefs.lean",
     "vacua_filter/lean/VacuaFilter/ToricFluxStatements.lean",
     "vacua_filter/generators/toric_flux.py",
+    # VF-J6 (2026-12-01): intersection numbers of the 7- and 8-ray fans; statements new, outside VF-D12
+    "vacua_filter/lean/VacuaFilter/ToricRayInterDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay7InterData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay7InterStatements.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay8InterData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricRay8InterStatements.lean",
+    "vacua_filter/generators/toric_rays_inter.py",
 ]
 
 
