@@ -109,6 +109,11 @@ def main():
             "false_flux_c2_squared_constant": ("ToricFluxStatements.lean", "576 + 120 * c = 480", "576 + 121 * c = 480"),
             "false_flux_p3_charge": ("ToricFluxStatements.lean", "tadpoleSVW 64 = 972", "tadpoleSVW 64 = 973"),
             "parity_check_inverted": ("ToricFluxDefs.lean", ") % 2 == 0", ") % 2 == 1"),
+            "false_statement_342_ray7_inter": ("ToricRay7InterStatements.lean", "toricRay7I.length = 341 ∧", "toricRay7I.length = 342 ∧"),
+            "false_statement_86_ray7_smooth": ("ToricRay7InterStatements.lean", "p.2.smooth).length = 85", "p.2.smooth).length = 86"),
+            "tampered_kappa_in_ray7_inter_data": ("ToricRay7InterData.lean", "  [⟨56, false, [[0, -1, -1, -1,", "  [⟨56, false, [[0, -1, -1, 0,"),
+            "smooth_flag_check_inverted": ("ToricRayInterDefs.lean", "(s.smooth == b.noForcedCusp)", "(s.smooth != b.noForcedCusp)"),
+            "inter_builder_reads_wrong_entry": ("ToricRayInterDefs.lean", "else if i = l then (s.A.getD i []).getD j 0", "else if i = l then (s.A.getD i []).getD l 0"),
             "tampered_cut_bound_in_data": ("ToricTightData.lean", "\n   [⟨[-2, -2, 1], -1, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,",
                                            "\n   [⟨[-2, -2, 1], 0, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,"),
         }

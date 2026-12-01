@@ -40,6 +40,16 @@ import VacuaFilter.ToricTight8Proofs
 import VacuaFilter.ToricFluxDefs
 import VacuaFilter.ToricFluxStatements
 import VacuaFilter.ToricFluxProofs
+-- toric_rays_inter.py: generated imports below
+import VacuaFilter.ToricRayInterDefs
+import VacuaFilter.ToricRay7InterData
+import VacuaFilter.ToricRay7InterStatements
+import VacuaFilter.ToricRay7InterProofsG0
+import VacuaFilter.ToricRay7InterProofsG1
+import VacuaFilter.ToricRay7InterProofsG2
+import VacuaFilter.ToricRay7InterProofsG3
+import VacuaFilter.ToricRay7InterProofsG4
+import VacuaFilter.ToricRay7InterProofs
 -- toric_rays.py: generated imports below
 import VacuaFilter.ToricRayDefs
 import VacuaFilter.ToricRay7Data

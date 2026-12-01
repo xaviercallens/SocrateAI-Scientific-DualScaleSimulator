@@ -70,18 +70,21 @@
    "tampered_witness_in_ray7_data": 1,
    "false_flux_c2_squared_constant": 1,
    "false_flux_p3_charge": 1,
-   "parity_check_inverted": 1
+   "parity_check_inverted": 1,
+   "false_statement_342_ray7_inter": 1,
+   "false_statement_86_ray7_smooth": 1,
+   "tampered_kappa_in_ray7_inter_data": 1,
+   "smooth_flag_check_inverted": 1,
+   "inter_builder_reads_wrong_entry": 1
   },
   "as_designed": true,
   "run_now": [
-   "false_flux_c2_squared_constant",
-   "false_flux_p3_charge",
-   "false_statement_342_ray7_fans",
-   "false_statement_ray8_admitted_2199",
-   "parity_check_inverted",
-   "tampered_witness_in_ray7_data",
-   "verdict_check_inverted"
+   "false_statement_342_ray7_inter",
+   "false_statement_86_ray7_smooth",
+   "inter_builder_reads_wrong_entry",
+   "smooth_flag_check_inverted",
+   "tampered_kappa_in_ray7_inter_data"
   ],
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n136 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n149 theorems audited, 1 failing"
  }
 }
