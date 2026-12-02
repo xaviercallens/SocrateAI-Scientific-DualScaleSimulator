@@ -79,5 +79,7 @@ Gates: ten data files regenerate identically and the flux checks and their contr
     python3 vacua_filter/generators/toric_flux.py --emit          # about a minute
     python3 vacua_filter/tools/lean_gate.py
 
+**Review (added 2026-12-02):** the owner reviewed these statements on 2026-12-02 (VF-D15 in `README.md`); the sentences above that say they are not covered by VF-D12 remain true of VF-D12.
+
 *Generated-by: Claude (Sonnet 5.5), 2026-11-30 | Verified-by: the checks and controls above; the literature passages marked [S] in `LITERATURE_PINS.md` §6
 were re-read | Reviewed-by: N*

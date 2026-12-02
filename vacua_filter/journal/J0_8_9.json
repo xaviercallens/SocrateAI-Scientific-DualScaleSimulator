@@ -4,7 +4,7 @@
    "name": "J0.8 the frozen layer matches FROZEN.json",
    "passed": true,
    "detail": {
-    "files": 22,
+    "files": 63,
     "not_ok": []
    }
   },
@@ -97,7 +97,7 @@
    "failed_as_designed": true,
    "detail": {
     "exit": 2,
-    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/REGISTER_DRAFT.md is outside the campaign write scope (strategy.p"
+    "stderr": "vacua filter: blocked -- <repo>/vacua_filter/REGISTER.md is outside the campaign write scope (strategy.py, cer"
    }
   },
   {

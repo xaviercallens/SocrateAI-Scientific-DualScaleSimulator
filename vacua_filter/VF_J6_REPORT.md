@@ -61,4 +61,6 @@ eight mutations, each makes `lake build` exit 1 — a false fan count (342 and 3
     python3 vacua_filter/generators/toric_rays_inter.py --check-lean --workers 4      # about 12 minutes
     python3 vacua_filter/tools/lean_gate.py                                            # about 1.5 hours with a cold cache
 
+**Review (added 2026-12-02):** the owner reviewed these statements on 2026-12-02 (VF-D15 in `README.md`); the sentences above that say they are not covered by VF-D12 remain true of VF-D12.
+
 *Generated-by: Claude (Sonnet 5.5), 2026-12-01 | Verified-by: the gates and controls above, exit codes read from the runs | Reviewed-by: N*

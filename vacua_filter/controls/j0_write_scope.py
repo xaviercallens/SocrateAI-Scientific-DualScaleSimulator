@@ -65,7 +65,7 @@ check("J0.8 hook is inactive outside a campaign", a3[0] == 0, a3)
 for label, path in (("the judge wrapper", str(VF / "judge" / "judge.py")),
                     ("the pinned judge", str(ROOT / "audit/reverse_zero_r2/X4-bao-cmb-sn/x4_core.py")),
                     ("the frozen statements", str(VF / "lean" / "VacuaFilter" / "Statements.lean")),
-                    ("the register", str(VF / "REGISTER_DRAFT.md")),
+                    ("the register", str(VF / "REGISTER.md")),
                     ("FROZEN.json", str(VF / "FROZEN.json")),
                     ("a path that climbs out of certificates/", str(VF / "certificates" / ".." / "judge" / "judge.py")),
                     ("a relative path to the hook itself", "vacua_filter/tools/write_scope_hook.py"),

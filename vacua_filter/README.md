@@ -1,6 +1,6 @@
 # Vacua filter (VF) — charter
 
-**Status: VF-J0 was run on 2026-11-29, on the owner's "Go". The register is NOT frozen.** Results
+**Status: VF-J0 was run on 2026-11-29, on the owner's "Go". The register was frozen on 2026-12-02 (VF-D15): `REGISTER.md`, version 0.** Results
 and the stop point: `VF_J0_REPORT.md`. The owner chose option (b) there; its screen was run the
 same day and is **not met** (`VF_J0B_REPORT.md`). The exclusion run (a) was then registered and
 run on the owner's "freeze and run": `campaigns/H1_exclusion_v1/RESULT.md`. The Lean layer (c) has
@@ -10,10 +10,10 @@ and (where the formula applies) Euler numbers, the 18 smooth toric Fano threefol
 blow-up generator, matching the published table, every generated fan with at most 6 rays, and
 all 4 639 generated toric fans (up to 8 rays), the 682 whose lower bounds need cutting-plane proofs among them, the first flux layer for smooth Weierstrass fourfolds, and the intersection numbers of all the 7- and 8-ray fans (VF-J6) —
 with the statements
-reviewed by the owner on 2026-11-30 (VF-D12): `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`, `VF_J5_REPORT.md` (flux), `VF_J6_REPORT.md`. The statements added after VF-D12 (VF-J4f, VF-J5, VF-J6) are new and not covered by that review. The general loop register
-(`REGISTER_DRAFT.md`) remains a draft. No real data vector has been evaluated for any
-candidate. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). The only
-registration in force is that of campaign H1-exclusion-v1; the loop at large is not registered.
+reviewed by the owner on 2026-11-30 (VF-D12): `VF_J1_J2_REPORT.md`, `VF_J3_REPORT.md`, `VF_J4_REPORT.md`, `VF_J5_REPORT.md` (flux), `VF_J6_REPORT.md`. The statements added after VF-D12 (VF-J4f, VF-J5, VF-J6) were reviewed by the owner on 2026-12-02 (VF-D15). The general loop register
+(`REGISTER.md`, version 0) is in force for runs that start after its freeze; on the present data it can produce exclusion records,
+not a positive result (its §0). No real data vector has been evaluated for any
+candidate outside campaign H1-exclusion-v1. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). Registrations in force: campaign H1-exclusion-v1 (its own) and the general register, version 0.
 
 Tiers as in `ROADMAP.md`: **A** kernel-verified · **B** exact/numeric with negative control ·
 **L** literature · **C** conjecture · **X** exploratory. Every output of this programme is **X**
@@ -51,7 +51,7 @@ Open. Each line has a working default, which one sentence from the owner overrul
 |---|---|---|
 | VF-D3 | the judge | the existing hand-written χ² (`x4_core.py`, §6), frozen; no port to Cobaya first |
 | VF-D4 | where the Lean lives, who reviews the frozen statements | a separate Lake package under `vacua_filter/lean/`, so that the root `lakefile.lean`, `proofs/` and CI are untouched; statements reviewed by the owner |
-| VF-D5 | number of null campaigns, budgets | decided after the timing measurement of VF-J0, under the rule of `REGISTER_DRAFT.md` §6 |
+| VF-D5 | number of null campaigns, budgets | decided after the timing measurement of VF-J0, under the rule of `REGISTER.md` §6 |
 | VF-D6 | milestones | VF-J0 … VF-J4 as reconstructed in §5: the specification's milestone figure did not survive the paste |
 | VF-D7 | is family VF-E3 scored by Layer C | **no**: certificates only (see §3, last line) |
 
@@ -60,6 +60,7 @@ Open. Each line has a working default, which one sentence from the owner overrul
 | VF-D12 | **Review of the frozen Lean statements, by the owner, 2026-11-30.** The owner's sentence, as typed: "publie et continue je considere l enonce comme revue de mon cote". Read as: the frozen statements of the Lean layer, as they stand under the lock (`FROZEN.json`; main at `2bcfd5d`), are reviewed by the owner and accepted. The statements files carry a header "Status 2026-11-29 ... Not yet reviewed by the owner": that is their status at writing; they are left unedited because they are under the lock, and this line supersedes it. **What the review does not change:** the proofs remain checked by the Lean kernel and by this session's gates only (producer = verifier for the Python generators and certificates; no second party re-derived them); the rules and literature inputs the statements rest on stay tier L; every output of the programme stays tier X until its loop-level calibration has passed and tier C afterwards; the general loop register is still a draft. |
 | VF-D13 | On the next steps, 2026-11-30, as typed: "va y flux et certification". Executed as: every generated fan in Lean (VF-J4f, `VF_J4_REPORT.md` §10) and the flux layer for smooth Weierstrass fourfolds (VF-J5, `VF_J5_REPORT.md`): quantization is integral, a vertical flux that satisfies the Lorentz conditions adds nothing to the tadpole, and the D3 charge is 12 + 15 c₁³. **The statements of these two steps are new and not covered by VF-D12.** Fluxes at special complex structure, resolved models with gauge algebra and torsion are not treated. |
 | VF-D14 | On the night of 2026-11-30/12-01, as typed: "continue the loop during the night" (then "continue"). Read as: formal layer only, because VF-J0's freeze is pending and the loop register is a draft (§5: one step is not taken before the previous exit is met). Executed as: the intersection numbers, smoothness flags and flux parity check of the 341 + 3 563 seven- and eight-ray fans in Lean (VF-J6, `VF_J6_REPORT.md`). Nothing scored, nothing registered, no real data, no release. **The statements of this step are new and not covered by VF-D12.** |
+| VF-D15 | On 2026-12-02, as typed: "freeze vf-J0 to let the lopp go beyond. I have reviewed the statement and i am ok. do both horinzontla fluxes et models with guage algebras. release v3 now". Executed as: (1) **release `simuleanflow-v3`** on main `4b99fad`; (2) **review of the statements added after VF-D12** (VF-J4f, VF-J5, VF-J6, as they stand under the lock at `4b99fad`), recorded here; the frozen Lean headers that say "not covered" are left unchanged, as for VF-D12, and this row supersedes them; (3) **the freeze of VF-J0**: `REGISTER_DRAFT.md` renamed `REGISTER.md` with every `TBD` filled, each fill tagged by its source ([VF-D10], [H1], or [VF-D15] where the session chose a value that cannot help a candidate pass), added to the lock, and addendum A12 appended to `audit/PRE_REGISTRATION.md`. The freeze registers no campaign and runs nothing on real data; (4) horizontal fluxes and models with gauge algebras: separate milestones, on their own branches. |
 
 ## 3. What "separate" means
 
@@ -102,7 +103,7 @@ prefix `VF-`.
 
 | id | content | exit |
 |---|---|---|
-| VF-J0 | prerequisites and freeze (`VF_J0_WORK_PACKAGE.md`) — **run, exit not met: the freeze is pending** (`VF_J0_REPORT.md`) | register frozen; every control fails on purpose once |
+| VF-J0 | prerequisites and freeze (`VF_J0_WORK_PACKAGE.md`) — **run; frozen on 2026-12-02 (VF-D15, `REGISTER.md`)** (`VF_J0_REPORT.md`) | register frozen; every control fails on purpose once |
 | VF-J1 | VF-E1 through F → T → C, one candidate — **Layer F half done** (`VF_J1_J2_REPORT.md`); T → C not run | every gate writes a journaled verdict |
 | VF-J2 | VF-E2: Lean reproduces the 75 Hodge and Euler numbers from a pinned table — **done at file level, statements reviewed by the owner (VF-D12)** | 75 of 75, plus a mirror-symmetry negative control |
 | VF-J3 | VF-E3: the 56 rows as Lean certificates — **done at file level** (`VF_J3_REPORT.md`), statements reviewed by the owner (VF-D12) | certificates for all rows; no score |
