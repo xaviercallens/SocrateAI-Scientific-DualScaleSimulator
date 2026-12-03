@@ -156,11 +156,13 @@ def main():
         g0k = run([sys.executable, VF / "generators" / "toric_flux.py", "--selftest"], VF.parent)
         g0l = run([sys.executable, VF / "generators" / "toric_rays_inter.py", "--check-lean", "--workers", "4"], VF.parent)
         g0m = run([sys.executable, VF / "generators" / "toric_rays_inter.py", "--selftest"], VF.parent)
+        g0n = run([sys.executable, VF / "generators" / "toric_gauge.py", "--selftest"], VF.parent)
+        g0o = run([sys.executable, VF / "generators" / "toric_hflux.py", "--selftest"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
         allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
                 "G0_toric_intersections_generated": g0d, "G0_toric_fano_generated": g0e, "G0_toric_small_generated": g0f,
-                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, "G0_toric_rays_generated": g0i, "G0_flux_checks": g0j, "G0_flux_selftest": g0k, "G0_toric_rays_inter_generated": g0l, "G0_toric_rays_inter_selftest": g0m, **g, "G4_frozen": g4}
+                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, "G0_toric_rays_generated": g0i, "G0_flux_checks": g0j, "G0_flux_selftest": g0k, "G0_toric_rays_inter_generated": g0l, "G0_toric_rays_inter_selftest": g0m, "G0_gauge_selftest": g0n, "G0_hflux_selftest": g0o, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))
