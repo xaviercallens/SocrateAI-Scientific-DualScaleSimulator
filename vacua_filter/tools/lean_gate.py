@@ -121,6 +121,13 @@ def main():
             "false_hflux_p3_tadpole": ("ToricHFluxStatements.lean", "some [92, 92, 92, 92]", "some [92, 92, 92, 93]"),
             "hflux_strictly_positive": ("ToricHFluxDefs.lean", "decide (0 ≤ t.hfluxT n i)", "decide (0 < t.hfluxT n i)"),
             "hflux_budget_one_sixth": ("ToricHFluxDefs.lean", "decide (t.hfluxT n i ≤ tadpoleSVW t.c1cube)", "decide (6 * t.hfluxT n i ≤ tadpoleSVW t.c1cube)"),
+            "ivs_always_e6": ("ToricGaugeDefs.lean", "then .e6 else .f4)", "then .e6 else .e6)"),
+            "false_gauge_total_830_su2": ("ToricGaugeStatements.lean", "= [829, 69, 343, 0, 46, 102, 2, 0, 0]", "= [830, 69, 343, 0, 46, 102, 2, 0, 0]"),
+            "gauge_entry_dropped": ("ToricGaugeData.lean", "def toricRay7G_6 : List (Base × List GDiv) :=\n  toricRay7_6.zip\n  [[⟨3, .su2, []⟩],",
+                                    "def toricRay7G_6 : List (Base × List GDiv) :=\n  toricRay7_6.zip\n  [[],"),
+            "tampered_slice_certificate": ("ToricGaugeData.lean", "⟨3, .so8, [⟨4, -2, [2, -4, -4], [], true, [⟨1, [0, 0, 0, 0, 0, 0, 0], -1⟩",
+                                           "⟨3, .so8, [⟨4, -2, [2, -4, -4], [], true, [⟨1, [0, 0, 0, 0, 0, 0, 0], 0⟩"),
+            "false_mt_n7_e6": ("ToricGaugeStatements.lean", '("P1_bundle_over_P2_n7", true, [.f4])', '("P1_bundle_over_P2_n7", true, [.e6])'),
             "tampered_cut_bound_in_data": ("ToricTightData.lean", "\n   [⟨[-2, -2, 1], -1, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,",
                                            "\n   [⟨[-2, -2, 1], 0, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,"),
         }
@@ -163,11 +170,12 @@ def main():
         g0n = run([sys.executable, VF / "generators" / "toric_gauge.py", "--selftest"], VF.parent)
         g0o = run([sys.executable, VF / "generators" / "toric_hflux.py", "--selftest"], VF.parent)
         g0p = run([sys.executable, VF / "generators" / "toric_hflux.py", "--check-lean"], VF.parent)
+        g0q = run([sys.executable, VF / "generators" / "toric_gauge.py", "--check-lean"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
         allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
                 "G0_toric_intersections_generated": g0d, "G0_toric_fano_generated": g0e, "G0_toric_small_generated": g0f,
-                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, "G0_toric_rays_generated": g0i, "G0_flux_checks": g0j, "G0_flux_selftest": g0k, "G0_toric_rays_inter_generated": g0l, "G0_toric_rays_inter_selftest": g0m, "G0_gauge_selftest": g0n, "G0_hflux_selftest": g0o, "G0_hflux_lean_generated": g0p, **g, "G4_frozen": g4}
+                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, "G0_toric_rays_generated": g0i, "G0_flux_checks": g0j, "G0_flux_selftest": g0k, "G0_toric_rays_inter_generated": g0l, "G0_toric_rays_inter_selftest": g0m, "G0_gauge_selftest": g0n, "G0_hflux_selftest": g0o, "G0_hflux_lean_generated": g0p, "G0_gauge_lean_generated": g0q, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

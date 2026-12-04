@@ -17,14 +17,15 @@
    "G0_gauge_selftest": 0,
    "G0_hflux_selftest": 0,
    "G0_hflux_lean_generated": 0,
+   "G0_gauge_lean_generated": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "Build completed successfully (206 jobs).",
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n255 theorems audited, 0 failing",
-  "theorems_audited": 255,
+  "G1_tail": "Build completed successfully (266 jobs).",
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n334 theorems audited, 0 failing",
+  "theorems_audited": 334,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -87,15 +88,21 @@
    "false_statement_113_hflux_zeros": 1,
    "false_hflux_p3_tadpole": 1,
    "hflux_strictly_positive": 1,
-   "hflux_budget_one_sixth": 1
+   "hflux_budget_one_sixth": 1,
+   "ivs_always_e6": 1,
+   "false_gauge_total_830_su2": 1,
+   "gauge_entry_dropped": 1,
+   "tampered_slice_certificate": 1,
+   "false_mt_n7_e6": 1
   },
   "as_designed": true,
   "run_now": [
-   "false_hflux_p3_tadpole",
-   "false_statement_113_hflux_zeros",
-   "hflux_budget_one_sixth",
-   "hflux_strictly_positive"
+   "false_gauge_total_830_su2",
+   "false_mt_n7_e6",
+   "gauge_entry_dropped",
+   "ivs_always_e6",
+   "tampered_slice_certificate"
   ],
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n256 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n335 theorems audited, 1 failing"
  }
 }
