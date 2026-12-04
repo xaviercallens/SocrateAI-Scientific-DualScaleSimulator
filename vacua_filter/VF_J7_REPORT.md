@@ -78,6 +78,8 @@ These statements are **new and not reviewed** by the owner; they are in the lock
 - **Resolved models.** The Euler number, c₂ and the flux quantization of the resolved fourfold (half-integral quanta become possible) need an
   explicit resolution and a pinned formula for each algebra; none is computed here. Without them the D3 tadpole of these 1 318 fans is not known.
 - Matter at codimension two, Mordell–Weil and abelian factors, torsion; the (4, 6) points at codimension three beyond VF-J4's checks.
+- Two results of §2 stay tier B (Python only, no Lean statement): the number of fans carrying an algebra (1 318), and the several-factor
+  result (70 fans; on intersecting divisors only g₂ ⊕ su(2), su(2) ⊕ su(2), su(2) ⊕ su(3)). Lean states the counts by divisor.
 - That the generated fans are all toric bases (they are not a classification), or that any of these models is physical.
 
 ## 5. Reproduce
@@ -87,4 +89,5 @@ These statements are **new and not reviewed** by the owner; they are in the lock
     python3 vacua_filter/generators/toric_gauge.py --emit-lean     # then build: lake build VacuaFilter (in vacua_filter/lean)
 
 *Generated-by: Claude (Opus 5.5), 2026-12-02, with a reading agent | Verified-by: the comparison and controls above; the [S] passages of
-`LITERATURE_PINS.md` §7 re-read by the session's main author | Reviewed-by: N*
+`LITERATURE_PINS.md` §7 re-read by the session's main author; 2026-12-04, §3 in Lean: `tools/lean_gate.py` all gates exit 0
+(334 theorems audited, 0 failing), five mutation controls fail to build (checked by build exit code) | Reviewed-by: N*
