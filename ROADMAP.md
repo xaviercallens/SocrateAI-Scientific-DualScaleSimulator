@@ -81,10 +81,11 @@ search and is **unpinned**: pin it (in LeanMaster `papers/foundations/`) before 
   `briefs/STREAM2_DEC2026_ATTRACTOR_SELECTOR_RECONCILIATION_2026_12_04.md`, K3 PR #105):
   - **Within cooper_s7 it is already adopted.** AM-8's SEL-D (minimal |disc T| within a family) picks the same surface, D = −3,
     T = A₂, the X₃ of LeanMaster's `smallest_black_hole`. The agreement is forced, so it is not corroboration.
-  - **Across families it is not.** Choosing X₃ over X₄ (cooper_s10's pick, D = −4) orders the families by |D|. C6 and ledger
-    items 8, 9 and 13 bar that until T0 writes a text.
-  - **The owner chooses** option A (pairing, no ranking), B (amendment AM-10) or C (defer), and gives the fallback's failure
-    criterion. `SELECTOR.md` is a draft in that repository.
+  - **Across families: decided 2026-12-04, option B** (D44′; the owner's words: "va pour B considerant notre nouvelle capacite de
+    tester plus avec notre boucle"). Amendment AM-10 to C6 and ledger item 15: minimal |disc T| across the Tier-A register selects
+    X₃ (cooper_s7, D = −3). X₄ (cooper_s10, D = −4) is its paired control arm. It is a selector rule, not a score. Checked by
+    `check_C6_selector_crossfamily.py` (10 controls).
+  - **Still open:** the fallback's failure criterion and the Arm template. `SELECTOR.md` stays a draft until the owner gives them.
   - Here, as before: no K3-selection claim. The output reads "selected by the attractor criterion".
 
 ### Working rule "what condenses?" (Tier C, decided with the owner)
@@ -131,7 +132,7 @@ does fail to force a transition.
 | item | repository | state on this machine |
 |---|---|---|
 | WP1, WP4, D2 kernel, q-series bridge (chapter 40: 1/Φ₁₀, Göttsche numbers, immortal counts), Physlib overlap | Agora-LeanMaster (`DualScaleDyons` is the closest existing module) | cloned; local `main` behind origin |
-| `SELECTOR.md` (draft, K3 PR #105), D3, Arm template, charge-ratio test | Agora-K3-DarkMatter (Stream 2, selection and geometry) | cloned |
+| `SELECTOR.md` (draft; scope = AM-10, K3 PR #105), D3, Arm template, charge-ratio test | Agora-K3-DarkMatter (Stream 2, selection and geometry) | cloned |
 | "what condenses?" tests, E0 / E0-D / twin, E2/E3 registrations | this repository (dual-scale hypothesis) | here |
 | items addressed to QuantumFluids | QuantumFluids | **not cloned here** |
 

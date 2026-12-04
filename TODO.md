@@ -8,8 +8,8 @@ Owner actions (nothing below them starts without them):
 
 - [ ] **(owner) Point to the "Chandrasekaran × SocrateAI" memo** — WP1–WP7, D2 and D3 refer to it; it is in none of the repositories
       on this machine.
-- [ ] **(owner) Answer K3 PR #105, then freeze `SELECTOR.md`** — option A (pairing), B (AM-10, cross-family) or C (defer);
-      the fallback's failure criterion; the Arm template. Within cooper_s7 the attractor selector is already AM-8's SEL-D.
+- [x] **(owner) Selector scope — answered 2026-12-04: option B** (AM-10, D44′; executed in K3 PR #105).
+- [ ] **(owner) Freeze `SELECTOR.md`** — still needs the fallback's failure criterion and the Arm template.
 - [ ] **(owner) Freeze `forced_transition_at_geometric_mean`** (statement in ROADMAP; paper check done, not a proof) and say which
       repository carries it (LeanMaster or the LeanProposal; it needs Mathlib).
 - [ ] **(owner) Merge VF PR #13** (`gh pr merge 13 --repo xaviercallens/SocrateAI-Scientific-DualScaleSimulator --squash`), then the
