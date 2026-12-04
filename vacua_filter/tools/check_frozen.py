@@ -97,6 +97,11 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricHFluxDefs.lean",
     "vacua_filter/lean/VacuaFilter/ToricHFluxStatements.lean",
     "vacua_filter/generators/toric_hflux.py",
+    # VF-J7 (2026-12-04): gauge algebras on the toric divisors in Lean; statements new, not reviewed by the owner
+    "vacua_filter/lean/VacuaFilter/ToricGaugeDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricGaugeData.lean",
+    "vacua_filter/lean/VacuaFilter/ToricGaugeStatements.lean",
+    "vacua_filter/generators/toric_gauge.py",
 ]
 
 
