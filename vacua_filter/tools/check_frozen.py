@@ -93,6 +93,10 @@ FILES = [
     "vacua_filter/generators/toric_rays_inter.py",
     # the general register, version 0, frozen at the exit of VF-J0 (2026-12-02, owner: "freeze vf-J0", VF-D15)
     "vacua_filter/REGISTER.md",
+    # VF-J8 (2026-12-04): horizontal-flux budget and BCV tadpoles in Lean; statements new, not reviewed by the owner
+    "vacua_filter/lean/VacuaFilter/ToricHFluxDefs.lean",
+    "vacua_filter/lean/VacuaFilter/ToricHFluxStatements.lean",
+    "vacua_filter/generators/toric_hflux.py",
 ]
 
 

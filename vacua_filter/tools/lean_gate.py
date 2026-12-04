@@ -117,6 +117,10 @@ def main():
             "tampered_kappa_in_ray7_inter_data": ("ToricRay7InterData.lean", "  [⟨56, false, [[0, -1, -1, -1,", "  [⟨56, false, [[0, -1, -1, 0,"),
             "smooth_flag_check_inverted": ("ToricRayInterDefs.lean", "(s.smooth == b.noForcedCusp)", "(s.smooth != b.noForcedCusp)"),
             "inter_builder_reads_wrong_entry": ("ToricRayInterDefs.lean", "else if i = l then (s.A.getD i []).getD j 0", "else if i = l then (s.A.getD i []).getD l 0"),
+            "false_statement_113_hflux_zeros": ("ToricHFluxStatements.lean", "hfluxZerosI toricRay8I = 112", "hfluxZerosI toricRay8I = 113"),
+            "false_hflux_p3_tadpole": ("ToricHFluxStatements.lean", "some [92, 92, 92, 92]", "some [92, 92, 92, 93]"),
+            "hflux_strictly_positive": ("ToricHFluxDefs.lean", "decide (0 ≤ t.hfluxT n i)", "decide (0 < t.hfluxT n i)"),
+            "hflux_budget_one_sixth": ("ToricHFluxDefs.lean", "decide (t.hfluxT n i ≤ tadpoleSVW t.c1cube)", "decide (6 * t.hfluxT n i ≤ tadpoleSVW t.c1cube)"),
             "tampered_cut_bound_in_data": ("ToricTightData.lean", "\n   [⟨[-2, -2, 1], -1, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,",
                                            "\n   [⟨[-2, -2, 1], 0, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,"),
         }
@@ -158,11 +162,12 @@ def main():
         g0m = run([sys.executable, VF / "generators" / "toric_rays_inter.py", "--selftest"], VF.parent)
         g0n = run([sys.executable, VF / "generators" / "toric_gauge.py", "--selftest"], VF.parent)
         g0o = run([sys.executable, VF / "generators" / "toric_hflux.py", "--selftest"], VF.parent)
+        g0p = run([sys.executable, VF / "generators" / "toric_hflux.py", "--check-lean"], VF.parent)
         g = gates(PKG)
         g4 = run([sys.executable, VF / "tools" / "check_frozen.py"], VF.parent)
         allg = {"G0_data_generated": g0, "G0_k3k3_data_generated": g0b, "G0_toric_data_generated": g0c,
                 "G0_toric_intersections_generated": g0d, "G0_toric_fano_generated": g0e, "G0_toric_small_generated": g0f,
-                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, "G0_toric_rays_generated": g0i, "G0_flux_checks": g0j, "G0_flux_selftest": g0k, "G0_toric_rays_inter_generated": g0l, "G0_toric_rays_inter_selftest": g0m, "G0_gauge_selftest": g0n, "G0_hflux_selftest": g0o, **g, "G4_frozen": g4}
+                "G0_toric_tight_generated": g0g, "G0_toric_tight8_generated": g0h, "G0_toric_rays_generated": g0i, "G0_flux_checks": g0j, "G0_flux_selftest": g0k, "G0_toric_rays_inter_generated": g0l, "G0_toric_rays_inter_selftest": g0m, "G0_gauge_selftest": g0n, "G0_hflux_selftest": g0o, "G0_hflux_lean_generated": g0p, **g, "G4_frozen": g4}
         codes = {k: v[0] for k, v in allg.items()}
         for k, (rc, text) in allg.items():
             print(f"{k}: exit {rc}\n    " + tail(text, 3).replace("\n", "\n    "))

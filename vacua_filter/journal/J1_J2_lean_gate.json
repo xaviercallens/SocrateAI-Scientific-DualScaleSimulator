@@ -16,14 +16,15 @@
    "G0_toric_rays_inter_selftest": 0,
    "G0_gauge_selftest": 0,
    "G0_hflux_selftest": 0,
+   "G0_hflux_lean_generated": 0,
    "G1_build": 0,
    "G2_sorry_grep": 0,
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "Build completed successfully (155 jobs).",
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n199 theorems audited, 0 failing",
-  "theorems_audited": 199,
+  "G1_tail": "Build completed successfully (206 jobs).",
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n255 theorems audited, 0 failing",
+  "theorems_audited": 255,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -82,12 +83,19 @@
    "inter_builder_reads_wrong_entry": 1,
    "false_statement_3564_ray8_inter": 1,
    "tampered_kappa_in_ray8_inter_data": 1,
-   "false_statement_344_ray8_smooth": 1
+   "false_statement_344_ray8_smooth": 1,
+   "false_statement_113_hflux_zeros": 1,
+   "false_hflux_p3_tadpole": 1,
+   "hflux_strictly_positive": 1,
+   "hflux_budget_one_sixth": 1
   },
   "as_designed": true,
   "run_now": [
-   "false_statement_344_ray8_smooth"
+   "false_hflux_p3_tadpole",
+   "false_statement_113_hflux_zeros",
+   "hflux_budget_one_sixth",
+   "hflux_strictly_positive"
   ],
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n200 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n256 theorems audited, 1 failing"
  }
 }
