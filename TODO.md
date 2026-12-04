@@ -8,8 +8,8 @@ Owner actions (nothing below them starts without them):
 
 - [ ] **(owner) Point to the "Chandrasekaran × SocrateAI" memo** — WP1–WP7, D2 and D3 refer to it; it is in none of the repositories
       on this machine.
-- [ ] **(owner) Freeze `SELECTOR.md`** — attractor selector (X₃ = Inose(E_ω × E_ω), D = −3), control arm X₄ (D = −4), fallback
-      Fricke fixed point with its pre-registered failure criterion; confirm the wording "selected by the attractor criterion".
+- [ ] **(owner) Answer K3 PR #105, then freeze `SELECTOR.md`** — option A (pairing), B (AM-10, cross-family) or C (defer);
+      the fallback's failure criterion; the Arm template. Within cooper_s7 the attractor selector is already AM-8's SEL-D.
 - [ ] **(owner) Freeze `forced_transition_at_geometric_mean`** (statement in ROADMAP; paper check done, not a proof) and say which
       repository carries it (LeanMaster or the LeanProposal; it needs Mathlib).
 - [ ] **(owner) Merge VF PR #13** (`gh pr merge 13 --repo xaviercallens/SocrateAI-Scientific-DualScaleSimulator --squash`), then the
@@ -31,7 +31,7 @@ Blocked:
 - [ ] WP1, WP4, D2 kernel (M6) — need the Chandrasekaran memo.
 - [ ] Charge-ratio test (M10 b, c) — blocked until the reader agent has shown that our charge conventions are in the same duality frame
       as arXiv 2605.30417 (Sen, arXiv 2606.17149, signals a frame difference).
-- [ ] D3 computations (M7) — after `SELECTOR.md` is frozen.
+- [ ] D3 computations (M7) — need no selector (the K3 brief says so); waiting only for a go in the K3 repository.
 
 Next:
 

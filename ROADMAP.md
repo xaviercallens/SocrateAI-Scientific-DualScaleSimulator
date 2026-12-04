@@ -77,9 +77,15 @@ search and is **unpinned**: pin it (in LeanMaster `papers/foundations/`) before 
   template file is not found in the repositories on disk — to locate).
 - **Fallback:** the symmetric selector (Fricke fixed point on the K3 period modulus), ambiguous from N = 7 (W₇ has two fixed points);
   activated only if the attractor selector fails its paired control, with the failure criterion pre-registered in `SELECTOR.md`.
-- **How it sits with the standing rule "no K3-selection claim":** the attractor criterion is an adopted convention; its output reads
-  "selected by the attractor criterion", not "selected by nature" or by data. Earlier results stay as recorded (level 12 fitted, not
-  forced; the K3×T² restart routes negative as selectors). **To confirm by the owner** when `SELECTOR.md` is frozen.
+- **How it sits with the K3 ledger** (Agora-K3-DarkMatter `CLAUDE.md`, re-read 2026-12-04; brief
+  `briefs/STREAM2_DEC2026_ATTRACTOR_SELECTOR_RECONCILIATION_2026_12_04.md`, K3 PR #105):
+  - **Within cooper_s7 it is already adopted.** AM-8's SEL-D (minimal |disc T| within a family) picks the same surface, D = −3,
+    T = A₂, the X₃ of LeanMaster's `smallest_black_hole`. The agreement is forced, so it is not corroboration.
+  - **Across families it is not.** Choosing X₃ over X₄ (cooper_s10's pick, D = −4) orders the families by |D|. C6 and ledger
+    items 8, 9 and 13 bar that until T0 writes a text.
+  - **The owner chooses** option A (pairing, no ranking), B (amendment AM-10) or C (defer), and gives the fallback's failure
+    criterion. `SELECTOR.md` is a draft in that repository.
+  - Here, as before: no K3-selection claim. The output reads "selected by the attractor criterion".
 
 ### Working rule "what condenses?" (Tier C, decided with the owner)
 
@@ -99,7 +105,7 @@ does fail to force a transition.
    |log(ℓ/s)|, (c) S_XX = S_X̃X̃ at the self-dual point — including `forced_transition_at_geometric_mean` once frozen;
    `docs/PHYSLIB_OVERLAP.md`: each of our modules against Physlib (duplicate / complementary / absent), no code. Exit: the five gates
    per Lean item, the overlap table committed. *Blocked in part: WP1, WP4 and D2 need the Chandrasekaran memo.*
-7. **M7 — selector frozen, then D3** (K3 programme repository). `SELECTOR.md` with the decision above and the fallback's failure
+7. **M7 — selector frozen, then D3** (Agora-K3-DarkMatter; D3 needs no selector and may start first). `SELECTOR.md` with the decision above and the fallback's failure
    criterion, **frozen by the owner**; then the fixed points of W_N and the Gauss–Bonnet arithmetic for Γ₀(7)+7 and Γ₀(10)+. Exit:
    `SELECTOR.md` at a tag; the computations with a negative control.
 8. **M8 — E0-D, public data before hardware** (this repository, `data/public/AA_OLC/`). Inventory of the Zenodo archive of the
@@ -125,7 +131,7 @@ does fail to force a transition.
 | item | repository | state on this machine |
 |---|---|---|
 | WP1, WP4, D2 kernel, q-series bridge (chapter 40: 1/Φ₁₀, Göttsche numbers, immortal counts), Physlib overlap | Agora-LeanMaster (`DualScaleDyons` is the closest existing module) | cloned; local `main` behind origin |
-| `SELECTOR.md`, D3, Arm template, charge-ratio test | K3 programme (Agora-K3-DarkMatter or LeanFlow — owner to confirm) | cloned |
+| `SELECTOR.md` (draft, K3 PR #105), D3, Arm template, charge-ratio test | Agora-K3-DarkMatter (Stream 2, selection and geometry) | cloned |
 | "what condenses?" tests, E0 / E0-D / twin, E2/E3 registrations | this repository (dual-scale hypothesis) | here |
 | items addressed to QuantumFluids | QuantumFluids | **not cloned here** |
 
