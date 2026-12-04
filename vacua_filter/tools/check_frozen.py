@@ -91,6 +91,8 @@ FILES = [
     "vacua_filter/lean/VacuaFilter/ToricRay8InterData.lean",
     "vacua_filter/lean/VacuaFilter/ToricRay8InterStatements.lean",
     "vacua_filter/generators/toric_rays_inter.py",
+    # the general register, version 0, frozen at the exit of VF-J0 (2026-12-02, owner: "freeze vf-J0", VF-D15)
+    "vacua_filter/REGISTER.md",
 ]
 
 

@@ -58,7 +58,7 @@ value to be sourced and fixed". What the sources print:
 
 So the bound depends on the decay-width coefficient c and on the reheating temperature required:
 10, 30 and 50 TeV all appear. The register must fix **one value with its (c, T_RH)**; that choice is
-the owner's, and it stays `TBD` in `REGISTER_DRAFT.md`.
+the owner's. At the freeze (VF-D15) it is **not applied in version 0**: `REGISTER.md` §5 gives the reason.
 
 ## 4. Layer T: slopes of exponential runaways (VF-J0b)
 

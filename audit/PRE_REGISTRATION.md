@@ -197,3 +197,16 @@ hypothesis-level candidates: slopes of an exponential potential taken from the l
 amends nothing above: P1-P3 and A1-A10 keep their text and verdicts. Its outputs are exclusion
 records about slopes; none is a statement about K3 x T2, about a level, or about any parameter of
 this file.
+
+## Addendum 2026-12-02 (appended; A1-A11 and the original rules above unchanged)
+
+**A12. Vacua filter, general register — no prediction is registered by this addendum.** The
+general register of the vacua filter is frozen as `vacua_filter/REGISTER.md`, version 0, by commit
+`1365402166701bef09d90d6d0781e3276efd4060` (owner's instruction of 2026-12-02, "freeze vf-J0";
+decision VF-D15 in `vacua_filter/README.md`). It applies only to runs that start after that commit;
+campaign H1-exclusion-v1 keeps its registration (A11). It amends nothing above: P1-P3 and A1-A11
+keep their text and verdicts. Its outputs are exclusion records or FIT records about generic
+compactification families; none is a statement about K3 x T2, about a level, or about any parameter
+of this file. Stated at the freeze: on the present data (DESI DR2) its registered threshold, 10.38,
+lies above the largest score any fixed (w0, wa) can reach, 6.999, so it cannot produce a positive
+result on these data.

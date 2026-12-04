@@ -1,12 +1,22 @@
-# Vacua filter — register (DRAFT, NOT IN FORCE)
+# Vacua filter — register, version 0 (IN FORCE)
 
-**The commit hash of this file registers nothing.** It becomes a registration only when it is
-renamed `REGISTER.md` at the exit of VF-J0, with every `TBD` below filled, and only for runs that
-start after that commit. Until then no real data vector is loaded for any candidate.
+**Frozen at the exit of VF-J0 on 2026-12-02, on the owner's instruction "freeze vf-J0 to let the lopp go beyond"
+(decision VF-D15 in `README.md`).** It applies only to runs that start after the commit that adds this file to the lock
+(`FROZEN.json`); campaign H1-exclusion-v1 keeps its own registration. Every value that was `TBD` in the draft is filled
+below, and each fill says where it comes from: **[VF-D10]** an earlier decision of the owner, **[H1]** the registration of
+campaign H1-exclusion-v1, **[VF-D15]** filled by the session under the owner's freeze instruction, chosen so that it cannot
+help a candidate pass. A change to anything here opens version 1; it does not edit version 0.
+
+**What this register can and cannot produce on the present data (stated before any run).** The ceiling of S for a fixed
+(w0, wa) is 6.999 (§4), below the registered threshold 10.38 (§6): **no candidate can pass on DESI DR2**, whatever the
+generator does. Gate VF-R needs survival under two hypothesis sets, and H2, the only set in which geometry enters, fails gate
+VF-I (§5). So version 0 enables exclusion records (as H1-exclusion-v1) and tests against a later data release; it does not
+enable a positive result on the present data.
 
 Charter and names: `README.md`. Tiers as in `ROADMAP.md`. Evidence tags used below: **[S]** read at
 the source on 2026-11-29 (file quoted); **[D]** derived here by arithmetic from [S] values, no run;
-**[M]** from memory or from the specification, to be pinned before the freeze.
+**[M]** from memory or from the specification, not pinned. One [M] item survives the freeze (§4b, gate VF-D for a rolling
+modulus); it changes no verdict, because that gate returns INCONCLUSIVE for every candidate of Layer T v0 [VF-D10].
 
 ## 0. What this covers, and what it does not
 
@@ -28,7 +38,7 @@ the source on 2026-11-29 (file quoted); **[D]** derived here by arithmetic from 
   variant: 1590, same range without the calibrator filter. One mask function for both [S].
 - **Deviation from the specification, stated.** The specification names the priors (θ*, ω_b, ω_bc).
   The judge in hand uses (R, ℓ_A, ω_b). This draft registers what the judge does.
-- **SH0ES-calibrated variant** (the specification's second execution): `TBD` — not in the judge.
+- **SH0ES-calibrated variant** (the specification's second execution): **not in version 0** — the judge does not have it [VF-D15].
 - **Hold-out.** None in version 0. Thirteen BAO points are too few to split, and no second
   supernova compilation is in the repository. Stated as a limit, not worked around.
 - **Sample size for the BIC.** n = 1580 + 13 + 3 = 1596, ln n = 7.3753 [D]. (χ² at the truth has
@@ -95,7 +105,7 @@ a positive result at 99 % is reachable only if Layer T restricts the admissible 
 essentially one value, lying on the best fit. Whether the geometry restricts anything is what gate
 VF-I of §5 measures. Resolution of the judge: 0.055 in w0, 0.207 in wa, correlation −0.89.
 
-## 4b. Layer T, version 0 (DRAFT — written on 2026-11-29 after the owner chose option (b))
+## 4b. Layer T, version 0 (written on 2026-11-29 after the owner chose option (b); frozen as drafted [VF-D10], files under the lock)
 
 - **Model.** One canonical modulus with V = V0 exp(−λφ), thawing from rest
   (`translate/quintessence.py`). Tier C as a description of any compactification.
@@ -133,7 +143,7 @@ VF-I of §5 measures. Resolution of the judge: 0.055 in w0, 0.207 in wa, correla
 | VF-D | imported hard bounds respected | table lookup | a candidate placed beyond each bound |
 | VF-P-a | necessary conditions that are decidable (family, flux rank) | Layer F | — |
 | VF-P-b | "no massless modulus": **a hypothesis flag**, never a verdict | not decidable here | — |
-| VF-I | identifiability: over geometries × hypothesis draws, the share of the score's variance carried by the geometry is at least a registered value (`TBD`; placeholder 0.5), with a permutation p-value ≤ 0.01 (`calib/identifiability.py`) | permutation test within hypothesis draws, registered seeds | a Layer T map that ignores the geometry must fail |
+| VF-I | identifiability: over geometries × hypothesis draws, the share of the score's variance carried by the geometry is at least **0.5** [VF-D15; the draft's placeholder], with a permutation p-value ≤ 0.01 (`calib/identifiability.py`). Measured on H2 in VF-J0b: share 0.32, p = 0.999 — **fails** (`journal/J0b_layer_t_screen.json`) | permutation test within hypothesis draws, registered seeds | a Layer T map that ignores the geometry must fail |
 | VF-R | the candidate survives under at least two Layer T hypothesis sets | Layer T | a candidate built to pass under one set only |
 
 - VF-P of the specification is split. In the K3×K3 sources read for Stream 2, flux alone fixes no
@@ -146,11 +156,13 @@ VF-I of §5 measures. Resolution of the judge: 0.055 in w0, 0.207 in wa, correla
   `audit/PRE_REGISTRATION.md` A7); axion–photon coupling g_aγ < 0.66 × 10⁻¹⁰ GeV⁻¹ at 95 % from
   CAST (arXiv:1705.02290, for m_a ≲ 0.02 eV) and from horizontal-branch stars (arXiv:1406.6053).
   The Eöt-Wash exclusion curve exists as figures only, so the gate uses the two printed numbers.
-  **Modulus mass: `TBD`, the owner's choice.** The sources print "O(10) TeV", "about 30 TeV" and a
-  50 TeV normalisation, depending on the decay coefficient and on the reheating temperature
-  required; the registered value must come with its (c, T_RH). Neutron-star cooling: `TBD`, no
-  table opened.
-- **Layer T hypothesis sets H1, H2**: `TBD`. Frozen per campaign; a change opens a new campaign.
+  **Modulus mass: not applied in version 0** [VF-D15]. The sources print "O(10) TeV", "about 30 TeV" and a
+  50 TeV normalisation, depending on the decay coefficient c and on the reheating temperature, and no pinned source fixes
+  c. The only modulus of Layer T v0 is the thawing field itself, whose mass is of order H₀ (m² = λ²V with V of the order of
+  the dark-energy density) [D]: any TeV floor would reject every candidate for a reason that is a property of Layer T, not of
+  the geometry. A Layer T that carries a spectrum of heavy moduli opens version 1 with a value and its (c, T_RH).
+  **Neutron-star cooling: not applied in version 0** [VF-D15] — no table opened.
+- **Layer T hypothesis sets H1, H2**: as in §4b, at the hashes of the lock [VF-D10]. Frozen per campaign; a change opens a new campaign.
 
 ## 6. Calibration
 
@@ -168,21 +180,29 @@ VF-I of §5 measures. Resolution of the judge: 0.055 in w0, 0.207 in wa, correla
   therefore a valid loop threshold that needs no agent run on nulls and no trials-factor
   accounting: **4.46 (90 %), 6.00 (95 %), 9.33 (99 %)**, intervals in §4. It is conservative: a
   sparse family has a lower exact threshold, which costs one profiled score (about 2 s on one
-  thread) per candidate per null. **q: `TBD`, the owner's choice between 0.95 and 0.99**; both
-  satisfy the rule with 1000 nulls.
+  thread) per candidate per null. **q = 0.99** [H1], and the registered threshold is **10.38**, the upper end of the
+  bootstrap interval of the 99 % quantile [H1], for S and for the exclusion statistic E alike.
 - **Injection–recovery.** A fixed (w0, wa) is injected into mocks; the loop must return it above the
   threshold in at least 80 % of realisations. Otherwise the sensitivity is reported as insufficient.
-  Injected point and amplitude: `TBD`.
+  **Injected point: the recorded DR2 best fit (w0, wa) = (−0.858, −0.510), at its own amplitude** (no scaling), on the
+  null-mock generator of VF-J0 [VF-D15]. **Expected outcome, written before any run** (tier X): the injected improvement is
+  of the size of the real-data one (6.999), below 10.38, so recovery in 80 % of realisations is not expected and the
+  registered result is then "sensitivity insufficient".
 - **Formal standard.** Lean reproduces the 75 Hodge pairs of VF-E2 from a pinned table before
   Layer F is pointed at VF-E3 or VF-E4.
-- **Campaign budget** (iterations, candidates evaluated, compute per iteration): `TBD`. Fixed in
-  advance because it enters the trials factor.
+- **Campaign budget**: **one pass over a candidate list frozen in the campaign's own registration; no adaptive
+  iteration** (no agent loop exists in version 0) [VF-D15]. Every candidate of the list counts as a trial; the conservative
+  threshold of §6 needs no trials count.
 
 ## 7. Write scope
 
 The agent writes `strategy.py` and `certificates/` only. The frozen statements, Layer T and Layer C
 are read-only to it. Their hashes are checked at every iteration by a hook, not by an instruction;
 a changed hash stops the campaign. Control: an edit to a frozen file must stop a dry run.
+
+**Version 0, as enforced** [VF-D15; deviation stated]: every campaign runner calls `tools/check_frozen.guard()` before it
+loads anything (as `campaigns/H1_exclusion_v1/run.py` does), so a changed hash stops the run in code, not by instruction. The
+write-scope hook is **not installed** in the session's settings; `tools/hook_settings_snippet.json` installs it.
 
 ## 8. Reporting
 
@@ -191,22 +211,21 @@ a changed hash stops the campaign. Control: an edit to a frozen file must stop a
 - A candidate above the threshold triggers a human review before any report.
 - Rejections and their reasons are journaled and counted in the budget.
 
-## 9. Prepared text for `audit/PRE_REGISTRATION.md` (not appended; the owner's act, at the freeze)
+## 9. Text appended to `audit/PRE_REGISTRATION.md` at the freeze (A11 was used by campaign H1-exclusion-v1, so this is A12)
 
-> **A11. Vacua filter — no prediction is registered by this addendum.** A separate programme, the
-> vacua filter, is registered in `vacua_filter/REGISTER.md` at commit `<hash>`. It amends nothing
+> **A12. Vacua filter, general register — no prediction is registered by this addendum.** A separate programme, the
+> vacua filter, is registered in `vacua_filter/REGISTER.md` (version 0, frozen 2026-12-02). It amends nothing
 > above: P1–P3 and A1–A10 keep their text and verdicts. Its outputs are FIT or exclusion records
 > about generic compactification families; none is a statement about K3 × T², about a level, or
 > about any parameter of this file.
 
-## 10. Open items before the freeze
+## 10. Rulings adopted at the freeze
 
-VF-J0 was run on 2026-11-29 and filled what measurement could fill (§2, §4, §5 bounds, §6
-threshold). What remains is the owner's, listed in `VF_J0_REPORT.md` §5: the choice at the stop
-point, the threshold quantile, the Layer T hypothesis sets, the modulus-mass bound, the VF-I pass
-threshold, rulings VF-D3 to VF-D7, budgets and the injected point, the review of the frozen
-statements. Also outstanding: the two figures of the specification.
+Rulings VF-D3 to VF-D7 of the charter (judge, Lean layout, calibration size, milestones, VF-E3 unscored) are adopted as
+defaulted, by the freeze [VF-D15]. The owner reviewed the frozen Lean statements (VF-D12, and VF-D15 for those added after
+it). The choice at the VF-J0 stop point is VF-D9/VF-D10: option (b) screened and not met, then exclusion records (a). Still
+outside the register: the two figures of the specification, which did not survive the paste.
 
 ---
-Generated-by: Claude (Fable 5.2) | Verified-by: [S] items read at `772212f`; [D] items by
-`math.log` and `scipy.stats.chi2` on 2026-11-29 | Reviewed-by: N
+Generated-by: Claude (Fable 5.2), draft 2026-11-29; frozen by Claude (Opus 5.5) 2026-12-02 | Verified-by: [S] items read at
+`772212f`; [D] items by `math.log` and `scipy.stats.chi2` on 2026-11-29 | Reviewed-by: Y for the freeze instruction (VF-D15); the fills marked [VF-D15] are the session's
