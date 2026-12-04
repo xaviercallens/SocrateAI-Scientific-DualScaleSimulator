@@ -173,6 +173,45 @@ flux vanishes as a class follows from the positivity of ∫G∧G on self-dual fl
 (iii) Not covered by any of these sources and not treated: horizontal fluxes at special complex structure (BCV, where a non-vertical Lorentz-invariant flux exists on a smooth
 fourfold), resolved models with gauge algebra, and torsion in H⁴(Y, Z).
 
+## 7. Gauge algebras forced on toric divisors (VF-J7)
+
+Fetched from arXiv on 2026-12-02 by a reading agent; the passages marked **[S]** were re-read by the session's main author in the PDF
+text (page offsets: Morrison–Taylor printed = PDF − 1; Anderson–Taylor printed = PDF − 2; Grassi–Morrison printed = PDF). Tier L.
+
+| what | source | sha256 (PDF) | page | status |
+|---|---|---|---|---|
+| Table 1: II "none"; III "su(2)"; IV "su(3) or su(2)"; I₀* "so(8) or so(7) or g₂"; IV* "e₆ or f₄"; III* "e₇"; II* "e₈"; "the precise gauge algebra is fixed by monodromy conditions that can be identified from the form of the Weierstrass model" | Morrison, Taylor, arXiv:1412.6112v4 | `3739c13886385053379d9ce31abc047d867061748304ae38cc8b1da108e62247` | 5 (PDF 6) | [A] |
+| "For type IV and IV∗, the monodromy is determined by the leading coefficient in g. For a type IV codimension one singularity, if ĝ₂ is a perfect square, then there is no nontrivial monodromy and the gauge algebra is su₃; otherwise it is su₂"; "for a type IV∗ singularity the gauge algebra is e₆ (no monodromy) if ĝ₄ is a perfect square, and f₄ otherwise"; so₇ "occurs only when ĝ₃ vanishes identically and f̂₂ is not a perfect square; in all other cases the gauge algebra (of generic models) is g₂" | same | same | 12–13 (PDF 13–14) | [S] |
+| I₀*: "x³ + f̂x + ĝ = (x − α)(x − β)(x + α + β) and the gauge algebra is so(8)"; "(x − λ)(x² + λx + µ) and the gauge algebra in so(7)"; "In all other cases, the gauge algebra is g₂" | same | same | App. A, 30 (PDF 31) | [A] |
+| monodromy covers: IV "ψ² − (g/z²)\|z=0", I₀* "ψ³ + (f/z²)\|z=0·ψ + (g/z³)\|z=0" (irreducible g₂, two components so(7), three so(8)), IV* "ψ² − (g/z⁴)\|z=0" | Grassi, Morrison, arXiv:1109.0042v2, Table 4 | `37568911632631e10096aeccfcc19926364022bc483e820cccd70bbef0324368` | 12 | [A] |
+| **generic coefficients on a toric divisor**: "When there is no restriction other than the vanishing of certain monomials, g₂(u, v) is only guaranteed to be a perfect square if it contains only a single even monomial u²ⁿv²ᵐ"; IV*: e₆ "only possible when it is a single even monomial"; I₀*: "The generic gauge algebra factor is g₂. The algebra becomes so₈ when f₂³ = cg₃² … which is only possible when each contains only a single monomial"; "so₇, which occurs when g₃ = 0 and f₂(u, v) is not a perfect square" | Anderson, Taylor, arXiv:1405.2074v4, §9 (stated for P¹-bundles over toric surfaces) | `8de2f7b970f9b8f9282b64b6424875313b71827b8ed0198f7c2b5ea9ba0b8d1d` | 60–61 (PDF 62–63) | [S] |
+| the same paper prints the so₈ monomials as "f₂ = au³ⁿv³ᵐ, g₃ = bu²ⁿv²ᵐ", inconsistent with f₂³ = cg₃² (the exponents are swapped; Morrison–Taylor App. A has f̂ = Aû², ĝ = Bû³): **the consistent form is used** | same | same | 61 | [A] |
+| comparison list, P(O ⊕ O(n)) over P²: n = 4 su₂; n = 5, …, 12: g₂, so₈, f₄, f₄, e₆, e₇, e₇, e₇; n = 18 e₈ | Morrison, Taylor, §5.1 | as above | 15–16 (PDF 16–17) | [S] (already in §5) |
+| the only two-factor algebras on intersecting divisors: "su₂ ⊕ su₂, su₂ ⊕ su₃, su₃ ⊕ su₃, g₂ ⊕ su₂, so₇ ⊕ su₂" (6.1) | same | same | 19 (PDF 20) | [A] |
+
+**Derived here [D].** (i) Applying Anderson–Taylor's rule to every generated toric base (they state it for P¹-bundles; the argument — a generic
+member of a linear system spanned by two or more monomials is not a square — does not use the bundle structure). (ii) A single monomial m on D_i is
+"even" (a square of a section) iff its order ⟨m, v_j⟩ + n along every curve D_i·D_j is even: in each torus chart of D_i those orders are the
+exponents of the two local coordinates. (iii) For I₀* at orders (2, 3) with single monomials f₂ ∝ m_f, g₃ ∝ m_g: f₂³ ∝ g₃² iff 3·ord_j(m_f) = 2·ord_j(m_g)
+for every adjacent j; with g₃ ≡ 0 the cubic is x(x² + f₂), so₈ iff f₂ is a square; with f₂ ≡ 0 it is x³ + g₃, so₈ iff g₃ is a cube.
+
+## 8. Horizontal four-form flux (VF-J8)
+
+| what | source | sha256 (PDF) | page | status |
+|---|---|---|---|---|
+| the integral horizontal (2,2) lattice "does not contain any elements generically. When we fix some of the complex structure moduli, some integral four-forms can become of type (2, 2). This is precisely what happens for the integral cycle (4.10), which becomes of type (2, 2) when a₆ factorizes as a₆ = ρτ" | Braun, Collinucci, Valandro, arXiv:1107.5337v3 | `2d80d0a664a066c1ac1403ad08b12705da4d260eadf28cb5e5da66788f2e474a` | 13 | [S] |
+| the tuned model "Y₋Y₊ − z⁶ρτ − XQ = 0 (4.4)", "generically describes a smooth fourfold"; cycle σ_ρ (4.5); flux γ_ρ ≡ σ_ρ − [ρ]·F (4.10); γ_τ = −γ_ρ (4.14); τ constant ([ρ] = 6K̄) gives a trivial γ_ρ | same | same | 11–12 | [A] |
+| tadpole: "Q^F_D3 = −½∫G₄∧G₄ = −∫_{B₃} c₁(B₃)·[ρ]·(6c₁(B₃) − [ρ]) = −∫_{B₃} c₁(B₃)·[ρ]·[τ] (4.27)" | same | same | 14 | [S] |
+| "the second Chern class of such Calabi-Yau manifolds is always even"; G₄ + c₂/2 ∈ H⁴(Z) | Collinucci, Savelli, arXiv:1011.6388v2 (§6 above) | as in §6 | 4–5 | [A] |
+| "x² ≅ x·λ modulo 2 … the intersection form on H⁴(X, Z) is even when λ is divisible by two" (3.5) | Witten, hep-th/9609122v2 (§6) | as in §6 | 8 (PDF 9) | [A] |
+| N = χ/24 − ½∫G∧G/(2π)² (2.1); supersymmetry: G of type (2,2) and primitive, "it implies that G is self-dual and hence in particular that ∫G∧G/(2π)² ≥ 0, (2.6) with equality only if G = 0"; "N must be positive. Only membranes and not anti-membranes … preserve the same supersymmetry"; ∫G∧G/(2π)² ≤ χ/12 (2.7) | Gukov, Vafa, Witten, arXiv:hep-th/9906070v2 | `75aaae80e32dc80d2b1b9de71c71260e737b2f9de19ea3876cc104639c2a9679` | 2–4 (PDF 3–5) | [S] for (2.6)–(2.7) |
+| "If G obeys the shifted quantization condition … the right hand side of (2.1) is always integral" | same | same | 3 (PDF 4) | [A] |
+
+**Derived here [D].** (i) With G₄ integral (Collinucci–Savelli) and the intersection form even (Witten (3.5) with λ = −c₂ even), ½∫G∧G is an integer;
+with (2.6)–(2.7), 0 ≤ ½∫G∧G ≤ χ/24 for any supersymmetric flux and no anti-D3-branes. (ii) For [ρ] = D_i a toric divisor, ρ = x_i and τ a generic
+section of 6c₁ − D_i (effective), so (4.27) gives T_i = 6c₁²·D_i − c₁·D_i² per unit. (iii) That γ_ρ is primitive is not printed; it follows from
+γ·D·D′ = 0 if H¹'¹ does not jump at a₆ = ρτ, which BCV do not state. (iv) χ is unchanged on the tuned locus (a smooth deformation).
+
 ## Not opened
 
 Nikulin's 1979/1983 papers and the originals of Voisin and Borcea (not on arXiv); references [6–8]
