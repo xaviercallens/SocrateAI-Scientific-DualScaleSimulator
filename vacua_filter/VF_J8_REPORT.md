@@ -70,4 +70,5 @@ These statements are **new and not reviewed** by the owner; they are in the lock
     python3 vacua_filter/generators/toric_hflux.py --emit-lean     # then build: lake build VacuaFilter (in vacua_filter/lean)
 
 *Generated-by: Claude (Opus 5.5), 2026-12-02, with a reading agent | Verified-by: the controls above; the [S] passages of
-`LITERATURE_PINS.md` §8 re-read by the session's main author | Reviewed-by: N*
+`LITERATURE_PINS.md` §8 re-read by the session's main author; 2026-12-04, §3 in Lean: `tools/lean_gate.py` all gates exit 0
+(255 theorems audited at that commit, 0 failing), four mutation controls fail to build (checked by build exit code) | Reviewed-by: N*
