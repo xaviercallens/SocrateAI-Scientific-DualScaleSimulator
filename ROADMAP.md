@@ -1,7 +1,7 @@
 # DualScaleSimulator — roadmap
 
-Last updated 2026-09-28. Decisions and their evidence: `audit/DUALSCALE_TO_STREAMS_DECISIONS_2026_09_28.md`.
-Task list: `TODO.md`. Session re-orientation: `scripts/session_status.sh`.
+Last updated 2026-12-04 (section "December 2026" added from the owner's memos of 2026-12-02). Decisions and their evidence:
+`audit/DUALSCALE_TO_STREAMS_DECISIONS_2026_09_28.md`. Task list: `TODO.md`. Future leads: `FUTURE_DIRECTIONS.md`. Session re-orientation: `scripts/session_status.sh`.
 (`specs/roadmap.md` is the September strategy note that started the AXE 1–3 work; it is history, not this roadmap.)
 
 Tiers follow Mathesis: **A** kernel-verified and adequate · **B** exact/numeric with negative control ·
@@ -20,6 +20,7 @@ what it imports from LeanMaster / Stream 1 and cites by SHA.
 | TDA instrument | alpha path validated on real Re6Zr vortex maps; lower-star path needs a value-distribution-preserving null; three pipeline defects repaired with a regression guard; CMB lenses null | `audit/tda_validation/`, `audit/FLUID_TO_COSMOLOGY_BRIDGE.md` |
 | Which K3 | level 12 is **fitted, not forced**; level 7 is Stream 1's; no criterion selects | `audit/K3_SELECTION.md` |
 | Modular potential (L1) | built, invariant to ~1e-30, opt-in; log mode shows a level-dependent force over y = 0.30–2.00; L5 ODE runs incomplete | `specs/LEANFLOW_ARCHITECTURE.md`, `audit/l5_level_runs/` |
+| Vacua filter (VF) | general register v0 frozen 2026-12-02 (VF-D15), no positive result possible on DR2; Layer F in Lean: 334 theorems on the open PRs #13 (VF-J8) and #14 (VF-J7), 255 on #13 alone, 199 on main | `vacua_filter/README.md`, `vacua_filter/REGISTER.md` |
 | Papers / deposit | Zenodo v2 `10.5281/zenodo.22872083` (2026-09-21); GitHub pre-release `v0.2.0-audit-2026-09-28` | `project_zenodo_deposit` memory, `audit/PAPER_FACTS.md` |
 
 ## The three decisions of 2026-09-28
@@ -47,6 +48,86 @@ what it imports from LeanMaster / Stream 1 and cites by SHA.
    logged), L7 (declared-but-unused dependencies dropped). Independent of M1–M3; mechanical.
 5. **M5 — next Zenodo version** only when M2 changes a manuscript claim. Always a NEW version under
    concept `22683564`; regenerate and hash-check the bundle zip first.
+
+## December 2026 — the owner's memos of 2026-12-02 (veille report; E0 protocol)
+
+Two memos framed by the owner, written with Claude, **Tier C as a whole**: "Évolution du programme SocrateAI après la veille de
+décembre 2026" (addressed to the Agora-LeanMaster, QuantumFluids, DualScale-LeanProposal and LeanFlow agents) and "Préparation
+expérimentale E0 — Dualité d'Aubry–André sur pendules couplés". They are not in the repository; this section records what they
+decide and what they ask, routed to the repository that will carry each item. They extend an earlier memo, "Chandrasekaran ×
+SocrateAI" (its WP1–WP7, D2, D3), **which is not found in any repository on this machine**. Every reference they give comes from a web
+search and is **unpinned**: pin it (in LeanMaster `papers/foundations/`) before any deliverable cites it.
+
+### Rules restated by the memos (consistent with the standing rules below)
+
+- Tiers A (kernel + nanoda replay), As (kernel, no replay), L, C, X (floating-point computation). This repository's B (exact or
+  numeric with a negative control) sits between As and X; its X means exploratory. No agent promotes a claim between tiers.
+- Statements are frozen by the owner; an agent supplies proofs, certificates and controls, never a new statement without validation.
+- Axioms: propext, Classical.choice, Quot.sound; no `sorry`, no `axiom`; `native_decide` labelled apart.
+- One negative and one positive control per module; a section "what this module does not prove" in every README.
+- Pre-registration under a git tag before any numerical experiment.
+- Quarantine kept: α′ = ℓ_P c/H₀; holographic dark energy with L = c/H; fluid ↔ K3 identification; M₂₄ as a selector; the 27720 lock;
+  any "first formalization" claim.
+
+### Decision on the K3 selector (owner, December 2026)
+
+- **Adopted: the attractor selector.** Minimise the discriminant of the charge form under positivity; it selects the smallest black
+  hole, X₃ = Inose(E_ω × E_ω), D = −3, τ = ω, T = A₂. Reason given: "duality relabels, the sector is the cause".
+- **Control arm:** X₄ = Inose(E_i × E_i), D = −4, τ = i, run in parallel (Arm V / Arm P / Arm 0 template of the K3 review; the
+  template file is not found in the repositories on disk — to locate).
+- **Fallback:** the symmetric selector (Fricke fixed point on the K3 period modulus), ambiguous from N = 7 (W₇ has two fixed points);
+  activated only if the attractor selector fails its paired control, with the failure criterion pre-registered in `SELECTOR.md`.
+- **How it sits with the standing rule "no K3-selection claim":** the attractor criterion is an adopted convention; its output reads
+  "selected by the attractor criterion", not "selected by nature" or by data. Earlier results stay as recorded (level 12 fitted, not
+  forced; the K3×T² restart routes negative as selectors). **To confirm by the owner** when `SELECTOR.md` is frozen.
+
+### Working rule "what condenses?" (Tier C, decided with the owner)
+
+A self-dual point of ℓ ↦ aL/ℓ forces a transition at √(aL) only if the two sides condense two different dual objects (order and
+disorder, position and momentum, Cooper pairs and vortices). If both sides are the same theory relabelled (the compact boson), the
+self-dual point is not special. Lean statement proposed for freezing (Tier A aimed; needs Mathlib, so it lives in LeanMaster or the
+LeanProposal, not in `vacua_filter/lean`): `forced_transition_at_geometric_mean` — φ monotone and φ(aL/ℓ) = ¬φ(ℓ) off √(aL) force
+φ = false below and true above. A paper check by the session (not a proof): if ℓ < √(aL) and φ(ℓ) = true, then aL/ℓ > √(aL) has
+φ = false, contradicting monotonicity; the other side is symmetric. Its negative control (φ(aL/ℓ) = φ(ℓ)) admits a constant φ, so it
+does fail to force a transition.
+
+### Milestones added (each has a checkable exit; owner-gated steps marked)
+
+6. **M6 — P0 in Lean** (LeanMaster). WP1: the arithmetic chain of Chandrasekaran's logarithmic coefficient (257/302 gives 106/45, as
+   stated by the memo), with a negative control; WP4: uniqueness of the state by density, reducing open question §7.2 to one named
+   hypothesis; D2: the dual-scale kernel — (a) a unique transition at √(aL), (b) an invariant observable that is a function of
+   |log(ℓ/s)|, (c) S_XX = S_X̃X̃ at the self-dual point — including `forced_transition_at_geometric_mean` once frozen;
+   `docs/PHYSLIB_OVERLAP.md`: each of our modules against Physlib (duplicate / complementary / absent), no code. Exit: the five gates
+   per Lean item, the overlap table committed. *Blocked in part: WP1, WP4 and D2 need the Chandrasekaran memo.*
+7. **M7 — selector frozen, then D3** (K3 programme repository). `SELECTOR.md` with the decision above and the fallback's failure
+   criterion, **frozen by the owner**; then the fixed points of W_N and the Gauss–Bonnet arithmetic for Γ₀(7)+7 and Γ₀(10)+. Exit:
+   `SELECTOR.md` at a tag; the computations with a negative control.
+8. **M8 — E0-D, public data before hardware** (this repository, `data/public/AA_OLC/`). Inventory of the Zenodo archive of the
+   Aubry–André optical lattice clock (DOI 10.5281/zenodo.23250626, md5 given in the memo) against arXiv 2610.17499; **owner verdict**
+   (transition test, second-moment test, or neither) written before any analysis; then pre-registration; digitisation of the momentum
+   distributions of New J. Phys. 11 (2009) 033023 in two independent passes. Exit: `INVENTORY.md` and the verdict; stop rules as in the
+   memo ("off topic", "inconclusive", no fitting of J afterwards).
+9. **M9 — E0 digital twin and pre-registration** (this repository; hardware only after). Diagonalise the dynamical matrix with the
+   design values (N = 21, β = 13/21, V₀ ≈ 30 s⁻², J ≈ 2 s⁻²), compute IPR_x and IPR_k per arm (V quasi-periodic, P random of equal
+   variance, 0 uniform) on the open chain and on the ring, and set the thresholds from it; tag the registration (λ/J ∈ {1, 1.5, 2, 2.67,
+   4}, three phases, three draws, stop rule on Arm 0 at 10 %). Exit: the twin's report and the tag. Building the rig is the owner's call.
+10. **M10 — charge-ratio test** (K3 / LeanMaster). (a) reader agent: the exact N = 4 log(charge ratio) term of arXiv 2605.30417 with its
+    conventions and duality frame, pages cited; (b) immortal counts m = 1 well beyond order 3, exact; (c) pre-registered fit of
+    log d − π√|D| against log(charge ratio). **Blocked until (a) shows our conventions are in the same duality frame** (Sen,
+    arXiv 2606.17149, warns they may not be); verdicts "not comparable" / "inconclusive" pre-registered.
+11. **M11 — E2/E3 pre-registration** (2 pages, no number claimed before measurement). E2: noise at the superconductor–insulator
+    transition, for a microwave radiometry group — Arm V dual pair, Arm P non-dual pair at matched resistance, Arm 0 generic point. E3:
+    dual Shapiro steps, the crossover parameter as the control axis, dual and non-dual regimes at equal microwave energy. One group at a
+    time (CNRS-Grenoble first). Contact is the owner's.
+
+### Where each item lives
+
+| item | repository | state on this machine |
+|---|---|---|
+| WP1, WP4, D2 kernel, q-series bridge (chapter 40: 1/Φ₁₀, Göttsche numbers, immortal counts), Physlib overlap | Agora-LeanMaster (`DualScaleDyons` is the closest existing module) | cloned; local `main` behind origin |
+| `SELECTOR.md`, D3, Arm template, charge-ratio test | K3 programme (Agora-K3-DarkMatter or LeanFlow — owner to confirm) | cloned |
+| "what condenses?" tests, E0 / E0-D / twin, E2/E3 registrations | this repository (dual-scale hypothesis) | here |
+| items addressed to QuantumFluids | QuantumFluids | **not cloned here** |
 
 ## Standing rules that shape every milestone
 
