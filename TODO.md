@@ -2,7 +2,50 @@
 
 Kept short on purpose; the reasoning is in `ROADMAP.md` and the decisions note. Tick by commit SHA.
 
-## Now (M1, M2)
+## December 2026 — from the owner's memos of 2026-12-02 (ROADMAP.md, section "December 2026")
+
+Owner actions (nothing below them starts without them):
+
+- [ ] **(owner) Point to the "Chandrasekaran × SocrateAI" memo** — WP1–WP7, D2 and D3 refer to it; it is in none of the repositories
+      on this machine.
+- [x] **(owner) Selector scope — answered 2026-12-04: option B** (AM-10, D44′; executed in K3 PR #105).
+- [ ] **(owner) Freeze `SELECTOR.md`** — still needs the fallback's failure criterion and the Arm template.
+- [ ] **(owner) Freeze `forced_transition_at_geometric_mean`** (statement in ROADMAP; paper check done, not a proof) and say which
+      repository carries it (LeanMaster or the LeanProposal; it needs Mathlib).
+- [x] **Merge VF PR #13** — merged 2026-12-05 (`362dfc3`); VF-J7 carried over from #14 to PR #17 (identical tree), #14 closed.
+
+Now (P0, no owner gate):
+
+- [ ] `docs/PHYSLIB_OVERLAP.md` in LeanMaster: each of our modules against Physlib — duplicate / complementary / absent, file names,
+      no code, no conclusion on physics.
+- [ ] **M8 step 1** — E0-D inventory: download the Zenodo archive (DOI 10.5281/zenodo.23250626), check its md5, unpack to
+      `data/public/AA_OLC/`, write `INVENTORY.md` (files, columns, units, figure of arXiv 2610.17499, whether λ/J and a momentum-side
+      observable appear). No analysis. Then the owner's verdict.
+- [x] **M9 step 1 — done 2026-12-05, draft PR #16** (findings: the three ring phases coincide; the prediction is exact only at
+      symmetric phases; Q needed ≥ ~10³; the owner chooses boundary, IPR_k basis, arm P's distribution, phases). Original entry: E0 digital twin, written and tagged as a design computation before any comparison: IPR_x, IPR_k per arm, open
+      chain and ring; thresholds for the registration come from it. Check the three design notes of `FUTURE_DIRECTIONS.md` §1 there.
+- [ ] Pin every reference of the memos in LeanMaster `papers/foundations/` before any deliverable cites it.
+
+Blocked:
+
+- [ ] WP1, WP4, D2 kernel (M6) — need the Chandrasekaran memo.
+- [ ] Charge-ratio test (M10 b, c) — blocked until the reader agent has shown that our charge conventions are in the same duality frame
+      as arXiv 2605.30417 (Sen, arXiv 2606.17149, signals a frame difference).
+- [x] D3 computations (M7) — run 2026-12-05 in K3 PR #105, merged 2026-12-05 (`b320b3d`) with AM-10 (record; fallback ambiguous at
+      N = 7, unique on X₀(10)\*).
+
+Next:
+
+- [ ] P1: WP2 and WP5 (scalar focusing; entanglement product in finite dimension) — need the Chandrasekaran memo.
+- [ ] P1: q-series bridge — rewrite the truncated series of chapter 40 (1/Φ₁₀, Göttsche numbers, immortal counts) on the pinned q-series
+      library; start with the Jacobi triple product and ∏(1 − pʳ)⁻²⁴ ↦ 1, 24, 324, 3200 as a theorem with a negative control.
+- [ ] P2: WP6 (numerical replication of Chandrasekaran's appendix C.4 under doubling of N); addendum to "When does self-duality cause
+      physics?" (cases G1, corner area, and G2, spatial topology with the null state).
+- [ ] P3: E2 and E3 two-page pre-registrations (M11); restitution to Chandrasekaran (WP7) and the question on the duality frame to the
+      authors of arXiv 2605.30417, once WP1, WP4 and M10 (a) are done.
+- [ ] Vacua filter: resolved models (Euler number and flux quantization with the gauge algebras), not started.
+
+## Earlier milestones still open (M1, M2)
 
 - [x] **Run `level-explicit-parameter`** — done 2026-09-28, merged as `52d5907`. Verifier 9/9;
       the anti-rigging review rejected one tautological test, rewritten by hand with a negative
