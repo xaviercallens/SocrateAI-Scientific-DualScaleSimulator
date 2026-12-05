@@ -70,7 +70,7 @@ jobs:
       - name: Build Lean project
         run: lake build
       - name: Run lean axiom audit
-        continue-on-error: true
+        # Blocking since 2026-12-05 (owner's decision D-6); it was continue-on-error while BuscherRules/HoloAlg were built.
         run: |
           if [ -f scripts/lean_axiom_audit.py ]; then
             python3 scripts/lean_axiom_audit.py
