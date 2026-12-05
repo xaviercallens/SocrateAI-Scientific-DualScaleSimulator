@@ -10,7 +10,7 @@
   "vacua_filter/calib/identifiability.py": "f43e99e476576d107fcd7e8c60316fd2b638a0eedae130ea29ba76d77d85bc6a",
   "vacua_filter/data/MANIFEST.json": "86e40bbb55da24db5d4757c298a487da0d46601a313e08850d75f48522a1c7d0",
   "vacua_filter/lean/VacuaFilter/Statements.lean": "f29c6671dc5191360aa1deeccd99519b428d00138fbf0f81bb6d2e9f1f2acae3",
-  "vacua_filter/tools/check_frozen.py": "2f8e7a498ace7fed58c3a228b2c0c4f975c3110b0c5ec0e17a752a676509462e",
+  "vacua_filter/tools/check_frozen.py": "4aee4a8d0282740da3b6b10c3f672cda0269d4e07cb2973f86d1fa3250e3fef0",
   "vacua_filter/tools/write_scope_hook.py": "77fedf9501da760f5d483bd4e201b70d234331d80157fcd3ab830886c16e33da",
   "vacua_filter/tools/inputs.py": "63822d1567051870c35b95f1c25b84e1ed7e44c9192dc45d7fa4d28c3b906aa9",
   "vacua_filter/translate/quintessence.py": "fa555e1247732c2099aae7f854bb7225c8d6e5691537ea4136afa81187ec534b",
@@ -67,6 +67,10 @@
   "vacua_filter/REGISTER.md": "056b37cb777e4a3df84e87f8e671ecc528ae8d648e48025f81b9eca8c37875d0",
   "vacua_filter/lean/VacuaFilter/ToricHFluxDefs.lean": "c8a09daecb9ce94b92eaf3b8f4f1ac9023cd7073d835533d7fb075a4c6627811",
   "vacua_filter/lean/VacuaFilter/ToricHFluxStatements.lean": "0f38c0db7c804918cc1e885975e90d37c5b0c541d135874f5976cd9ab4d368e6",
-  "vacua_filter/generators/toric_hflux.py": "9f341030e0df019e7966840e1d2c0c33d0b97516369611ac8c7a87b46ed0e990"
+  "vacua_filter/generators/toric_hflux.py": "9f341030e0df019e7966840e1d2c0c33d0b97516369611ac8c7a87b46ed0e990",
+  "vacua_filter/lean/VacuaFilter/ToricGaugeDefs.lean": "7d296065863e7b022494b4db20a74dbbda7a123b73122876787e1e0895692fc7",
+  "vacua_filter/lean/VacuaFilter/ToricGaugeData.lean": "99ee52e199043f25c374945cbb00214f7bd4d0017aefd580606e2737dd629800",
+  "vacua_filter/lean/VacuaFilter/ToricGaugeStatements.lean": "aaa88605d38d5ceca710bb4af35d958da65261484dc84ab6a1b46eec24272451",
+  "vacua_filter/generators/toric_gauge.py": "2c85e5856382ee36276aef5ce74a9afd83657fff380e21ddeaf089e5d41c2d9c"
  }
 }
