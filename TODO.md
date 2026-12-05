@@ -12,8 +12,7 @@ Owner actions (nothing below them starts without them):
 - [ ] **(owner) Freeze `SELECTOR.md`** — still needs the fallback's failure criterion and the Arm template.
 - [ ] **(owner) Freeze `forced_transition_at_geometric_mean`** (statement in ROADMAP; paper check done, not a proof) and say which
       repository carries it (LeanMaster or the LeanProposal; it needs Mathlib).
-- [ ] **(owner) Merge VF PR #13** (`gh pr merge 13 --repo xaviercallens/SocrateAI-Scientific-DualScaleSimulator --squash`), then the
-      session moves VF-J7 (PR #14) onto main.
+- [x] **Merge VF PR #13** — merged 2026-12-05 (`362dfc3`); VF-J7 carried over from #14 to PR #17 (identical tree), #14 closed.
 
 Now (P0, no owner gate):
 
@@ -32,7 +31,8 @@ Blocked:
 - [ ] WP1, WP4, D2 kernel (M6) — need the Chandrasekaran memo.
 - [ ] Charge-ratio test (M10 b, c) — blocked until the reader agent has shown that our charge conventions are in the same duality frame
       as arXiv 2605.30417 (Sen, arXiv 2606.17149, signals a frame difference).
-- [x] D3 computations (M7) — run 2026-12-05 in K3 PR #105 (record; fallback ambiguous at N = 7, unique on X₀(10)\*).
+- [x] D3 computations (M7) — run 2026-12-05 in K3 PR #105, merged 2026-12-05 (`b320b3d`) with AM-10 (record; fallback ambiguous at
+      N = 7, unique on X₀(10)\*).
 
 Next:
 
