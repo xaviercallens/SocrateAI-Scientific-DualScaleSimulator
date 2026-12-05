@@ -22,7 +22,8 @@ Now (P0, no owner gate):
 - [ ] **M8 step 1** — E0-D inventory: download the Zenodo archive (DOI 10.5281/zenodo.23250626), check its md5, unpack to
       `data/public/AA_OLC/`, write `INVENTORY.md` (files, columns, units, figure of arXiv 2610.17499, whether λ/J and a momentum-side
       observable appear). No analysis. Then the owner's verdict.
-- [ ] **M9 step 1** — E0 digital twin, written and tagged as a design computation before any comparison: IPR_x, IPR_k per arm, open
+- [x] **M9 step 1 — done 2026-12-05, draft PR #16** (findings: the three ring phases coincide; the prediction is exact only at
+      symmetric phases; Q needed ≥ ~10³; the owner chooses boundary, IPR_k basis, arm P's distribution, phases). Original entry: E0 digital twin, written and tagged as a design computation before any comparison: IPR_x, IPR_k per arm, open
       chain and ring; thresholds for the registration come from it. Check the three design notes of `FUTURE_DIRECTIONS.md` §1 there.
 - [ ] Pin every reference of the memos in LeanMaster `papers/foundations/` before any deliverable cites it.
 

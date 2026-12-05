@@ -14,7 +14,15 @@ IPR_x(λ) = IPR_k(4J²/λ), with the transition in Arm V only. Arm P (random, eq
 Arm 0 (uniform) checks the rig. The rig measures each mode's shape, so it gets both the width in position and, by Fourier transform,
 the width in momentum. That second moment is what the published data lack.
 
-Design notes for the twin (M9), derived by the session and **not yet checked numerically** [D]:
+Design notes for the twin (M9), derived by the session [D]. *Checked numerically on 2026-12-05 by the twin (PR #16,
+`experiments/e0_twin/E0_TWIN_REPORT.md`):*
+- *Notes 1 and 2 hold exactly, to about 1e-14.*
+- *Note 3 was imprecise. The boundary twist of the dual is **Nφ + π**, because the phase sits on every one of the N bonds, not on one
+  bond.*
+- *The twin also found that the memo's three phases {0, 2π/3, 4π/3} are one configuration on the ring, and that the prediction
+  IPR_x(λ) = IPR_k(4J²/λ) is exact on the physical ring only at reflection-symmetric phases φ ∈ (π/21)ℤ.*
+
+The original notes, as written:
 
 1. On a ring of N = 21 with β = 13/21, the dual basis is the discrete Fourier basis with its wavenumbers permuted, because 13 is
    coprime to 21. IPR_k from a plain DFT therefore equals the dual-basis IPR.
