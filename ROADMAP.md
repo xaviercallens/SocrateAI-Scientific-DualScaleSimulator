@@ -109,6 +109,9 @@ does fail to force a transition.
 7. **M7 — selector frozen, then D3** (Agora-K3-DarkMatter; D3 needs no selector and may start first). `SELECTOR.md` with the decision above and the fallback's failure
    criterion, **frozen by the owner**; then the fixed points of W_N and the Gauss–Bonnet arithmetic for Γ₀(7)+7 and Γ₀(10)+. Exit:
    `SELECTOR.md` at a tag; the computations with a negative control.
+   *D3 run 2026-12-05 (K3 PR #105, `D3_FRICKE_FALLBACK.json`, 8 controls), a record:*
+   - Γ₀(10)+ in Conway–Norton notation is Γ₀(10)\* (3/4 = 3/4); the Fricke-only Γ₀(10)+10 fails.
+   - The Fricke fallback is ambiguous at N = 7 (D = −28, −7) and unique on X₀(10)\* (D = −40).
 8. **M8 — E0-D, public data before hardware** (this repository, `data/public/AA_OLC/`). Inventory of the Zenodo archive of the
    Aubry–André optical lattice clock (DOI 10.5281/zenodo.23250626, md5 given in the memo) against arXiv 2610.17499; **owner verdict**
    (transition test, second-moment test, or neither) written before any analysis; then pre-registration; digitisation of the momentum

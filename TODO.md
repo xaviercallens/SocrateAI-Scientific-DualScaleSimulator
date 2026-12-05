@@ -31,7 +31,7 @@ Blocked:
 - [ ] WP1, WP4, D2 kernel (M6) — need the Chandrasekaran memo.
 - [ ] Charge-ratio test (M10 b, c) — blocked until the reader agent has shown that our charge conventions are in the same duality frame
       as arXiv 2605.30417 (Sen, arXiv 2606.17149, signals a frame difference).
-- [ ] D3 computations (M7) — need no selector (the K3 brief says so); waiting only for a go in the K3 repository.
+- [x] D3 computations (M7) — run 2026-12-05 in K3 PR #105 (record; fallback ambiguous at N = 7, unique on X₀(10)\*).
 
 Next:
 
