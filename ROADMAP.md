@@ -13,7 +13,7 @@ what it imports from LeanMaster / Stream 1 and cites by SHA.
 | track | state | evidence |
 |---|---|---|
 | Six-axis simulation pipeline (quintessence, symmetron, tadpole Lean, moonshine, NANOGrav, Kummer-Langevin + TDA) | runs end-to-end, telemetry byte-reproducible, CI green | `TELEMETRY_PROVENANCE.json`, CI run 36473488754 |
-| Local `proofs/` | review-only; 78/83 theorems standard-axiom, 5 fail (`BuscherRules.inv_inv`, 4 × `HoloAlg`); replacement is external LeanMaster | `audit/lean_axiom_report.json`, `audit/lean_replacement_map.md` |
+| Local `proofs/` | review-only; 78/83 theorems standard-axiom, 5 fail (`BuscherRules.inv_inv`, 4 × `HoloAlg`); replacement is external LeanMaster. *Dated note 2026-12-05: 8 axioms of `BuscherRules.lean` and `HoloAlg.lean` derive False; both files are OUT OF THE BUILD (F6, owner's decision), see `audit/F6_RETRACTION_BUSCHER_HOLOALG_2026-12-05.md`.* | `audit/lean_axiom_report.json`, `audit/lean_replacement_map.md` |
 | Free parameters | 6 → 2 (`mu_sym`, `c4_pta_product`), by imported Ω_Λ and a ψ = φ/φ₀ rewrite — **not** a derivation; 2 → 0 closed by derivation, tested only as the hypothesis change M0 | `audit/zero_param_loop/REPORT.md`, `audit/reverse_zero/` |
 | M0 vs data | 0.86σ from ΛCDM without CMB priors, **2.16σ disfavoured with** them; DR2 CPL 1.63σ is a pipeline action, not a P1 verdict | `audit/reverse_zero_r2/` |
 | K3 × T² blind re-derivation | v3: 68 agree / 0 disagree / 261 not computed of 332 LeanMaster targets; rigidity 3 of 35 | `audit/k3t2_rigidity_v3/REPORT.md` |

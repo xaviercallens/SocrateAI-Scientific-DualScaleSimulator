@@ -130,8 +130,10 @@ class LeanVerificationClient:
         total_charge = float(q_d3_background) + float(total_flux)
         is_satisfied = (total_charge <= max_allowed + 1e-9)
 
-        lean_file = os.path.join(self.workspace_dir, "proofs", "LeanscratchDB", "HoloAlg.lean")
-        lean_verified = is_satisfied and os.path.exists(lean_file)
+        # RETRACTED 2026-12-05 (F6): this used to report lean_verified = True whenever HoloAlg.lean existed. That file is out
+        # of the build because some of its axioms derive False (audit/F6_RETRACTION_BUSCHER_HOLOALG_2026-12-05.md), and no
+        # Lean check was ever run here. The budget inequality is Python arithmetic; there is no Lean certification.
+        lean_verified = False
 
         return {
             "invariant": "tadpole_budget_bound",
@@ -140,7 +142,8 @@ class LeanVerificationClient:
             "euler_char": euler_char,
             "is_satisfied": is_satisfied,
             "lean_verified": lean_verified,
-            "certificate": "SocrateAI.StringTheory.AtiyahSingerK3.tadpole_bound_certified" if is_satisfied else None
+            "lean_status": "retracted_2026-12-05_holoalg_inconsistent_axioms",
+            "certificate": None
         }
 
     def verify_swampland_bound(

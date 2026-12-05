@@ -1,3 +1,7 @@
+/- RETRACTED 2026-12-05 (F6). This file is OUT OF THE BUILD (lakefile.lean). Its five axioms quantify over every type with a division; each one derives False (e.g. inv_inv on Nat: 1/(1/2) = 0 ≠ 2).
+   Any theorem here that depends on one of these axioms is vacuous. Do not cite this file as evidence.
+   See audit/F6_RETRACTION_BUSCHER_HOLOALG_2026-12-05.md. The text below is left as it was. -/
+
 namespace SocrateAI.StringTheory.Buscher
 
 /-- 

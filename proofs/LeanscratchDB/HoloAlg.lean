@@ -1,3 +1,7 @@
+/- RETRACTED 2026-12-05 (F6). This file is OUT OF THE BUILD (lakefile.lean). Axioms declared under `variable {R : Type} [...]` keep only the variables their type mentions: pi_sq becomes `{R : Type} → R`, which derives False (R := Empty); int_tr_F_wedge_F and int_omega_wedge_omega_bar likewise. gravitino_anomaly_cancellation is `exact atiyah_singer_k3`, an axiom restating it.
+   Any theorem here that depends on one of these axioms is vacuous. Do not cite this file as evidence.
+   See audit/F6_RETRACTION_BUSCHER_HOLOALG_2026-12-05.md. The text below is left as it was. -/
+
 namespace SocrateAI.StringTheory.LeanscratchDB.HoloAlg
 
 /-!

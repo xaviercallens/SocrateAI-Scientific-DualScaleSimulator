@@ -38,10 +38,12 @@ lean_lib FluxVacuumDecayCTheorem {
   srcDir := "proofs"
 }
 
-@[default_target]
-lean_lib BuscherRules {
-  srcDir := "proofs"
-}
+-- RETRACTED 2026-12-05 (F6; owner's decision "Sortir du build + note F6"): `BuscherRules` is out of the build because
+-- some of its axioms derive False (audit/F6_RETRACTION_BUSCHER_HOLOALG_2026-12-05.md). The file stays for the record.
+-- @[default_target]
+-- lean_lib BuscherRules {
+--   srcDir := "proofs"
+-- }
 
 @[default_target]
 lean_lib FourierMukai {
@@ -88,10 +90,12 @@ lean_lib LeanscratchDB.DoubleScaleT2 {
   srcDir := "proofs"
 }
 
-@[default_target]
-lean_lib LeanscratchDB.HoloAlg {
-  srcDir := "proofs"
-}
+-- RETRACTED 2026-12-05 (F6; owner's decision "Sortir du build + note F6"): `LeanscratchDB.HoloAlg` is out of the build because
+-- some of its axioms derive False (audit/F6_RETRACTION_BUSCHER_HOLOALG_2026-12-05.md). The file stays for the record.
+-- @[default_target]
+-- lean_lib LeanscratchDB.HoloAlg {
+--   srcDir := "proofs"
+-- }
 
 @[default_target]
 lean_exe export_axioms {

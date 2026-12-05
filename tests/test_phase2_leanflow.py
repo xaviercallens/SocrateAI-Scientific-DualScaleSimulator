@@ -251,6 +251,9 @@ class TestWorkingGroups:
         res_budget = client.verify_tadpole_budget(total_flux=5.0, euler_char=-200)
         assert res_budget["is_satisfied"] is True
         assert res_budget["max_allowed"] == 200.0 / 24.0
+        # F6 2026-12-05: HoloAlg.lean is retracted (inconsistent axioms); no Lean certification may be reported.
+        assert res_budget["lean_verified"] is False
+        assert res_budget["certificate"] is None
 
         # K-theory Grothendieck class conservation
         res_k = client.verify_k_theory_conservation(
