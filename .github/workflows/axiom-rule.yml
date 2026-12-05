@@ -1,0 +1,26 @@
+# Owner's rule "pas d'axiom" with its explicit exclusion list (decisions D-1 and D-6, 2026-12-05). Blocking.
+# The checker and the list are canonical in SocrateAI-Scientific-Agora-LeanMaster (tools/check_axiom_exclusions.py,
+# docs/axiom_exclusions.json); they are fetched from its main branch, and the commit used is printed.
+name: axiom-rule
+on:
+  push:
+  pull_request:
+jobs:
+  axiom-rule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the checker and the exclusion list from LeanMaster main
+        run: |
+          set -euo pipefail
+          base=https://raw.githubusercontent.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster
+          sha=$(curl -fsSL https://api.github.com/repos/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/commits/main | python3 -c "import json,sys; print(json.load(sys.stdin)['sha'])")
+          echo "LeanMaster commit used: $sha"
+          mkdir -p "$RUNNER_TEMP/axiomrule"
+          curl -fsSL "$base/$sha/tools/check_axiom_exclusions.py" -o "$RUNNER_TEMP/axiomrule/check_axiom_exclusions.py"
+          curl -fsSL "$base/$sha/tools/test_check_axiom_exclusions.py" -o "$RUNNER_TEMP/axiomrule/test_check_axiom_exclusions.py"
+          curl -fsSL "$base/$sha/docs/axiom_exclusions.json" -o "$RUNNER_TEMP/axiomrule/axiom_exclusions.json"
+      - name: Checker controls
+        run: python3 "$RUNNER_TEMP/axiomrule/test_check_axiom_exclusions.py"
+      - name: Check every axiom against the exclusion list
+        run: python3 "$RUNNER_TEMP/axiomrule/check_axiom_exclusions.py" --repo Simulator --root . --list "$RUNNER_TEMP/axiomrule/axiom_exclusions.json"
