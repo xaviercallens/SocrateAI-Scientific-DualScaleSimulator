@@ -1,0 +1,13 @@
+{
+  "grid_size": 48,
+  "total_steps": 500,
+  "final_time": 25.0,
+  "final_temperature": 0.2564102564102564,
+  "final_string_count": 36,
+  "final_wall_pixel_count": 32,
+  "mean_field_norm": 1.0587300173435807,
+  "mean_energy_density": 0.533534550919345,
+  "symmetry_broken": true,
+  "point_cloud_size": 25344,
+  "seed": 2
+}

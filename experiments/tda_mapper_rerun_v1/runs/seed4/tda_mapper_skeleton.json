@@ -1,0 +1,5010 @@
+{
+  "summary": {
+    "num_nodes": 219,
+    "num_edges": 604,
+    "num_connected_components": 10,
+    "betti_1_cycles": 395,
+    "classes": {
+      "AttractorVacuum": 31,
+      "DomainWall": 12,
+      "CosmicString": 176
+    },
+    "unique_kummer_vacua_reached": 12,
+    "tadpole_cancellation_certified": true
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "class": "CosmicString",
+      "size": 988,
+      "mean_phi1": 0.00018049089068825964,
+      "mean_phi2": -0.0002906578947368418,
+      "mean_energy": 0.050052188259109315,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 1,
+      "class": "CosmicString",
+      "size": 18,
+      "mean_phi1": -0.029032222222222223,
+      "mean_phi2": -0.7387204999999999,
+      "mean_energy": 0.19751788888888885,
+      "kummer_vacuum_id": 4
+    },
+    {
+      "id": 2,
+      "class": "CosmicString",
+      "size": 29,
+      "mean_phi1": 0.0038651034482758617,
+      "mean_phi2": 0.7266869655172413,
+      "mean_energy": 0.1738065172413793,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 3,
+      "class": "CosmicString",
+      "size": 22,
+      "mean_phi1": -0.7345140000000001,
+      "mean_phi2": -0.0035296818181818177,
+      "mean_energy": 0.2130996818181818,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 4,
+      "class": "CosmicString",
+      "size": 15,
+      "mean_phi1": 0.7384924666666667,
+      "mean_phi2": -0.004529400000000001,
+      "mean_energy": 0.1770122,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 5,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": 0.8103878,
+      "mean_phi2": -0.0009973000000000017,
+      "mean_energy": 0.18599139999999997,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 6,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": -0.004501666666666668,
+      "mean_phi2": 0.7936042222222222,
+      "mean_energy": 0.19544444444444445,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 7,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": -0.8058647272727272,
+      "mean_phi2": -0.009560090909090909,
+      "mean_energy": 0.20314927272727273,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 8,
+      "class": "AttractorVacuum",
+      "size": 37,
+      "mean_phi1": -0.7277737297297296,
+      "mean_phi2": 0.7320302702702703,
+      "mean_energy": 0.16355216216216215,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 9,
+      "class": "AttractorVacuum",
+      "size": 17,
+      "mean_phi1": 0.7342488823529411,
+      "mean_phi2": 0.7332174117647059,
+      "mean_energy": 0.16180576470588234,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 10,
+      "class": "AttractorVacuum",
+      "size": 17,
+      "mean_phi1": -0.7391969999999999,
+      "mean_phi2": -0.7387057058823528,
+      "mean_energy": 0.14839758823529414,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 11,
+      "class": "AttractorVacuum",
+      "size": 12,
+      "mean_phi1": 0.7193952499999999,
+      "mean_phi2": -0.7565585,
+      "mean_energy": 0.15460400000000002,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 12,
+      "class": "AttractorVacuum",
+      "size": 14,
+      "mean_phi1": 0.8326477142857144,
+      "mean_phi2": -0.7786459285714286,
+      "mean_energy": 0.16550121428571432,
+      "kummer_vacuum_id": 12
+    },
+    {
+      "id": 13,
+      "class": "AttractorVacuum",
+      "size": 24,
+      "mean_phi1": -0.795001375,
+      "mean_phi2": -0.821437875,
+      "mean_energy": 0.16655475,
+      "kummer_vacuum_id": 0
+    },
+    {
+      "id": 14,
+      "class": "AttractorVacuum",
+      "size": 26,
+      "mean_phi1": -0.8039176923076923,
+      "mean_phi2": 0.7985626153846154,
+      "mean_energy": 0.16602453846153847,
+      "kummer_vacuum_id": 3
+    },
+    {
+      "id": 15,
+      "class": "AttractorVacuum",
+      "size": 8,
+      "mean_phi1": 0.796029,
+      "mean_phi2": 0.785880625,
+      "mean_energy": 0.145369625,
+      "kummer_vacuum_id": 15
+    },
+    {
+      "id": 16,
+      "class": "AttractorVacuum",
+      "size": 5,
+      "mean_phi1": -1.4650992,
+      "mean_phi2": -0.017854599999999998,
+      "mean_energy": 0.18259899999999998,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 17,
+      "class": "CosmicString",
+      "size": 156,
+      "mean_phi1": -0.004727801282051281,
+      "mean_phi2": 0.006176179487179489,
+      "mean_energy": 0.3125156474358975,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 18,
+      "class": "CosmicString",
+      "size": 38,
+      "mean_phi1": -0.0029652631578947325,
+      "mean_phi2": 0.0021521842105263166,
+      "mean_energy": 0.3536858157894736,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 19,
+      "class": "CosmicString",
+      "size": 23,
+      "mean_phi1": 0.618966,
+      "mean_phi2": 0.012382391304347819,
+      "mean_energy": 0.35370713043478264,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 20,
+      "class": "CosmicString",
+      "size": 23,
+      "mean_phi1": -0.006194826086956523,
+      "mean_phi2": -0.6170756956521739,
+      "mean_energy": 0.3612904347826088,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 21,
+      "class": "CosmicString",
+      "size": 17,
+      "mean_phi1": -0.6158195294117648,
+      "mean_phi2": 0.01142070588235294,
+      "mean_energy": 0.3385909411764706,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 22,
+      "class": "CosmicString",
+      "size": 18,
+      "mean_phi1": -0.010302277777777778,
+      "mean_phi2": 0.6187269444444445,
+      "mean_energy": 0.36985350000000006,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 23,
+      "class": "CosmicString",
+      "size": 83,
+      "mean_phi1": 0.7236539999999999,
+      "mean_phi2": -0.001341301204819277,
+      "mean_energy": 0.33160575903614453,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 24,
+      "class": "CosmicString",
+      "size": 77,
+      "mean_phi1": 0.015737506493506494,
+      "mean_phi2": 0.7162720259740261,
+      "mean_energy": 0.32161768831168835,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 25,
+      "class": "CosmicString",
+      "size": 63,
+      "mean_phi1": -0.016093952380952382,
+      "mean_phi2": -0.7205579206349205,
+      "mean_energy": 0.31057960317460326,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 26,
+      "class": "CosmicString",
+      "size": 80,
+      "mean_phi1": -0.74082215,
+      "mean_phi2": -0.00463975,
+      "mean_energy": 0.313271575,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 27,
+      "class": "CosmicString",
+      "size": 36,
+      "mean_phi1": -0.019887583333333334,
+      "mean_phi2": -0.8234133888888888,
+      "mean_energy": 0.3427169166666667,
+      "kummer_vacuum_id": 4
+    },
+    {
+      "id": 28,
+      "class": "CosmicString",
+      "size": 59,
+      "mean_phi1": -0.8235004915254237,
+      "mean_phi2": -0.01775764406779661,
+      "mean_energy": 0.33115593220338985,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 29,
+      "class": "CosmicString",
+      "size": 48,
+      "mean_phi1": 0.8350254583333333,
+      "mean_phi2": -0.001749604166666666,
+      "mean_energy": 0.33125335416666674,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 30,
+      "class": "CosmicString",
+      "size": 37,
+      "mean_phi1": 0.012923513513513512,
+      "mean_phi2": 0.8113663243243243,
+      "mean_energy": 0.33402494594594595,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 31,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": 0.6316117272727273,
+      "mean_phi2": -0.6589912727272728,
+      "mean_energy": 0.36261027272727275,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 32,
+      "class": "CosmicString",
+      "size": 12,
+      "mean_phi1": -0.6621790833333333,
+      "mean_phi2": 0.6640710833333333,
+      "mean_energy": 0.33078025,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 33,
+      "class": "AttractorVacuum",
+      "size": 13,
+      "mean_phi1": 0.6726738461538461,
+      "mean_phi2": 0.635423076923077,
+      "mean_energy": 0.3447512307692308,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 34,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": -0.6456554545454545,
+      "mean_phi2": -0.6603712727272728,
+      "mean_energy": 0.3562000909090909,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 35,
+      "class": "CosmicString",
+      "size": 29,
+      "mean_phi1": -0.7164698965517242,
+      "mean_phi2": -0.704713068965517,
+      "mean_energy": 0.29261737931034476,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 36,
+      "class": "CosmicString",
+      "size": 27,
+      "mean_phi1": 0.7194057777777777,
+      "mean_phi2": 0.6987997407407406,
+      "mean_energy": 0.30626470370370373,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 37,
+      "class": "CosmicString",
+      "size": 46,
+      "mean_phi1": -0.6951197826086956,
+      "mean_phi2": 0.7320218043478259,
+      "mean_energy": 0.2945403260869565,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 38,
+      "class": "CosmicString",
+      "size": 28,
+      "mean_phi1": 0.716895392857143,
+      "mean_phi2": -0.7035484642857144,
+      "mean_energy": 0.3326421785714285,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 39,
+      "class": "AttractorVacuum",
+      "size": 16,
+      "mean_phi1": 0.8389929375,
+      "mean_phi2": 0.819446625,
+      "mean_energy": 0.323172875,
+      "kummer_vacuum_id": 15
+    },
+    {
+      "id": 40,
+      "class": "CosmicString",
+      "size": 20,
+      "mean_phi1": 0.8216240499999999,
+      "mean_phi2": -0.77805355,
+      "mean_energy": 0.32204859999999996,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 41,
+      "class": "AttractorVacuum",
+      "size": 34,
+      "mean_phi1": -0.7911327647058823,
+      "mean_phi2": 0.8357931470588236,
+      "mean_energy": 0.28277044117647054,
+      "kummer_vacuum_id": 3
+    },
+    {
+      "id": 42,
+      "class": "AttractorVacuum",
+      "size": 29,
+      "mean_phi1": -0.8224976206896553,
+      "mean_phi2": -0.8314409655172414,
+      "mean_energy": 0.2850211379310345,
+      "kummer_vacuum_id": 0
+    },
+    {
+      "id": 43,
+      "class": "AttractorVacuum",
+      "size": 6,
+      "mean_phi1": 1.3331826666666664,
+      "mean_phi2": 0.07244066666666667,
+      "mean_energy": 0.3412186666666666,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 44,
+      "class": "AttractorVacuum",
+      "size": 8,
+      "mean_phi1": 0.05792875,
+      "mean_phi2": 1.3634175000000002,
+      "mean_energy": 0.298167125,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 45,
+      "class": "AttractorVacuum",
+      "size": 5,
+      "mean_phi1": 0.8426126,
+      "mean_phi2": 0.925938,
+      "mean_energy": 0.35353019999999996,
+      "kummer_vacuum_id": 15
+    },
+    {
+      "id": 46,
+      "class": "AttractorVacuum",
+      "size": 6,
+      "mean_phi1": -0.8464403333333334,
+      "mean_phi2": -0.9108233333333332,
+      "mean_energy": 0.33679400000000004,
+      "kummer_vacuum_id": 0
+    },
+    {
+      "id": 47,
+      "class": "AttractorVacuum",
+      "size": 9,
+      "mean_phi1": 1.4510658888888888,
+      "mean_phi2": 0.040238,
+      "mean_energy": 0.33577599999999996,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 48,
+      "class": "AttractorVacuum",
+      "size": 12,
+      "mean_phi1": -1.47199175,
+      "mean_phi2": -0.06531408333333334,
+      "mean_energy": 0.3103949166666667,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 49,
+      "class": "AttractorVacuum",
+      "size": 6,
+      "mean_phi1": -1.3723323333333333,
+      "mean_phi2": 0.6837311666666667,
+      "mean_energy": 0.40758050000000007,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 50,
+      "class": "CosmicString",
+      "size": 207,
+      "mean_phi1": -0.0009796570048309172,
+      "mean_phi2": -0.0017653381642512072,
+      "mean_energy": 0.4825332222222222,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 51,
+      "class": "CosmicString",
+      "size": 161,
+      "mean_phi1": 0.013346689440993785,
+      "mean_phi2": -0.0047942049689441,
+      "mean_energy": 0.5113956149068324,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 52,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": 0.46229050000000005,
+      "mean_phi2": -0.0016597000000000005,
+      "mean_energy": 0.5462140000000001,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 53,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": -0.44443711111111106,
+      "mean_phi2": -0.013504777777777775,
+      "mean_energy": 0.550765,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 54,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": -0.032686400000000004,
+      "mean_phi2": -0.4201518,
+      "mean_energy": 0.5486701,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 55,
+      "class": "CosmicString",
+      "size": 12,
+      "mean_phi1": -0.010953499999999998,
+      "mean_phi2": 0.46844749999999996,
+      "mean_energy": 0.5421474166666665,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 56,
+      "class": "CosmicString",
+      "size": 51,
+      "mean_phi1": 0.590723294117647,
+      "mean_phi2": 0.0015715882352941193,
+      "mean_energy": 0.5035446470588235,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 57,
+      "class": "CosmicString",
+      "size": 41,
+      "mean_phi1": -0.5899092195121951,
+      "mean_phi2": 0.008358292682926826,
+      "mean_energy": 0.5017596829268293,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 58,
+      "class": "CosmicString",
+      "size": 45,
+      "mean_phi1": -0.005917444444444446,
+      "mean_phi2": 0.5926557111111111,
+      "mean_energy": 0.48888471111111115,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 59,
+      "class": "CosmicString",
+      "size": 50,
+      "mean_phi1": 0.0091271,
+      "mean_phi2": -0.59262806,
+      "mean_energy": 0.47061395999999994,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 60,
+      "class": "CosmicString",
+      "size": 75,
+      "mean_phi1": 0.7043540266666668,
+      "mean_phi2": 0.013241560000000001,
+      "mean_energy": 0.4781232666666666,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 61,
+      "class": "CosmicString",
+      "size": 65,
+      "mean_phi1": 0.007071307692307694,
+      "mean_phi2": -0.6960843538461539,
+      "mean_energy": 0.500179846153846,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 62,
+      "class": "CosmicString",
+      "size": 89,
+      "mean_phi1": 0.009350910112359554,
+      "mean_phi2": 0.7025382359550563,
+      "mean_energy": 0.4780727752808989,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 63,
+      "class": "CosmicString",
+      "size": 81,
+      "mean_phi1": -0.7216175679012344,
+      "mean_phi2": -0.011396037037037034,
+      "mean_energy": 0.47556181481481474,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 64,
+      "class": "CosmicString",
+      "size": 89,
+      "mean_phi1": 0.1857782584269663,
+      "mean_phi2": 0.7805615393258428,
+      "mean_energy": 0.4905426292134832,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 65,
+      "class": "CosmicString",
+      "size": 63,
+      "mean_phi1": 0.8619063333333334,
+      "mean_phi2": 0.016080603174603178,
+      "mean_energy": 0.47717709523809515,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 66,
+      "class": "CosmicString",
+      "size": 118,
+      "mean_phi1": -0.7950615677966101,
+      "mean_phi2": -0.15606146610169488,
+      "mean_energy": 0.4836620169491525,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 67,
+      "class": "CosmicString",
+      "size": 63,
+      "mean_phi1": -0.004100238095238091,
+      "mean_phi2": -0.8453748888888889,
+      "mean_energy": 0.48349961904761907,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 68,
+      "class": "CosmicString",
+      "size": 29,
+      "mean_phi1": 0.6251213448275861,
+      "mean_phi2": -0.6271063103448274,
+      "mean_energy": 0.4935472758620689,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 69,
+      "class": "CosmicString",
+      "size": 40,
+      "mean_phi1": -0.6258418000000001,
+      "mean_phi2": 0.631147225,
+      "mean_energy": 0.50635205,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 70,
+      "class": "CosmicString",
+      "size": 39,
+      "mean_phi1": -0.7161418974358974,
+      "mean_phi2": 0.6883348974358975,
+      "mean_energy": 0.4886918717948717,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 71,
+      "class": "CosmicString",
+      "size": 22,
+      "mean_phi1": 0.7122691363636363,
+      "mean_phi2": 0.7044802727272729,
+      "mean_energy": 0.47921649999999993,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 72,
+      "class": "CosmicString",
+      "size": 29,
+      "mean_phi1": 0.7174632413793102,
+      "mean_phi2": -0.6971874827586207,
+      "mean_energy": 0.4781862413793104,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 73,
+      "class": "CosmicString",
+      "size": 23,
+      "mean_phi1": 0.990485,
+      "mean_phi2": 0.0011620000000000003,
+      "mean_energy": 0.5249491304347825,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 74,
+      "class": "CosmicString",
+      "size": 22,
+      "mean_phi1": -0.9605533181818182,
+      "mean_phi2": -0.0004741818181818207,
+      "mean_energy": 0.5239589545454545,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 75,
+      "class": "AttractorVacuum",
+      "size": 17,
+      "mean_phi1": 0.005449882352941178,
+      "mean_phi2": 0.9663252941176469,
+      "mean_energy": 0.541649,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 76,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": -0.8286936363636365,
+      "mean_phi2": -0.5967030909090908,
+      "mean_energy": 0.5224079090909092,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 77,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": 0.032422545454545454,
+      "mean_phi2": -0.9527971818181821,
+      "mean_energy": 0.5155000000000001,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 78,
+      "class": "CosmicString",
+      "size": 13,
+      "mean_phi1": 0.8399015384615383,
+      "mean_phi2": 0.7878997692307692,
+      "mean_energy": 0.4597873076923077,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 79,
+      "class": "CosmicString",
+      "size": 8,
+      "mean_phi1": -0.706112125,
+      "mean_phi2": 0.879783,
+      "mean_energy": 0.476721625,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 80,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": -0.9195798000000002,
+      "mean_phi2": -0.7076639,
+      "mean_energy": 0.4681402,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 81,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": 0.897028,
+      "mean_phi2": -0.7179068,
+      "mean_energy": 0.4845210000000001,
+      "kummer_vacuum_id": 12
+    },
+    {
+      "id": 82,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": -0.9755559090909091,
+      "mean_phi2": 0.677578,
+      "mean_energy": 0.4822482727272728,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 83,
+      "class": "AttractorVacuum",
+      "size": 11,
+      "mean_phi1": 1.1649577272727272,
+      "mean_phi2": -0.019875636363636363,
+      "mean_energy": 0.5422383636363637,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 84,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 0.6565861999999999,
+      "mean_phi2": -0.9179711999999999,
+      "mean_energy": 0.438732,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 85,
+      "class": "AttractorVacuum",
+      "size": 8,
+      "mean_phi1": -1.19944775,
+      "mean_phi2": 0.039099125,
+      "mean_energy": 0.5425387500000001,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 86,
+      "class": "AttractorVacuum",
+      "size": 10,
+      "mean_phi1": 1.3366058,
+      "mean_phi2": 0.0664274,
+      "mean_energy": 0.4582259000000001,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 87,
+      "class": "AttractorVacuum",
+      "size": 11,
+      "mean_phi1": -0.926555909090909,
+      "mean_phi2": 0.8480670909090908,
+      "mean_energy": 0.5013348181818182,
+      "kummer_vacuum_id": 3
+    },
+    {
+      "id": 88,
+      "class": "AttractorVacuum",
+      "size": 12,
+      "mean_phi1": -1.30294825,
+      "mean_phi2": 0.085522,
+      "mean_energy": 0.51180075,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 89,
+      "class": "AttractorVacuum",
+      "size": 8,
+      "mean_phi1": -1.125920875,
+      "mean_phi2": -0.7198137499999999,
+      "mean_energy": 0.5094443750000001,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 90,
+      "class": "AttractorVacuum",
+      "size": 5,
+      "mean_phi1": 0.8964012,
+      "mean_phi2": 0.9497197999999999,
+      "mean_energy": 0.5119594000000001,
+      "kummer_vacuum_id": 15
+    },
+    {
+      "id": 91,
+      "class": "AttractorVacuum",
+      "size": 10,
+      "mean_phi1": 1.4428488,
+      "mean_phi2": 0.0708081,
+      "mean_energy": 0.4335789,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 92,
+      "class": "AttractorVacuum",
+      "size": 7,
+      "mean_phi1": -1.4280171428571429,
+      "mean_phi2": -0.08145528571428572,
+      "mean_energy": 0.47367028571428577,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 93,
+      "class": "AttractorVacuum",
+      "size": 9,
+      "mean_phi1": -1.3714846666666665,
+      "mean_phi2": 0.6702261111111111,
+      "mean_energy": 0.437817,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 94,
+      "class": "CosmicString",
+      "size": 152,
+      "mean_phi1": 0.006885940789473684,
+      "mean_phi2": 0.011069309210526315,
+      "mean_energy": 0.6474331907894737,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 95,
+      "class": "CosmicString",
+      "size": 283,
+      "mean_phi1": -0.0008017773851590101,
+      "mean_phi2": 0.002478339222614841,
+      "mean_energy": 0.669053961130742,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 96,
+      "class": "CosmicString",
+      "size": 50,
+      "mean_phi1": -0.0062653000000000006,
+      "mean_phi2": -0.41353496,
+      "mean_energy": 0.6775246799999999,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 97,
+      "class": "CosmicString",
+      "size": 40,
+      "mean_phi1": 0.40758782500000007,
+      "mean_phi2": -0.008978875,
+      "mean_energy": 0.6891805,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 98,
+      "class": "CosmicString",
+      "size": 49,
+      "mean_phi1": -0.4114001428571429,
+      "mean_phi2": -0.0038075306122448958,
+      "mean_energy": 0.6813755102040816,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 99,
+      "class": "CosmicString",
+      "size": 42,
+      "mean_phi1": 0.015179857142857143,
+      "mean_phi2": 0.41800157142857136,
+      "mean_energy": 0.6917764047619047,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 100,
+      "class": "CosmicString",
+      "size": 63,
+      "mean_phi1": -0.5651599682539682,
+      "mean_phi2": 0.0009322063492063513,
+      "mean_energy": 0.6701510158730158,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 101,
+      "class": "CosmicString",
+      "size": 61,
+      "mean_phi1": 0.559655393442623,
+      "mean_phi2": 0.02036062295081967,
+      "mean_energy": 0.6504913770491804,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 102,
+      "class": "CosmicString",
+      "size": 56,
+      "mean_phi1": 0.01164982142857143,
+      "mean_phi2": -0.5567653571428571,
+      "mean_energy": 0.6689810892857143,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 103,
+      "class": "CosmicString",
+      "size": 63,
+      "mean_phi1": -0.0020690634920634923,
+      "mean_phi2": 0.5709052857142857,
+      "mean_energy": 0.6671275873015873,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 104,
+      "class": "CosmicString",
+      "size": 341,
+      "mean_phi1": -0.022742428152492666,
+      "mean_phi2": -0.002597293255131963,
+      "mean_energy": 0.6621612991202346,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 105,
+      "class": "CosmicString",
+      "size": 415,
+      "mean_phi1": -0.10439872771084337,
+      "mean_phi2": 0.014005975903614456,
+      "mean_energy": 0.663325773493976,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 106,
+      "class": "CosmicString",
+      "size": 36,
+      "mean_phi1": -0.9712381666666668,
+      "mean_phi2": 0.01888486111111111,
+      "mean_energy": 0.6446492222222222,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 107,
+      "class": "CosmicString",
+      "size": 29,
+      "mean_phi1": 0.7146288965517241,
+      "mean_phi2": 0.7078683793103447,
+      "mean_energy": 0.6824668620689657,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 108,
+      "class": "CosmicString",
+      "size": 28,
+      "mean_phi1": 0.9929330357142858,
+      "mean_phi2": -0.01981121428571429,
+      "mean_energy": 0.6670853214285716,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 109,
+      "class": "CosmicString",
+      "size": 27,
+      "mean_phi1": -0.7380727037037038,
+      "mean_phi2": -0.6653783333333334,
+      "mean_energy": 0.6449601111111112,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 110,
+      "class": "CosmicString",
+      "size": 26,
+      "mean_phi1": 0.004942769230769233,
+      "mean_phi2": 0.9856442307692307,
+      "mean_energy": 0.6609776153846153,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 111,
+      "class": "CosmicString",
+      "size": 19,
+      "mean_phi1": 0.648543105263158,
+      "mean_phi2": -0.7528657894736842,
+      "mean_energy": 0.6664649473684211,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 112,
+      "class": "CosmicString",
+      "size": 32,
+      "mean_phi1": -0.68490959375,
+      "mean_phi2": 0.7042144374999999,
+      "mean_energy": 0.63268059375,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 113,
+      "class": "CosmicString",
+      "size": 15,
+      "mean_phi1": -0.0019017333333333339,
+      "mean_phi2": -0.9787936666666668,
+      "mean_energy": 0.6612463333333334,
+      "kummer_vacuum_id": 4
+    },
+    {
+      "id": 114,
+      "class": "CosmicString",
+      "size": 12,
+      "mean_phi1": 0.67151475,
+      "mean_phi2": 0.8687720833333333,
+      "mean_energy": 0.6784115000000002,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 115,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": -0.9003078181818182,
+      "mean_phi2": -0.6767194545454545,
+      "mean_energy": 0.6542023636363635,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 116,
+      "class": "DomainWall",
+      "size": 13,
+      "mean_phi1": 0.018773769230769233,
+      "mean_phi2": 1.156964153846154,
+      "mean_energy": 0.6691025384615384,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 117,
+      "class": "CosmicString",
+      "size": 7,
+      "mean_phi1": -0.6910011428571429,
+      "mean_phi2": 0.8774675714285715,
+      "mean_energy": 0.6508554285714284,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 118,
+      "class": "DomainWall",
+      "size": 14,
+      "mean_phi1": -1.168923,
+      "mean_phi2": 0.02405207142857143,
+      "mean_energy": 0.6588318571428571,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 119,
+      "class": "DomainWall",
+      "size": 15,
+      "mean_phi1": 1.1591962666666664,
+      "mean_phi2": -0.007346066666666667,
+      "mean_energy": 0.630706,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 120,
+      "class": "CosmicString",
+      "size": 7,
+      "mean_phi1": -0.6259657142857142,
+      "mean_phi2": -1.0006494285714287,
+      "mean_energy": 0.6794402857142857,
+      "kummer_vacuum_id": 4
+    },
+    {
+      "id": 121,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": -0.7364584444444443,
+      "mean_phi2": -1.0835305555555557,
+      "mean_energy": 0.6715157777777777,
+      "kummer_vacuum_id": 0
+    },
+    {
+      "id": 122,
+      "class": "DomainWall",
+      "size": 8,
+      "mean_phi1": 1.00206525,
+      "mean_phi2": 0.890053875,
+      "mean_energy": 0.6300231249999999,
+      "kummer_vacuum_id": 15
+    },
+    {
+      "id": 123,
+      "class": "CosmicString",
+      "size": 6,
+      "mean_phi1": -1.308424166666667,
+      "mean_phi2": -0.16164266666666668,
+      "mean_energy": 0.689521,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 124,
+      "class": "DomainWall",
+      "size": 7,
+      "mean_phi1": -1.0414061428571428,
+      "mean_phi2": 0.8061735714285715,
+      "mean_energy": 0.6611570000000001,
+      "kummer_vacuum_id": 3
+    },
+    {
+      "id": 125,
+      "class": "DomainWall",
+      "size": 7,
+      "mean_phi1": -1.2052967142857143,
+      "mean_phi2": -0.6142752857142858,
+      "mean_energy": 0.6377797142857143,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 126,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 0.10130220000000001,
+      "mean_phi2": 1.319857,
+      "mean_energy": 0.6534504,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 127,
+      "class": "DomainWall",
+      "size": 5,
+      "mean_phi1": -1.2958734,
+      "mean_phi2": 0.14449900000000002,
+      "mean_energy": 0.622689,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 128,
+      "class": "CosmicString",
+      "size": 7,
+      "mean_phi1": -0.08574585714285714,
+      "mean_phi2": 1.4171759999999998,
+      "mean_energy": 0.7271607142857144,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 129,
+      "class": "DomainWall",
+      "size": 5,
+      "mean_phi1": 1.2739084000000003,
+      "mean_phi2": -0.7167100000000001,
+      "mean_energy": 0.6279208000000001,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 130,
+      "class": "CosmicString",
+      "size": 86,
+      "mean_phi1": -0.015355186046511628,
+      "mean_phi2": -0.0022685581395348823,
+      "mean_energy": 0.8202363139534881,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 131,
+      "class": "CosmicString",
+      "size": 260,
+      "mean_phi1": -0.016612834615384615,
+      "mean_phi2": 0.005484457692307691,
+      "mean_energy": 0.8331427769230769,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 132,
+      "class": "CosmicString",
+      "size": 279,
+      "mean_phi1": -0.02356399283154122,
+      "mean_phi2": 0.009341641577060935,
+      "mean_energy": 0.8483512114695342,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 133,
+      "class": "CosmicString",
+      "size": 49,
+      "mean_phi1": 0.5265324897959184,
+      "mean_phi2": -0.003119979591836734,
+      "mean_energy": 0.851663469387755,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 134,
+      "class": "CosmicString",
+      "size": 64,
+      "mean_phi1": -0.5348350156249999,
+      "mean_phi2": 0.018994515625000003,
+      "mean_energy": 0.8314849843750001,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 135,
+      "class": "CosmicString",
+      "size": 50,
+      "mean_phi1": -0.00742274,
+      "mean_phi2": -0.5266634200000001,
+      "mean_energy": 0.8496528399999999,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 136,
+      "class": "CosmicString",
+      "size": 57,
+      "mean_phi1": -0.021481070175438596,
+      "mean_phi2": 0.5319638947368421,
+      "mean_energy": 0.8471075263157893,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 137,
+      "class": "CosmicString",
+      "size": 59,
+      "mean_phi1": -0.5210540169491525,
+      "mean_phi2": 0.45044555932203395,
+      "mean_energy": 0.841097661016949,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 138,
+      "class": "CosmicString",
+      "size": 64,
+      "mean_phi1": 0.505016265625,
+      "mean_phi2": -0.483470203125,
+      "mean_energy": 0.842716375,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 139,
+      "class": "CosmicString",
+      "size": 69,
+      "mean_phi1": 0.5296016376811594,
+      "mean_phi2": 0.44827250724637685,
+      "mean_energy": 0.8339686956521739,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 140,
+      "class": "CosmicString",
+      "size": 68,
+      "mean_phi1": -0.5055296323529411,
+      "mean_phi2": -0.46742911764705874,
+      "mean_energy": 0.8277192205882352,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 141,
+      "class": "CosmicString",
+      "size": 145,
+      "mean_phi1": -0.5618273310344827,
+      "mean_phi2": 0.07457584827586207,
+      "mean_energy": 0.8191365034482759,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 142,
+      "class": "CosmicString",
+      "size": 54,
+      "mean_phi1": 0.5991737222222222,
+      "mean_phi2": -0.5469867777777778,
+      "mean_energy": 0.8188292037037036,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 143,
+      "class": "CosmicString",
+      "size": 64,
+      "mean_phi1": 0.635160578125,
+      "mean_phi2": 0.4991839375,
+      "mean_energy": 0.825752203125,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 144,
+      "class": "CosmicString",
+      "size": 26,
+      "mean_phi1": -0.9347412307692307,
+      "mean_phi2": 0.19074538461538462,
+      "mean_energy": 0.8367760384615385,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 145,
+      "class": "CosmicString",
+      "size": 20,
+      "mean_phi1": -0.22862324999999997,
+      "mean_phi2": -0.9567467500000001,
+      "mean_energy": 0.87785075,
+      "kummer_vacuum_id": 4
+    },
+    {
+      "id": 146,
+      "class": "CosmicString",
+      "size": 43,
+      "mean_phi1": 0.9395293023255814,
+      "mean_phi2": 0.026107930232558134,
+      "mean_energy": 0.8288463953488372,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 147,
+      "class": "CosmicString",
+      "size": 50,
+      "mean_phi1": -0.0026829800000000128,
+      "mean_phi2": 0.9372187799999999,
+      "mean_energy": 0.8282337600000002,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 148,
+      "class": "CosmicString",
+      "size": 16,
+      "mean_phi1": 0.42903956249999997,
+      "mean_phi2": -0.9034740625,
+      "mean_energy": 0.8587125,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 149,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.9046336,
+      "mean_phi2": -0.42721580000000003,
+      "mean_energy": 0.8790316,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 150,
+      "class": "CosmicString",
+      "size": 8,
+      "mean_phi1": 0.678261875,
+      "mean_phi2": -0.9272812500000001,
+      "mean_energy": 0.83645575,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 151,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": 0.06054655555555556,
+      "mean_phi2": 1.1521917777777777,
+      "mean_energy": 0.8142414444444445,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 152,
+      "class": "DomainWall",
+      "size": 6,
+      "mean_phi1": -1.1483988333333333,
+      "mean_phi2": -0.18548850000000003,
+      "mean_energy": 0.8677109999999999,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 153,
+      "class": "DomainWall",
+      "size": 7,
+      "mean_phi1": -0.5586308571428572,
+      "mean_phi2": 1.0167618571428572,
+      "mean_energy": 0.8912252857142857,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 154,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 0.5374482,
+      "mean_phi2": 0.9785152,
+      "mean_energy": 0.8440144,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 155,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.5733658,
+      "mean_phi2": -1.0379276000000002,
+      "mean_energy": 0.8440998000000001,
+      "kummer_vacuum_id": 4
+    },
+    {
+      "id": 156,
+      "class": "CosmicString",
+      "size": 7,
+      "mean_phi1": -0.9264514285714285,
+      "mean_phi2": 0.9622439999999999,
+      "mean_energy": 0.8655660000000001,
+      "kummer_vacuum_id": 3
+    },
+    {
+      "id": 157,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 0.9922044,
+      "mean_phi2": 0.8611306000000001,
+      "mean_energy": 0.8528372000000001,
+      "kummer_vacuum_id": 15
+    },
+    {
+      "id": 158,
+      "class": "CosmicString",
+      "size": 36,
+      "mean_phi1": -0.04440836111111111,
+      "mean_phi2": 0.013407083333333333,
+      "mean_energy": 0.9942028888888887,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 159,
+      "class": "CosmicString",
+      "size": 152,
+      "mean_phi1": -0.008449651315789473,
+      "mean_phi2": -0.001492499999999999,
+      "mean_energy": 1.000272697368421,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 160,
+      "class": "CosmicString",
+      "size": 228,
+      "mean_phi1": 0.004497811403508775,
+      "mean_phi2": 0.0008725921052631603,
+      "mean_energy": 1.0145187280701755,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 161,
+      "class": "CosmicString",
+      "size": 199,
+      "mean_phi1": 0.008517442211055276,
+      "mean_phi2": -0.00390274371859296,
+      "mean_energy": 1.018749608040201,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 162,
+      "class": "CosmicString",
+      "size": 49,
+      "mean_phi1": -0.5031618775510205,
+      "mean_phi2": -0.47566653061224495,
+      "mean_energy": 0.9924173265306122,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 163,
+      "class": "CosmicString",
+      "size": 41,
+      "mean_phi1": 0.5014489268292682,
+      "mean_phi2": -0.4708554878048781,
+      "mean_energy": 1.008287024390244,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 164,
+      "class": "CosmicString",
+      "size": 37,
+      "mean_phi1": -0.500079081081081,
+      "mean_phi2": 0.4578977837837837,
+      "mean_energy": 1.0070415135135133,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 165,
+      "class": "CosmicString",
+      "size": 34,
+      "mean_phi1": 0.497049588235294,
+      "mean_phi2": 0.4613086470588235,
+      "mean_energy": 0.978388205882353,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 166,
+      "class": "CosmicString",
+      "size": 16,
+      "mean_phi1": -0.382883375,
+      "mean_phi2": 0.7719144375,
+      "mean_energy": 0.97531375,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 167,
+      "class": "CosmicString",
+      "size": 23,
+      "mean_phi1": -0.44874691304347814,
+      "mean_phi2": -0.6930480000000001,
+      "mean_energy": 0.9844323478260869,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 168,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": 0.5616876666666666,
+      "mean_phi2": -0.6196662222222222,
+      "mean_energy": 1.0000808888888888,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 169,
+      "class": "CosmicString",
+      "size": 16,
+      "mean_phi1": 0.738503125,
+      "mean_phi2": 0.45325312500000003,
+      "mean_energy": 0.9873623125,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 170,
+      "class": "CosmicString",
+      "size": 4,
+      "mean_phi1": 0.36131850000000004,
+      "mean_phi2": 0.835958,
+      "mean_energy": 0.9828695,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 171,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.754219,
+      "mean_phi2": 0.35052459999999996,
+      "mean_energy": 0.9321702000000001,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 172,
+      "class": "CosmicString",
+      "size": 16,
+      "mean_phi1": -0.4235836875,
+      "mean_phi2": 0.9063542499999999,
+      "mean_energy": 1.0077813125000001,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 173,
+      "class": "CosmicString",
+      "size": 15,
+      "mean_phi1": 0.3337280666666666,
+      "mean_phi2": -0.9604524,
+      "mean_energy": 1.0218474,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 174,
+      "class": "CosmicString",
+      "size": 14,
+      "mean_phi1": -0.29670642857142854,
+      "mean_phi2": -0.9348195714285714,
+      "mean_energy": 0.9742689285714284,
+      "kummer_vacuum_id": 4
+    },
+    {
+      "id": 175,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": -0.9897687,
+      "mean_phi2": -0.2657537,
+      "mean_energy": 1.0067734000000002,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 176,
+      "class": "CosmicString",
+      "size": 20,
+      "mean_phi1": 0.3454353,
+      "mean_phi2": 0.9507711499999999,
+      "mean_energy": 1.0071985499999998,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 177,
+      "class": "CosmicString",
+      "size": 8,
+      "mean_phi1": 0.9923078750000001,
+      "mean_phi2": -0.203493625,
+      "mean_energy": 0.99689825,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 178,
+      "class": "CosmicString",
+      "size": 13,
+      "mean_phi1": 0.9367367692307693,
+      "mean_phi2": 0.3476091538461539,
+      "mean_energy": 1.0012834615384616,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 179,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": -0.9714813333333332,
+      "mean_phi2": 0.31671955555555553,
+      "mean_energy": 1.0017393333333333,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 180,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 0.9581922,
+      "mean_phi2": 0.6266018,
+      "mean_energy": 1.0339688,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 181,
+      "class": "CosmicString",
+      "size": 7,
+      "mean_phi1": 0.311928,
+      "mean_phi2": -1.0644437142857144,
+      "mean_energy": 1.0267397142857144,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 182,
+      "class": "CosmicString",
+      "size": 7,
+      "mean_phi1": -1.0946771428571427,
+      "mean_phi2": -0.2690972857142857,
+      "mean_energy": 0.9729602857142857,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 183,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.5428624,
+      "mean_phi2": 1.0176598000000001,
+      "mean_energy": 0.9567104000000001,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 184,
+      "class": "CosmicString",
+      "size": 6,
+      "mean_phi1": 0.47241533333333335,
+      "mean_phi2": 1.0452303333333333,
+      "mean_energy": 1.0089858333333335,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 185,
+      "class": "DomainWall",
+      "size": 5,
+      "mean_phi1": -1.130144,
+      "mean_phi2": 0.3686368,
+      "mean_energy": 0.9965610000000001,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 186,
+      "class": "DomainWall",
+      "size": 5,
+      "mean_phi1": 0.165708,
+      "mean_phi2": 1.144774,
+      "mean_energy": 1.0666176,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 187,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": -0.18860066666666667,
+      "mean_phi2": -0.24468522222222225,
+      "mean_energy": 1.1570403333333334,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 188,
+      "class": "CosmicString",
+      "size": 27,
+      "mean_phi1": 0.20314303703703707,
+      "mean_phi2": -0.030608037037037034,
+      "mean_energy": 1.1817594814814816,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 189,
+      "class": "CosmicString",
+      "size": 6,
+      "mean_phi1": -0.21730416666666666,
+      "mean_phi2": 0.23510383333333332,
+      "mean_energy": 1.1442905,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 190,
+      "class": "CosmicString",
+      "size": 130,
+      "mean_phi1": -0.03979164615384616,
+      "mean_phi2": 0.008004253846153843,
+      "mean_energy": 1.1865432153846156,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 191,
+      "class": "CosmicString",
+      "size": 42,
+      "mean_phi1": 0.38203988095238095,
+      "mean_phi2": 0.37379783333333333,
+      "mean_energy": 1.1893241428571428,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 192,
+      "class": "CosmicString",
+      "size": 19,
+      "mean_phi1": -0.42008,
+      "mean_phi2": 0.3341134736842105,
+      "mean_energy": 1.1681026842105262,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 193,
+      "class": "CosmicString",
+      "size": 29,
+      "mean_phi1": -0.37794279310344825,
+      "mean_phi2": -0.3778477586206896,
+      "mean_energy": 1.1887257241379312,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 194,
+      "class": "CosmicString",
+      "size": 35,
+      "mean_phi1": 0.40439045714285715,
+      "mean_phi2": -0.37120334285714285,
+      "mean_energy": 1.175413542857143,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 195,
+      "class": "CosmicString",
+      "size": 11,
+      "mean_phi1": 0.48681581818181824,
+      "mean_phi2": 0.4980623636363637,
+      "mean_energy": 1.1938974545454544,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 196,
+      "class": "CosmicString",
+      "size": 14,
+      "mean_phi1": 0.44080014285714286,
+      "mean_phi2": -0.5231632142857142,
+      "mean_energy": 1.1620422857142856,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 197,
+      "class": "CosmicString",
+      "size": 7,
+      "mean_phi1": -0.5819645714285714,
+      "mean_phi2": 0.3853797142857142,
+      "mean_energy": 1.1421531428571428,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 198,
+      "class": "CosmicString",
+      "size": 12,
+      "mean_phi1": -0.4681454166666666,
+      "mean_phi2": -0.4666776666666667,
+      "mean_energy": 1.1657979166666665,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 199,
+      "class": "CosmicString",
+      "size": 6,
+      "mean_phi1": -0.8702230000000001,
+      "mean_phi2": -0.21746266666666667,
+      "mean_energy": 1.2011215,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 200,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.38111599999999995,
+      "mean_phi2": 0.86101,
+      "mean_energy": 1.2367826000000002,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 201,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": -0.2575042,
+      "mean_phi2": 0.9677811000000001,
+      "mean_energy": 1.2034346,
+      "kummer_vacuum_id": 7
+    },
+    {
+      "id": 202,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": 0.3722492,
+      "mean_phi2": -0.9020698000000001,
+      "mean_energy": 1.1458168,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 203,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.9698242,
+      "mean_phi2": -0.180316,
+      "mean_energy": 1.1577731999999998,
+      "kummer_vacuum_id": 1
+    },
+    {
+      "id": 204,
+      "class": "CosmicString",
+      "size": 8,
+      "mean_phi1": 0.30368125,
+      "mean_phi2": 0.927079875,
+      "mean_energy": 1.1941165,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 205,
+      "class": "CosmicString",
+      "size": 6,
+      "mean_phi1": 0.9527353333333334,
+      "mean_phi2": -0.3020318333333334,
+      "mean_energy": 1.2106103333333333,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 206,
+      "class": "CosmicString",
+      "size": 6,
+      "mean_phi1": 0.8837018333333333,
+      "mean_phi2": 0.5070301666666667,
+      "mean_energy": 1.2320206666666667,
+      "kummer_vacuum_id": 14
+    },
+    {
+      "id": 207,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 0.007570599999999999,
+      "mean_phi2": 1.1642439999999998,
+      "mean_energy": 1.1653724,
+      "kummer_vacuum_id": 11
+    },
+    {
+      "id": 208,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": -0.27859029999999996,
+      "mean_phi2": -0.3264057,
+      "mean_energy": 1.3641933,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 209,
+      "class": "CosmicString",
+      "size": 10,
+      "mean_phi1": 0.33035570000000003,
+      "mean_phi2": -0.27916489999999994,
+      "mean_energy": 1.3381373,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 210,
+      "class": "CosmicString",
+      "size": 9,
+      "mean_phi1": -0.38150188888888886,
+      "mean_phi2": 0.19765699999999997,
+      "mean_energy": 1.3323363333333333,
+      "kummer_vacuum_id": 6
+    },
+    {
+      "id": 211,
+      "class": "CosmicString",
+      "size": 15,
+      "mean_phi1": 0.32671873333333334,
+      "mean_phi2": 0.32540446666666667,
+      "mean_energy": 1.3571721333333333,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 212,
+      "class": "CosmicString",
+      "size": 15,
+      "mean_phi1": 0.38424306666666674,
+      "mean_phi2": 0.3606246,
+      "mean_energy": 1.3576038,
+      "kummer_vacuum_id": 10
+    },
+    {
+      "id": 213,
+      "class": "CosmicString",
+      "size": 15,
+      "mean_phi1": 0.3825768,
+      "mean_phi2": -0.35272079999999995,
+      "mean_energy": 1.3492314,
+      "kummer_vacuum_id": 9
+    },
+    {
+      "id": 214,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.47121699999999994,
+      "mean_phi2": -0.2859298,
+      "mean_energy": 1.3527022,
+      "kummer_vacuum_id": 5
+    },
+    {
+      "id": 215,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 0.289397,
+      "mean_phi2": -0.9869094,
+      "mean_energy": 1.4274466000000001,
+      "kummer_vacuum_id": 8
+    },
+    {
+      "id": 216,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -0.9950526,
+      "mean_phi2": 0.3342238,
+      "mean_energy": 1.3982194,
+      "kummer_vacuum_id": 2
+    },
+    {
+      "id": 217,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": 1.0814554,
+      "mean_phi2": -0.3294718,
+      "mean_energy": 1.5284198,
+      "kummer_vacuum_id": 13
+    },
+    {
+      "id": 218,
+      "class": "CosmicString",
+      "size": 5,
+      "mean_phi1": -1.1345049999999999,
+      "mean_phi2": 0.36390700000000004,
+      "mean_energy": 1.8553618,
+      "kummer_vacuum_id": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 17,
+      "weight": 38
+    },
+    {
+      "source": 0,
+      "target": 18,
+      "weight": 2
+    },
+    {
+      "source": 1,
+      "target": 25,
+      "weight": 12
+    },
+    {
+      "source": 1,
+      "target": 20,
+      "weight": 1
+    },
+    {
+      "source": 1,
+      "target": 27,
+      "weight": 2
+    },
+    {
+      "source": 2,
+      "target": 22,
+      "weight": 2
+    },
+    {
+      "source": 2,
+      "target": 24,
+      "weight": 13
+    },
+    {
+      "source": 2,
+      "target": 6,
+      "weight": 7
+    },
+    {
+      "source": 2,
+      "target": 30,
+      "weight": 4
+    },
+    {
+      "source": 3,
+      "target": 26,
+      "weight": 19
+    },
+    {
+      "source": 3,
+      "target": 7,
+      "weight": 8
+    },
+    {
+      "source": 3,
+      "target": 28,
+      "weight": 7
+    },
+    {
+      "source": 3,
+      "target": 21,
+      "weight": 2
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "weight": 7
+    },
+    {
+      "source": 4,
+      "target": 19,
+      "weight": 2
+    },
+    {
+      "source": 4,
+      "target": 23,
+      "weight": 7
+    },
+    {
+      "source": 4,
+      "target": 29,
+      "weight": 3
+    },
+    {
+      "source": 5,
+      "target": 29,
+      "weight": 6
+    },
+    {
+      "source": 5,
+      "target": 23,
+      "weight": 3
+    },
+    {
+      "source": 6,
+      "target": 24,
+      "weight": 4
+    },
+    {
+      "source": 6,
+      "target": 30,
+      "weight": 5
+    },
+    {
+      "source": 7,
+      "target": 28,
+      "weight": 8
+    },
+    {
+      "source": 7,
+      "target": 26,
+      "weight": 7
+    },
+    {
+      "source": 8,
+      "target": 37,
+      "weight": 15
+    },
+    {
+      "source": 8,
+      "target": 14,
+      "weight": 10
+    },
+    {
+      "source": 8,
+      "target": 32,
+      "weight": 1
+    },
+    {
+      "source": 8,
+      "target": 41,
+      "weight": 4
+    },
+    {
+      "source": 9,
+      "target": 36,
+      "weight": 7
+    },
+    {
+      "source": 9,
+      "target": 15,
+      "weight": 5
+    },
+    {
+      "source": 9,
+      "target": 33,
+      "weight": 2
+    },
+    {
+      "source": 9,
+      "target": 39,
+      "weight": 1
+    },
+    {
+      "source": 10,
+      "target": 35,
+      "weight": 5
+    },
+    {
+      "source": 10,
+      "target": 13,
+      "weight": 6
+    },
+    {
+      "source": 10,
+      "target": 42,
+      "weight": 1
+    },
+    {
+      "source": 11,
+      "target": 12,
+      "weight": 4
+    },
+    {
+      "source": 11,
+      "target": 38,
+      "weight": 2
+    },
+    {
+      "source": 12,
+      "target": 40,
+      "weight": 3
+    },
+    {
+      "source": 13,
+      "target": 42,
+      "weight": 8
+    },
+    {
+      "source": 13,
+      "target": 35,
+      "weight": 1
+    },
+    {
+      "source": 14,
+      "target": 41,
+      "weight": 12
+    },
+    {
+      "source": 14,
+      "target": 37,
+      "weight": 4
+    },
+    {
+      "source": 15,
+      "target": 36,
+      "weight": 1
+    },
+    {
+      "source": 15,
+      "target": 39,
+      "weight": 1
+    },
+    {
+      "source": 16,
+      "target": 48,
+      "weight": 3
+    },
+    {
+      "source": 17,
+      "target": 18,
+      "weight": 31
+    },
+    {
+      "source": 17,
+      "target": 50,
+      "weight": 49
+    },
+    {
+      "source": 17,
+      "target": 51,
+      "weight": 15
+    },
+    {
+      "source": 18,
+      "target": 51,
+      "weight": 22
+    },
+    {
+      "source": 18,
+      "target": 50,
+      "weight": 15
+    },
+    {
+      "source": 19,
+      "target": 23,
+      "weight": 15
+    },
+    {
+      "source": 19,
+      "target": 56,
+      "weight": 12
+    },
+    {
+      "source": 19,
+      "target": 60,
+      "weight": 6
+    },
+    {
+      "source": 20,
+      "target": 25,
+      "weight": 13
+    },
+    {
+      "source": 20,
+      "target": 59,
+      "weight": 14
+    },
+    {
+      "source": 20,
+      "target": 61,
+      "weight": 6
+    },
+    {
+      "source": 21,
+      "target": 26,
+      "weight": 9
+    },
+    {
+      "source": 21,
+      "target": 57,
+      "weight": 7
+    },
+    {
+      "source": 21,
+      "target": 63,
+      "weight": 4
+    },
+    {
+      "source": 22,
+      "target": 24,
+      "weight": 11
+    },
+    {
+      "source": 22,
+      "target": 58,
+      "weight": 13
+    },
+    {
+      "source": 22,
+      "target": 62,
+      "weight": 7
+    },
+    {
+      "source": 23,
+      "target": 56,
+      "weight": 6
+    },
+    {
+      "source": 23,
+      "target": 60,
+      "weight": 28
+    },
+    {
+      "source": 23,
+      "target": 29,
+      "weight": 22
+    },
+    {
+      "source": 23,
+      "target": 65,
+      "weight": 5
+    },
+    {
+      "source": 24,
+      "target": 58,
+      "weight": 7
+    },
+    {
+      "source": 24,
+      "target": 62,
+      "weight": 25
+    },
+    {
+      "source": 24,
+      "target": 30,
+      "weight": 19
+    },
+    {
+      "source": 24,
+      "target": 64,
+      "weight": 5
+    },
+    {
+      "source": 25,
+      "target": 59,
+      "weight": 6
+    },
+    {
+      "source": 25,
+      "target": 61,
+      "weight": 14
+    },
+    {
+      "source": 25,
+      "target": 27,
+      "weight": 18
+    },
+    {
+      "source": 25,
+      "target": 67,
+      "weight": 6
+    },
+    {
+      "source": 26,
+      "target": 57,
+      "weight": 4
+    },
+    {
+      "source": 26,
+      "target": 63,
+      "weight": 25
+    },
+    {
+      "source": 26,
+      "target": 28,
+      "weight": 31
+    },
+    {
+      "source": 26,
+      "target": 66,
+      "weight": 13
+    },
+    {
+      "source": 27,
+      "target": 67,
+      "weight": 17
+    },
+    {
+      "source": 27,
+      "target": 61,
+      "weight": 6
+    },
+    {
+      "source": 27,
+      "target": 77,
+      "weight": 1
+    },
+    {
+      "source": 28,
+      "target": 63,
+      "weight": 13
+    },
+    {
+      "source": 28,
+      "target": 66,
+      "weight": 26
+    },
+    {
+      "source": 29,
+      "target": 65,
+      "weight": 20
+    },
+    {
+      "source": 29,
+      "target": 60,
+      "weight": 5
+    },
+    {
+      "source": 29,
+      "target": 73,
+      "weight": 1
+    },
+    {
+      "source": 30,
+      "target": 64,
+      "weight": 14
+    },
+    {
+      "source": 30,
+      "target": 62,
+      "weight": 5
+    },
+    {
+      "source": 31,
+      "target": 38,
+      "weight": 7
+    },
+    {
+      "source": 31,
+      "target": 68,
+      "weight": 6
+    },
+    {
+      "source": 31,
+      "target": 72,
+      "weight": 3
+    },
+    {
+      "source": 32,
+      "target": 37,
+      "weight": 8
+    },
+    {
+      "source": 32,
+      "target": 69,
+      "weight": 5
+    },
+    {
+      "source": 32,
+      "target": 70,
+      "weight": 2
+    },
+    {
+      "source": 33,
+      "target": 36,
+      "weight": 8
+    },
+    {
+      "source": 33,
+      "target": 64,
+      "weight": 5
+    },
+    {
+      "source": 33,
+      "target": 71,
+      "weight": 2
+    },
+    {
+      "source": 34,
+      "target": 66,
+      "weight": 5
+    },
+    {
+      "source": 34,
+      "target": 35,
+      "weight": 6
+    },
+    {
+      "source": 35,
+      "target": 66,
+      "weight": 1
+    },
+    {
+      "source": 35,
+      "target": 42,
+      "weight": 4
+    },
+    {
+      "source": 35,
+      "target": 76,
+      "weight": 1
+    },
+    {
+      "source": 36,
+      "target": 71,
+      "weight": 6
+    },
+    {
+      "source": 36,
+      "target": 39,
+      "weight": 3
+    },
+    {
+      "source": 36,
+      "target": 78,
+      "weight": 1
+    },
+    {
+      "source": 36,
+      "target": 64,
+      "weight": 2
+    },
+    {
+      "source": 37,
+      "target": 70,
+      "weight": 9
+    },
+    {
+      "source": 37,
+      "target": 41,
+      "weight": 9
+    },
+    {
+      "source": 37,
+      "target": 79,
+      "weight": 2
+    },
+    {
+      "source": 37,
+      "target": 69,
+      "weight": 2
+    },
+    {
+      "source": 38,
+      "target": 72,
+      "weight": 10
+    },
+    {
+      "source": 38,
+      "target": 68,
+      "weight": 3
+    },
+    {
+      "source": 38,
+      "target": 40,
+      "weight": 7
+    },
+    {
+      "source": 38,
+      "target": 84,
+      "weight": 3
+    },
+    {
+      "source": 38,
+      "target": 81,
+      "weight": 1
+    },
+    {
+      "source": 39,
+      "target": 71,
+      "weight": 1
+    },
+    {
+      "source": 39,
+      "target": 78,
+      "weight": 5
+    },
+    {
+      "source": 39,
+      "target": 45,
+      "weight": 4
+    },
+    {
+      "source": 39,
+      "target": 90,
+      "weight": 1
+    },
+    {
+      "source": 40,
+      "target": 81,
+      "weight": 4
+    },
+    {
+      "source": 40,
+      "target": 72,
+      "weight": 4
+    },
+    {
+      "source": 40,
+      "target": 84,
+      "weight": 3
+    },
+    {
+      "source": 41,
+      "target": 70,
+      "weight": 2
+    },
+    {
+      "source": 41,
+      "target": 79,
+      "weight": 3
+    },
+    {
+      "source": 41,
+      "target": 82,
+      "weight": 1
+    },
+    {
+      "source": 41,
+      "target": 87,
+      "weight": 1
+    },
+    {
+      "source": 42,
+      "target": 80,
+      "weight": 3
+    },
+    {
+      "source": 42,
+      "target": 46,
+      "weight": 5
+    },
+    {
+      "source": 43,
+      "target": 47,
+      "weight": 2
+    },
+    {
+      "source": 43,
+      "target": 86,
+      "weight": 3
+    },
+    {
+      "source": 43,
+      "target": 91,
+      "weight": 1
+    },
+    {
+      "source": 43,
+      "target": 83,
+      "weight": 1
+    },
+    {
+      "source": 45,
+      "target": 78,
+      "weight": 1
+    },
+    {
+      "source": 45,
+      "target": 90,
+      "weight": 2
+    },
+    {
+      "source": 46,
+      "target": 89,
+      "weight": 1
+    },
+    {
+      "source": 47,
+      "target": 86,
+      "weight": 1
+    },
+    {
+      "source": 47,
+      "target": 91,
+      "weight": 5
+    },
+    {
+      "source": 48,
+      "target": 88,
+      "weight": 1
+    },
+    {
+      "source": 48,
+      "target": 92,
+      "weight": 3
+    },
+    {
+      "source": 49,
+      "target": 93,
+      "weight": 6
+    },
+    {
+      "source": 50,
+      "target": 51,
+      "weight": 82
+    },
+    {
+      "source": 50,
+      "target": 94,
+      "weight": 50
+    },
+    {
+      "source": 50,
+      "target": 95,
+      "weight": 26
+    },
+    {
+      "source": 51,
+      "target": 95,
+      "weight": 68
+    },
+    {
+      "source": 51,
+      "target": 54,
+      "weight": 4
+    },
+    {
+      "source": 51,
+      "target": 96,
+      "weight": 3
+    },
+    {
+      "source": 51,
+      "target": 94,
+      "weight": 26
+    },
+    {
+      "source": 51,
+      "target": 52,
+      "weight": 2
+    },
+    {
+      "source": 51,
+      "target": 97,
+      "weight": 2
+    },
+    {
+      "source": 51,
+      "target": 53,
+      "weight": 2
+    },
+    {
+      "source": 51,
+      "target": 98,
+      "weight": 2
+    },
+    {
+      "source": 52,
+      "target": 56,
+      "weight": 6
+    },
+    {
+      "source": 52,
+      "target": 95,
+      "weight": 2
+    },
+    {
+      "source": 52,
+      "target": 97,
+      "weight": 6
+    },
+    {
+      "source": 52,
+      "target": 101,
+      "weight": 3
+    },
+    {
+      "source": 53,
+      "target": 98,
+      "weight": 6
+    },
+    {
+      "source": 53,
+      "target": 57,
+      "weight": 3
+    },
+    {
+      "source": 53,
+      "target": 95,
+      "weight": 2
+    },
+    {
+      "source": 53,
+      "target": 100,
+      "weight": 1
+    },
+    {
+      "source": 54,
+      "target": 95,
+      "weight": 3
+    },
+    {
+      "source": 54,
+      "target": 96,
+      "weight": 6
+    },
+    {
+      "source": 54,
+      "target": 59,
+      "weight": 4
+    },
+    {
+      "source": 54,
+      "target": 102,
+      "weight": 1
+    },
+    {
+      "source": 55,
+      "target": 58,
+      "weight": 6
+    },
+    {
+      "source": 55,
+      "target": 99,
+      "weight": 6
+    },
+    {
+      "source": 55,
+      "target": 103,
+      "weight": 3
+    },
+    {
+      "source": 56,
+      "target": 60,
+      "weight": 20
+    },
+    {
+      "source": 56,
+      "target": 101,
+      "weight": 22
+    },
+    {
+      "source": 56,
+      "target": 104,
+      "weight": 9
+    },
+    {
+      "source": 56,
+      "target": 97,
+      "weight": 3
+    },
+    {
+      "source": 57,
+      "target": 63,
+      "weight": 13
+    },
+    {
+      "source": 57,
+      "target": 100,
+      "weight": 14
+    },
+    {
+      "source": 57,
+      "target": 104,
+      "weight": 4
+    },
+    {
+      "source": 57,
+      "target": 98,
+      "weight": 1
+    },
+    {
+      "source": 58,
+      "target": 62,
+      "weight": 18
+    },
+    {
+      "source": 58,
+      "target": 103,
+      "weight": 13
+    },
+    {
+      "source": 58,
+      "target": 99,
+      "weight": 3
+    },
+    {
+      "source": 58,
+      "target": 104,
+      "weight": 6
+    },
+    {
+      "source": 59,
+      "target": 61,
+      "weight": 21
+    },
+    {
+      "source": 59,
+      "target": 102,
+      "weight": 8
+    },
+    {
+      "source": 59,
+      "target": 104,
+      "weight": 4
+    },
+    {
+      "source": 59,
+      "target": 96,
+      "weight": 1
+    },
+    {
+      "source": 60,
+      "target": 101,
+      "weight": 9
+    },
+    {
+      "source": 60,
+      "target": 104,
+      "weight": 19
+    },
+    {
+      "source": 60,
+      "target": 65,
+      "weight": 13
+    },
+    {
+      "source": 60,
+      "target": 105,
+      "weight": 3
+    },
+    {
+      "source": 61,
+      "target": 67,
+      "weight": 17
+    },
+    {
+      "source": 61,
+      "target": 104,
+      "weight": 25
+    },
+    {
+      "source": 61,
+      "target": 105,
+      "weight": 6
+    },
+    {
+      "source": 61,
+      "target": 102,
+      "weight": 4
+    },
+    {
+      "source": 62,
+      "target": 64,
+      "weight": 21
+    },
+    {
+      "source": 62,
+      "target": 104,
+      "weight": 23
+    },
+    {
+      "source": 62,
+      "target": 103,
+      "weight": 6
+    },
+    {
+      "source": 62,
+      "target": 105,
+      "weight": 4
+    },
+    {
+      "source": 63,
+      "target": 104,
+      "weight": 22
+    },
+    {
+      "source": 63,
+      "target": 100,
+      "weight": 4
+    },
+    {
+      "source": 63,
+      "target": 66,
+      "weight": 29
+    },
+    {
+      "source": 63,
+      "target": 105,
+      "weight": 4
+    },
+    {
+      "source": 64,
+      "target": 105,
+      "weight": 21
+    },
+    {
+      "source": 64,
+      "target": 75,
+      "weight": 10
+    },
+    {
+      "source": 64,
+      "target": 110,
+      "weight": 5
+    },
+    {
+      "source": 64,
+      "target": 104,
+      "weight": 4
+    },
+    {
+      "source": 64,
+      "target": 71,
+      "weight": 6
+    },
+    {
+      "source": 65,
+      "target": 105,
+      "weight": 16
+    },
+    {
+      "source": 65,
+      "target": 104,
+      "weight": 3
+    },
+    {
+      "source": 65,
+      "target": 73,
+      "weight": 11
+    },
+    {
+      "source": 65,
+      "target": 108,
+      "weight": 5
+    },
+    {
+      "source": 66,
+      "target": 105,
+      "weight": 31
+    },
+    {
+      "source": 66,
+      "target": 74,
+      "weight": 15
+    },
+    {
+      "source": 66,
+      "target": 106,
+      "weight": 5
+    },
+    {
+      "source": 66,
+      "target": 104,
+      "weight": 5
+    },
+    {
+      "source": 66,
+      "target": 76,
+      "weight": 3
+    },
+    {
+      "source": 66,
+      "target": 109,
+      "weight": 3
+    },
+    {
+      "source": 67,
+      "target": 104,
+      "weight": 6
+    },
+    {
+      "source": 67,
+      "target": 105,
+      "weight": 17
+    },
+    {
+      "source": 67,
+      "target": 77,
+      "weight": 7
+    },
+    {
+      "source": 67,
+      "target": 113,
+      "weight": 2
+    },
+    {
+      "source": 68,
+      "target": 105,
+      "weight": 6
+    },
+    {
+      "source": 68,
+      "target": 72,
+      "weight": 9
+    },
+    {
+      "source": 68,
+      "target": 111,
+      "weight": 2
+    },
+    {
+      "source": 69,
+      "target": 105,
+      "weight": 16
+    },
+    {
+      "source": 69,
+      "target": 104,
+      "weight": 2
+    },
+    {
+      "source": 69,
+      "target": 70,
+      "weight": 12
+    },
+    {
+      "source": 69,
+      "target": 112,
+      "weight": 4
+    },
+    {
+      "source": 70,
+      "target": 112,
+      "weight": 14
+    },
+    {
+      "source": 70,
+      "target": 79,
+      "weight": 5
+    },
+    {
+      "source": 70,
+      "target": 117,
+      "weight": 2
+    },
+    {
+      "source": 70,
+      "target": 105,
+      "weight": 4
+    },
+    {
+      "source": 70,
+      "target": 82,
+      "weight": 2
+    },
+    {
+      "source": 71,
+      "target": 78,
+      "weight": 4
+    },
+    {
+      "source": 71,
+      "target": 107,
+      "weight": 4
+    },
+    {
+      "source": 71,
+      "target": 114,
+      "weight": 1
+    },
+    {
+      "source": 72,
+      "target": 111,
+      "weight": 5
+    },
+    {
+      "source": 72,
+      "target": 81,
+      "weight": 3
+    },
+    {
+      "source": 72,
+      "target": 105,
+      "weight": 2
+    },
+    {
+      "source": 72,
+      "target": 84,
+      "weight": 4
+    },
+    {
+      "source": 73,
+      "target": 108,
+      "weight": 12
+    },
+    {
+      "source": 73,
+      "target": 105,
+      "weight": 5
+    },
+    {
+      "source": 73,
+      "target": 83,
+      "weight": 4
+    },
+    {
+      "source": 73,
+      "target": 119,
+      "weight": 4
+    },
+    {
+      "source": 74,
+      "target": 105,
+      "weight": 5
+    },
+    {
+      "source": 74,
+      "target": 106,
+      "weight": 11
+    },
+    {
+      "source": 74,
+      "target": 85,
+      "weight": 1
+    },
+    {
+      "source": 74,
+      "target": 118,
+      "weight": 1
+    },
+    {
+      "source": 75,
+      "target": 105,
+      "weight": 5
+    },
+    {
+      "source": 75,
+      "target": 110,
+      "weight": 9
+    },
+    {
+      "source": 75,
+      "target": 116,
+      "weight": 1
+    },
+    {
+      "source": 76,
+      "target": 80,
+      "weight": 3
+    },
+    {
+      "source": 76,
+      "target": 105,
+      "weight": 3
+    },
+    {
+      "source": 76,
+      "target": 109,
+      "weight": 7
+    },
+    {
+      "source": 76,
+      "target": 115,
+      "weight": 2
+    },
+    {
+      "source": 77,
+      "target": 113,
+      "weight": 4
+    },
+    {
+      "source": 77,
+      "target": 105,
+      "weight": 2
+    },
+    {
+      "source": 78,
+      "target": 107,
+      "weight": 1
+    },
+    {
+      "source": 78,
+      "target": 114,
+      "weight": 2
+    },
+    {
+      "source": 78,
+      "target": 90,
+      "weight": 1
+    },
+    {
+      "source": 79,
+      "target": 112,
+      "weight": 2
+    },
+    {
+      "source": 79,
+      "target": 117,
+      "weight": 2
+    },
+    {
+      "source": 79,
+      "target": 87,
+      "weight": 2
+    },
+    {
+      "source": 80,
+      "target": 109,
+      "weight": 2
+    },
+    {
+      "source": 80,
+      "target": 115,
+      "weight": 3
+    },
+    {
+      "source": 80,
+      "target": 89,
+      "weight": 1
+    },
+    {
+      "source": 81,
+      "target": 111,
+      "weight": 1
+    },
+    {
+      "source": 82,
+      "target": 87,
+      "weight": 4
+    },
+    {
+      "source": 83,
+      "target": 86,
+      "weight": 2
+    },
+    {
+      "source": 83,
+      "target": 119,
+      "weight": 8
+    },
+    {
+      "source": 83,
+      "target": 108,
+      "weight": 4
+    },
+    {
+      "source": 85,
+      "target": 106,
+      "weight": 1
+    },
+    {
+      "source": 85,
+      "target": 118,
+      "weight": 5
+    },
+    {
+      "source": 85,
+      "target": 88,
+      "weight": 4
+    },
+    {
+      "source": 85,
+      "target": 127,
+      "weight": 1
+    },
+    {
+      "source": 86,
+      "target": 91,
+      "weight": 5
+    },
+    {
+      "source": 86,
+      "target": 119,
+      "weight": 1
+    },
+    {
+      "source": 87,
+      "target": 124,
+      "weight": 1
+    },
+    {
+      "source": 88,
+      "target": 92,
+      "weight": 2
+    },
+    {
+      "source": 88,
+      "target": 118,
+      "weight": 1
+    },
+    {
+      "source": 88,
+      "target": 127,
+      "weight": 4
+    },
+    {
+      "source": 89,
+      "target": 125,
+      "weight": 2
+    },
+    {
+      "source": 90,
+      "target": 122,
+      "weight": 3
+    },
+    {
+      "source": 92,
+      "target": 123,
+      "weight": 1
+    },
+    {
+      "source": 92,
+      "target": 127,
+      "weight": 1
+    },
+    {
+      "source": 94,
+      "target": 95,
+      "weight": 72
+    },
+    {
+      "source": 94,
+      "target": 130,
+      "weight": 27
+    },
+    {
+      "source": 94,
+      "target": 131,
+      "weight": 18
+    },
+    {
+      "source": 95,
+      "target": 98,
+      "weight": 16
+    },
+    {
+      "source": 95,
+      "target": 97,
+      "weight": 15
+    },
+    {
+      "source": 95,
+      "target": 131,
+      "weight": 77
+    },
+    {
+      "source": 95,
+      "target": 132,
+      "weight": 21
+    },
+    {
+      "source": 95,
+      "target": 96,
+      "weight": 15
+    },
+    {
+      "source": 95,
+      "target": 99,
+      "weight": 10
+    },
+    {
+      "source": 95,
+      "target": 130,
+      "weight": 18
+    },
+    {
+      "source": 96,
+      "target": 132,
+      "weight": 14
+    },
+    {
+      "source": 96,
+      "target": 102,
+      "weight": 14
+    },
+    {
+      "source": 96,
+      "target": 131,
+      "weight": 3
+    },
+    {
+      "source": 96,
+      "target": 135,
+      "weight": 3
+    },
+    {
+      "source": 97,
+      "target": 101,
+      "weight": 13
+    },
+    {
+      "source": 97,
+      "target": 131,
+      "weight": 6
+    },
+    {
+      "source": 97,
+      "target": 132,
+      "weight": 12
+    },
+    {
+      "source": 97,
+      "target": 133,
+      "weight": 3
+    },
+    {
+      "source": 98,
+      "target": 132,
+      "weight": 13
+    },
+    {
+      "source": 98,
+      "target": 100,
+      "weight": 13
+    },
+    {
+      "source": 98,
+      "target": 134,
+      "weight": 3
+    },
+    {
+      "source": 98,
+      "target": 131,
+      "weight": 5
+    },
+    {
+      "source": 99,
+      "target": 131,
+      "weight": 7
+    },
+    {
+      "source": 99,
+      "target": 132,
+      "weight": 17
+    },
+    {
+      "source": 99,
+      "target": 103,
+      "weight": 14
+    },
+    {
+      "source": 99,
+      "target": 136,
+      "weight": 3
+    },
+    {
+      "source": 100,
+      "target": 134,
+      "weight": 18
+    },
+    {
+      "source": 100,
+      "target": 132,
+      "weight": 3
+    },
+    {
+      "source": 100,
+      "target": 104,
+      "weight": 16
+    },
+    {
+      "source": 100,
+      "target": 137,
+      "weight": 3
+    },
+    {
+      "source": 100,
+      "target": 140,
+      "weight": 1
+    },
+    {
+      "source": 101,
+      "target": 104,
+      "weight": 18
+    },
+    {
+      "source": 101,
+      "target": 133,
+      "weight": 11
+    },
+    {
+      "source": 101,
+      "target": 132,
+      "weight": 3
+    },
+    {
+      "source": 101,
+      "target": 139,
+      "weight": 3
+    },
+    {
+      "source": 102,
+      "target": 135,
+      "weight": 11
+    },
+    {
+      "source": 102,
+      "target": 104,
+      "weight": 16
+    },
+    {
+      "source": 102,
+      "target": 138,
+      "weight": 2
+    },
+    {
+      "source": 102,
+      "target": 132,
+      "weight": 3
+    },
+    {
+      "source": 102,
+      "target": 140,
+      "weight": 1
+    },
+    {
+      "source": 103,
+      "target": 104,
+      "weight": 23
+    },
+    {
+      "source": 103,
+      "target": 136,
+      "weight": 12
+    },
+    {
+      "source": 103,
+      "target": 139,
+      "weight": 1
+    },
+    {
+      "source": 103,
+      "target": 137,
+      "weight": 1
+    },
+    {
+      "source": 103,
+      "target": 132,
+      "weight": 3
+    },
+    {
+      "source": 104,
+      "target": 105,
+      "weight": 116
+    },
+    {
+      "source": 104,
+      "target": 136,
+      "weight": 2
+    },
+    {
+      "source": 104,
+      "target": 139,
+      "weight": 24
+    },
+    {
+      "source": 104,
+      "target": 143,
+      "weight": 7
+    },
+    {
+      "source": 104,
+      "target": 140,
+      "weight": 26
+    },
+    {
+      "source": 104,
+      "target": 141,
+      "weight": 23
+    },
+    {
+      "source": 104,
+      "target": 135,
+      "weight": 3
+    },
+    {
+      "source": 104,
+      "target": 138,
+      "weight": 13
+    },
+    {
+      "source": 104,
+      "target": 137,
+      "weight": 19
+    },
+    {
+      "source": 104,
+      "target": 134,
+      "weight": 4
+    },
+    {
+      "source": 104,
+      "target": 142,
+      "weight": 4
+    },
+    {
+      "source": 104,
+      "target": 133,
+      "weight": 3
+    },
+    {
+      "source": 105,
+      "target": 141,
+      "weight": 60
+    },
+    {
+      "source": 105,
+      "target": 106,
+      "weight": 17
+    },
+    {
+      "source": 105,
+      "target": 144,
+      "weight": 6
+    },
+    {
+      "source": 105,
+      "target": 142,
+      "weight": 18
+    },
+    {
+      "source": 105,
+      "target": 139,
+      "weight": 7
+    },
+    {
+      "source": 105,
+      "target": 143,
+      "weight": 21
+    },
+    {
+      "source": 105,
+      "target": 140,
+      "weight": 16
+    },
+    {
+      "source": 105,
+      "target": 108,
+      "weight": 11
+    },
+    {
+      "source": 105,
+      "target": 146,
+      "weight": 5
+    },
+    {
+      "source": 105,
+      "target": 109,
+      "weight": 9
+    },
+    {
+      "source": 105,
+      "target": 110,
+      "weight": 13
+    },
+    {
+      "source": 105,
+      "target": 147,
+      "weight": 4
+    },
+    {
+      "source": 105,
+      "target": 112,
+      "weight": 11
+    },
+    {
+      "source": 105,
+      "target": 113,
+      "weight": 8
+    },
+    {
+      "source": 105,
+      "target": 111,
+      "weight": 6
+    },
+    {
+      "source": 105,
+      "target": 148,
+      "weight": 1
+    },
+    {
+      "source": 105,
+      "target": 138,
+      "weight": 4
+    },
+    {
+      "source": 105,
+      "target": 107,
+      "weight": 5
+    },
+    {
+      "source": 105,
+      "target": 145,
+      "weight": 1
+    },
+    {
+      "source": 105,
+      "target": 137,
+      "weight": 7
+    },
+    {
+      "source": 106,
+      "target": 141,
+      "weight": 5
+    },
+    {
+      "source": 106,
+      "target": 144,
+      "weight": 6
+    },
+    {
+      "source": 106,
+      "target": 118,
+      "weight": 2
+    },
+    {
+      "source": 107,
+      "target": 114,
+      "weight": 8
+    },
+    {
+      "source": 107,
+      "target": 147,
+      "weight": 5
+    },
+    {
+      "source": 107,
+      "target": 154,
+      "weight": 1
+    },
+    {
+      "source": 107,
+      "target": 143,
+      "weight": 1
+    },
+    {
+      "source": 107,
+      "target": 146,
+      "weight": 3
+    },
+    {
+      "source": 108,
+      "target": 143,
+      "weight": 1
+    },
+    {
+      "source": 108,
+      "target": 146,
+      "weight": 11
+    },
+    {
+      "source": 108,
+      "target": 142,
+      "weight": 3
+    },
+    {
+      "source": 108,
+      "target": 119,
+      "weight": 5
+    },
+    {
+      "source": 109,
+      "target": 115,
+      "weight": 5
+    },
+    {
+      "source": 109,
+      "target": 141,
+      "weight": 1
+    },
+    {
+      "source": 109,
+      "target": 145,
+      "weight": 1
+    },
+    {
+      "source": 109,
+      "target": 120,
+      "weight": 2
+    },
+    {
+      "source": 110,
+      "target": 141,
+      "weight": 3
+    },
+    {
+      "source": 110,
+      "target": 147,
+      "weight": 8
+    },
+    {
+      "source": 110,
+      "target": 116,
+      "weight": 5
+    },
+    {
+      "source": 110,
+      "target": 151,
+      "weight": 2
+    },
+    {
+      "source": 111,
+      "target": 146,
+      "weight": 2
+    },
+    {
+      "source": 111,
+      "target": 148,
+      "weight": 3
+    },
+    {
+      "source": 111,
+      "target": 150,
+      "weight": 1
+    },
+    {
+      "source": 111,
+      "target": 142,
+      "weight": 1
+    },
+    {
+      "source": 112,
+      "target": 117,
+      "weight": 3
+    },
+    {
+      "source": 112,
+      "target": 147,
+      "weight": 3
+    },
+    {
+      "source": 112,
+      "target": 141,
+      "weight": 2
+    },
+    {
+      "source": 112,
+      "target": 144,
+      "weight": 1
+    },
+    {
+      "source": 113,
+      "target": 145,
+      "weight": 2
+    },
+    {
+      "source": 114,
+      "target": 147,
+      "weight": 2
+    },
+    {
+      "source": 114,
+      "target": 154,
+      "weight": 2
+    },
+    {
+      "source": 116,
+      "target": 147,
+      "weight": 2
+    },
+    {
+      "source": 116,
+      "target": 151,
+      "weight": 4
+    },
+    {
+      "source": 116,
+      "target": 126,
+      "weight": 2
+    },
+    {
+      "source": 118,
+      "target": 127,
+      "weight": 2
+    },
+    {
+      "source": 118,
+      "target": 123,
+      "weight": 1
+    },
+    {
+      "source": 118,
+      "target": 152,
+      "weight": 1
+    },
+    {
+      "source": 119,
+      "target": 146,
+      "weight": 1
+    },
+    {
+      "source": 120,
+      "target": 121,
+      "weight": 3
+    },
+    {
+      "source": 120,
+      "target": 155,
+      "weight": 1
+    },
+    {
+      "source": 122,
+      "target": 157,
+      "weight": 1
+    },
+    {
+      "source": 124,
+      "target": 156,
+      "weight": 1
+    },
+    {
+      "source": 126,
+      "target": 128,
+      "weight": 1
+    },
+    {
+      "source": 130,
+      "target": 131,
+      "weight": 48
+    },
+    {
+      "source": 130,
+      "target": 158,
+      "weight": 10
+    },
+    {
+      "source": 130,
+      "target": 159,
+      "weight": 7
+    },
+    {
+      "source": 131,
+      "target": 159,
+      "weight": 49
+    },
+    {
+      "source": 131,
+      "target": 132,
+      "weight": 85
+    },
+    {
+      "source": 131,
+      "target": 160,
+      "weight": 13
+    },
+    {
+      "source": 131,
+      "target": 158,
+      "weight": 7
+    },
+    {
+      "source": 132,
+      "target": 133,
+      "weight": 15
+    },
+    {
+      "source": 132,
+      "target": 160,
+      "weight": 70
+    },
+    {
+      "source": 132,
+      "target": 161,
+      "weight": 16
+    },
+    {
+      "source": 132,
+      "target": 134,
+      "weight": 21
+    },
+    {
+      "source": 132,
+      "target": 159,
+      "weight": 13
+    },
+    {
+      "source": 132,
+      "target": 136,
+      "weight": 18
+    },
+    {
+      "source": 132,
+      "target": 135,
+      "weight": 14
+    },
+    {
+      "source": 133,
+      "target": 160,
+      "weight": 5
+    },
+    {
+      "source": 133,
+      "target": 161,
+      "weight": 18
+    },
+    {
+      "source": 133,
+      "target": 138,
+      "weight": 5
+    },
+    {
+      "source": 133,
+      "target": 163,
+      "weight": 3
+    },
+    {
+      "source": 133,
+      "target": 139,
+      "weight": 6
+    },
+    {
+      "source": 133,
+      "target": 165,
+      "weight": 2
+    },
+    {
+      "source": 134,
+      "target": 140,
+      "weight": 4
+    },
+    {
+      "source": 134,
+      "target": 161,
+      "weight": 9
+    },
+    {
+      "source": 134,
+      "target": 162,
+      "weight": 1
+    },
+    {
+      "source": 134,
+      "target": 137,
+      "weight": 7
+    },
+    {
+      "source": 134,
+      "target": 160,
+      "weight": 1
+    },
+    {
+      "source": 134,
+      "target": 164,
+      "weight": 1
+    },
+    {
+      "source": 135,
+      "target": 160,
+      "weight": 5
+    },
+    {
+      "source": 135,
+      "target": 161,
+      "weight": 14
+    },
+    {
+      "source": 135,
+      "target": 138,
+      "weight": 4
+    },
+    {
+      "source": 135,
+      "target": 140,
+      "weight": 4
+    },
+    {
+      "source": 135,
+      "target": 162,
+      "weight": 1
+    },
+    {
+      "source": 136,
+      "target": 139,
+      "weight": 4
+    },
+    {
+      "source": 136,
+      "target": 161,
+      "weight": 13
+    },
+    {
+      "source": 136,
+      "target": 160,
+      "weight": 5
+    },
+    {
+      "source": 136,
+      "target": 137,
+      "weight": 7
+    },
+    {
+      "source": 137,
+      "target": 164,
+      "weight": 15
+    },
+    {
+      "source": 137,
+      "target": 141,
+      "weight": 18
+    },
+    {
+      "source": 137,
+      "target": 166,
+      "weight": 3
+    },
+    {
+      "source": 137,
+      "target": 171,
+      "weight": 2
+    },
+    {
+      "source": 137,
+      "target": 161,
+      "weight": 1
+    },
+    {
+      "source": 138,
+      "target": 163,
+      "weight": 15
+    },
+    {
+      "source": 138,
+      "target": 161,
+      "weight": 3
+    },
+    {
+      "source": 138,
+      "target": 142,
+      "weight": 20
+    },
+    {
+      "source": 138,
+      "target": 168,
+      "weight": 2
+    },
+    {
+      "source": 139,
+      "target": 165,
+      "weight": 17
+    },
+    {
+      "source": 139,
+      "target": 143,
+      "weight": 17
+    },
+    {
+      "source": 139,
+      "target": 161,
+      "weight": 2
+    },
+    {
+      "source": 139,
+      "target": 169,
+      "weight": 1
+    },
+    {
+      "source": 140,
+      "target": 161,
+      "weight": 2
+    },
+    {
+      "source": 140,
+      "target": 162,
+      "weight": 18
+    },
+    {
+      "source": 140,
+      "target": 141,
+      "weight": 22
+    },
+    {
+      "source": 140,
+      "target": 167,
+      "weight": 3
+    },
+    {
+      "source": 141,
+      "target": 166,
+      "weight": 10
+    },
+    {
+      "source": 141,
+      "target": 144,
+      "weight": 10
+    },
+    {
+      "source": 141,
+      "target": 164,
+      "weight": 5
+    },
+    {
+      "source": 141,
+      "target": 167,
+      "weight": 10
+    },
+    {
+      "source": 141,
+      "target": 147,
+      "weight": 10
+    },
+    {
+      "source": 141,
+      "target": 172,
+      "weight": 1
+    },
+    {
+      "source": 141,
+      "target": 171,
+      "weight": 5
+    },
+    {
+      "source": 141,
+      "target": 145,
+      "weight": 4
+    },
+    {
+      "source": 141,
+      "target": 174,
+      "weight": 1
+    },
+    {
+      "source": 141,
+      "target": 162,
+      "weight": 3
+    },
+    {
+      "source": 141,
+      "target": 149,
+      "weight": 2
+    },
+    {
+      "source": 142,
+      "target": 168,
+      "weight": 3
+    },
+    {
+      "source": 142,
+      "target": 146,
+      "weight": 9
+    },
+    {
+      "source": 142,
+      "target": 177,
+      "weight": 1
+    },
+    {
+      "source": 142,
+      "target": 163,
+      "weight": 3
+    },
+    {
+      "source": 142,
+      "target": 148,
+      "weight": 5
+    },
+    {
+      "source": 142,
+      "target": 173,
+      "weight": 1
+    },
+    {
+      "source": 143,
+      "target": 146,
+      "weight": 10
+    },
+    {
+      "source": 143,
+      "target": 169,
+      "weight": 9
+    },
+    {
+      "source": 143,
+      "target": 147,
+      "weight": 5
+    },
+    {
+      "source": 143,
+      "target": 170,
+      "weight": 2
+    },
+    {
+      "source": 143,
+      "target": 176,
+      "weight": 1
+    },
+    {
+      "source": 143,
+      "target": 178,
+      "weight": 4
+    },
+    {
+      "source": 143,
+      "target": 165,
+      "weight": 1
+    },
+    {
+      "source": 144,
+      "target": 179,
+      "weight": 2
+    },
+    {
+      "source": 144,
+      "target": 152,
+      "weight": 2
+    },
+    {
+      "source": 144,
+      "target": 175,
+      "weight": 3
+    },
+    {
+      "source": 144,
+      "target": 182,
+      "weight": 2
+    },
+    {
+      "source": 145,
+      "target": 174,
+      "weight": 8
+    },
+    {
+      "source": 145,
+      "target": 167,
+      "weight": 1
+    },
+    {
+      "source": 146,
+      "target": 177,
+      "weight": 3
+    },
+    {
+      "source": 146,
+      "target": 178,
+      "weight": 6
+    },
+    {
+      "source": 146,
+      "target": 169,
+      "weight": 4
+    },
+    {
+      "source": 147,
+      "target": 166,
+      "weight": 1
+    },
+    {
+      "source": 147,
+      "target": 172,
+      "weight": 3
+    },
+    {
+      "source": 147,
+      "target": 170,
+      "weight": 1
+    },
+    {
+      "source": 147,
+      "target": 176,
+      "weight": 5
+    },
+    {
+      "source": 147,
+      "target": 154,
+      "weight": 3
+    },
+    {
+      "source": 147,
+      "target": 151,
+      "weight": 3
+    },
+    {
+      "source": 147,
+      "target": 153,
+      "weight": 2
+    },
+    {
+      "source": 147,
+      "target": 184,
+      "weight": 1
+    },
+    {
+      "source": 147,
+      "target": 183,
+      "weight": 1
+    },
+    {
+      "source": 148,
+      "target": 173,
+      "weight": 5
+    },
+    {
+      "source": 148,
+      "target": 150,
+      "weight": 3
+    },
+    {
+      "source": 149,
+      "target": 175,
+      "weight": 1
+    },
+    {
+      "source": 151,
+      "target": 186,
+      "weight": 1
+    },
+    {
+      "source": 152,
+      "target": 175,
+      "weight": 2
+    },
+    {
+      "source": 152,
+      "target": 182,
+      "weight": 3
+    },
+    {
+      "source": 153,
+      "target": 183,
+      "weight": 4
+    },
+    {
+      "source": 153,
+      "target": 172,
+      "weight": 1
+    },
+    {
+      "source": 154,
+      "target": 184,
+      "weight": 2
+    },
+    {
+      "source": 154,
+      "target": 176,
+      "weight": 1
+    },
+    {
+      "source": 158,
+      "target": 159,
+      "weight": 21
+    },
+    {
+      "source": 158,
+      "target": 188,
+      "weight": 2
+    },
+    {
+      "source": 159,
+      "target": 160,
+      "weight": 50
+    },
+    {
+      "source": 159,
+      "target": 188,
+      "weight": 9
+    },
+    {
+      "source": 159,
+      "target": 190,
+      "weight": 6
+    },
+    {
+      "source": 159,
+      "target": 187,
+      "weight": 5
+    },
+    {
+      "source": 159,
+      "target": 189,
+      "weight": 4
+    },
+    {
+      "source": 160,
+      "target": 161,
+      "weight": 58
+    },
+    {
+      "source": 160,
+      "target": 190,
+      "weight": 45
+    },
+    {
+      "source": 160,
+      "target": 191,
+      "weight": 4
+    },
+    {
+      "source": 160,
+      "target": 194,
+      "weight": 4
+    },
+    {
+      "source": 160,
+      "target": 192,
+      "weight": 2
+    },
+    {
+      "source": 160,
+      "target": 188,
+      "weight": 2
+    },
+    {
+      "source": 160,
+      "target": 187,
+      "weight": 2
+    },
+    {
+      "source": 160,
+      "target": 193,
+      "weight": 1
+    },
+    {
+      "source": 160,
+      "target": 189,
+      "weight": 2
+    },
+    {
+      "source": 161,
+      "target": 162,
+      "weight": 8
+    },
+    {
+      "source": 161,
+      "target": 191,
+      "weight": 10
+    },
+    {
+      "source": 161,
+      "target": 165,
+      "weight": 11
+    },
+    {
+      "source": 161,
+      "target": 195,
+      "weight": 1
+    },
+    {
+      "source": 161,
+      "target": 190,
+      "weight": 11
+    },
+    {
+      "source": 161,
+      "target": 194,
+      "weight": 16
+    },
+    {
+      "source": 161,
+      "target": 163,
+      "weight": 11
+    },
+    {
+      "source": 161,
+      "target": 164,
+      "weight": 11
+    },
+    {
+      "source": 161,
+      "target": 193,
+      "weight": 9
+    },
+    {
+      "source": 161,
+      "target": 198,
+      "weight": 3
+    },
+    {
+      "source": 161,
+      "target": 196,
+      "weight": 4
+    },
+    {
+      "source": 161,
+      "target": 192,
+      "weight": 10
+    },
+    {
+      "source": 161,
+      "target": 197,
+      "weight": 2
+    },
+    {
+      "source": 162,
+      "target": 193,
+      "weight": 3
+    },
+    {
+      "source": 162,
+      "target": 198,
+      "weight": 6
+    },
+    {
+      "source": 162,
+      "target": 167,
+      "weight": 5
+    },
+    {
+      "source": 163,
+      "target": 168,
+      "weight": 5
+    },
+    {
+      "source": 163,
+      "target": 196,
+      "weight": 8
+    },
+    {
+      "source": 163,
+      "target": 194,
+      "weight": 4
+    },
+    {
+      "source": 164,
+      "target": 166,
+      "weight": 3
+    },
+    {
+      "source": 164,
+      "target": 171,
+      "weight": 2
+    },
+    {
+      "source": 164,
+      "target": 192,
+      "weight": 2
+    },
+    {
+      "source": 164,
+      "target": 197,
+      "weight": 4
+    },
+    {
+      "source": 165,
+      "target": 191,
+      "weight": 1
+    },
+    {
+      "source": 165,
+      "target": 195,
+      "weight": 2
+    },
+    {
+      "source": 165,
+      "target": 169,
+      "weight": 3
+    },
+    {
+      "source": 166,
+      "target": 172,
+      "weight": 3
+    },
+    {
+      "source": 166,
+      "target": 200,
+      "weight": 1
+    },
+    {
+      "source": 166,
+      "target": 201,
+      "weight": 1
+    },
+    {
+      "source": 167,
+      "target": 174,
+      "weight": 3
+    },
+    {
+      "source": 168,
+      "target": 196,
+      "weight": 1
+    },
+    {
+      "source": 169,
+      "target": 195,
+      "weight": 1
+    },
+    {
+      "source": 169,
+      "target": 178,
+      "weight": 5
+    },
+    {
+      "source": 170,
+      "target": 176,
+      "weight": 3
+    },
+    {
+      "source": 170,
+      "target": 204,
+      "weight": 1
+    },
+    {
+      "source": 172,
+      "target": 183,
+      "weight": 2
+    },
+    {
+      "source": 172,
+      "target": 201,
+      "weight": 3
+    },
+    {
+      "source": 172,
+      "target": 200,
+      "weight": 1
+    },
+    {
+      "source": 173,
+      "target": 202,
+      "weight": 5
+    },
+    {
+      "source": 173,
+      "target": 181,
+      "weight": 4
+    },
+    {
+      "source": 175,
+      "target": 203,
+      "weight": 3
+    },
+    {
+      "source": 175,
+      "target": 199,
+      "weight": 1
+    },
+    {
+      "source": 175,
+      "target": 182,
+      "weight": 2
+    },
+    {
+      "source": 176,
+      "target": 204,
+      "weight": 3
+    },
+    {
+      "source": 176,
+      "target": 186,
+      "weight": 2
+    },
+    {
+      "source": 176,
+      "target": 207,
+      "weight": 1
+    },
+    {
+      "source": 176,
+      "target": 184,
+      "weight": 3
+    },
+    {
+      "source": 177,
+      "target": 205,
+      "weight": 1
+    },
+    {
+      "source": 178,
+      "target": 180,
+      "weight": 2
+    },
+    {
+      "source": 186,
+      "target": 207,
+      "weight": 2
+    },
+    {
+      "source": 186,
+      "target": 204,
+      "weight": 1
+    },
+    {
+      "source": 187,
+      "target": 190,
+      "weight": 5
+    },
+    {
+      "source": 188,
+      "target": 190,
+      "weight": 12
+    },
+    {
+      "source": 188,
+      "target": 211,
+      "weight": 1
+    },
+    {
+      "source": 188,
+      "target": 209,
+      "weight": 2
+    },
+    {
+      "source": 189,
+      "target": 190,
+      "weight": 4
+    },
+    {
+      "source": 190,
+      "target": 191,
+      "weight": 15
+    },
+    {
+      "source": 190,
+      "target": 193,
+      "weight": 9
+    },
+    {
+      "source": 190,
+      "target": 192,
+      "weight": 7
+    },
+    {
+      "source": 190,
+      "target": 208,
+      "weight": 3
+    },
+    {
+      "source": 190,
+      "target": 214,
+      "weight": 1
+    },
+    {
+      "source": 190,
+      "target": 194,
+      "weight": 6
+    },
+    {
+      "source": 190,
+      "target": 210,
+      "weight": 4
+    },
+    {
+      "source": 190,
+      "target": 211,
+      "weight": 7
+    },
+    {
+      "source": 190,
+      "target": 212,
+      "weight": 5
+    },
+    {
+      "source": 190,
+      "target": 209,
+      "weight": 5
+    },
+    {
+      "source": 190,
+      "target": 213,
+      "weight": 2
+    },
+    {
+      "source": 191,
+      "target": 195,
+      "weight": 5
+    },
+    {
+      "source": 191,
+      "target": 212,
+      "weight": 6
+    },
+    {
+      "source": 191,
+      "target": 211,
+      "weight": 5
+    },
+    {
+      "source": 192,
+      "target": 197,
+      "weight": 2
+    },
+    {
+      "source": 192,
+      "target": 210,
+      "weight": 1
+    },
+    {
+      "source": 193,
+      "target": 198,
+      "weight": 6
+    },
+    {
+      "source": 193,
+      "target": 208,
+      "weight": 1
+    },
+    {
+      "source": 193,
+      "target": 214,
+      "weight": 3
+    },
+    {
+      "source": 194,
+      "target": 196,
+      "weight": 6
+    },
+    {
+      "source": 194,
+      "target": 213,
+      "weight": 7
+    },
+    {
+      "source": 194,
+      "target": 209,
+      "weight": 2
+    },
+    {
+      "source": 199,
+      "target": 203,
+      "weight": 2
+    },
+    {
+      "source": 200,
+      "target": 201,
+      "weight": 4
+    },
+    {
+      "source": 201,
+      "target": 207,
+      "weight": 1
+    },
+    {
+      "source": 208,
+      "target": 214,
+      "weight": 1
+    },
+    {
+      "source": 209,
+      "target": 213,
+      "weight": 5
+    },
+    {
+      "source": 211,
+      "target": 212,
+      "weight": 9
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "n_points_full_cloud": 25344,
+  "n_vortex_points_full_cloud": 3332,
+  "n_points_fed_to_mapper": 6000,
+  "n_vortex_points_fed_to_mapper": 3332,
+  "subsample_branch": "all_vortex_points_plus_regular_sample",
+  "subsample_random_state": 42
+}

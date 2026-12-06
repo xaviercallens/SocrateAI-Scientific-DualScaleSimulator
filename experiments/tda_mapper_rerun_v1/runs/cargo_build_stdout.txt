@@ -1,0 +1,2 @@
+   Compiling rust_simulator v0.1.0 (/home/callensxavier_gmail_com/wt-sim-tda/rust_simulator)
+    Finished `release` profile [optimized] target(s) in 0.58s
