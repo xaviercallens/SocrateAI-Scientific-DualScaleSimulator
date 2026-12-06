@@ -33,6 +33,19 @@ These are listed first because each one changes what the tag freezes.
 | O3 | Paper-vs-code mismatches D2 and D3 (section 7): the gradient stencil and the sign of the Kummer cosine term. | Run the code as it is. The paper text must describe what the code does, not the reverse. |
 | O4 | Whether to run the optional provenance replay P (section 9). | Not run. |
 
+### 0 bis. Owner decisions recorded 2026-12-06 (before the tag)
+
+- **O1: fix it.** Commit `c2e82ea` changes `kummer_langevin.rs:316` to `atan2(phi2, phi1)` and adds four tests:
+  - a planted vortex gives +1;
+  - a planted antivortex gives −1;
+  - a uniform field gives 0;
+  - a regression case: corner angles −120°, −90°, 30°, 135°, winding +1. This case **fails on the old code** (it reads 0) and passes after the fix. The three smooth cases pass on the old code too, so they do not detect the bug.
+
+  `cargo test --release`: 25 passed. Only the defect diagnostic changes; the field dynamics and every random stream are unchanged. The reported "vortex plaquettes" are now plaquettes with non-zero winding ∮∇θ/2π. Through vorticity, the Mapper subsample and the CosmicString class change too. So v1 is a new experiment, and its numbers are not comparable with set P.
+- **O2: default kept** (not asked). The code stays as it is, and the hard-coded field and the figure title are not reported.
+- **O3: run the code as it is; correct the paper.** The paper will describe ε(2 − cos − cos) and will no longer write "16 degenerate minima = 16 Kummer fixed points".
+- **O4: run the replay P** (section 9) after the tag, as a separate provenance check. Its result (byte-identical or not) is recorded in `runs/provenance_replay.txt` and in the paper's correction history. It does not change what is cited.
+
 ---
 
 ## 1. Purpose and what is cited
@@ -64,13 +77,13 @@ section 8 tests this directly.
 
 ## 3. Code and commit
 
-Base: `origin/main` at **8f449b4** (2026-12-06). The registration commit adds
-only files under `experiments/tda_mapper_rerun_v1/`. No simulation code is
-changed (section 4).
+Base: `origin/main` at **8f449b4** (2026-12-06). The registration adds files under
+`experiments/tda_mapper_rerun_v1/`, plus one diagnostic fix in `kummer_langevin.rs`
+(commit `c2e82ea`, owner decision O1). No dynamics code is changed.
 
 | Stage | Path | Last change | sha256 at registration |
 |---|---|---|---|
-| Langevin SDE | `rust_simulator/src/kummer_langevin.rs` | c214e73 | `c9130613e8ccc356e633567557bf37f67f22900ec3423f7ee7f294410fb791d9` |
+| Langevin SDE | `rust_simulator/src/kummer_langevin.rs` | c2e82ea (O1 fix; before it: c214e73, `c9130613…91d9`) | `defdf444e77cf780e3ac137e6fea9a670e9309296365fa1224c58b5b9cce780a` |
 | CLI | `rust_simulator/src/main.rs` (`--mode kummer`) | c214e73 | `ca06b959ca935e6c217712f21357b4dffbd56e91bb677ea3eeaf5aff6bac38c3` |
 | | `rust_simulator/src/lib.rs` | | `eee74d386a3d3831298f2e58908707dbd0a544d329c29aa77fdf595067ddf7bc` |
 | | `rust_simulator/Cargo.toml` | | `2485aa783c7af258864365caa13a2e68c1f9ce85c92662880f9a7cbc371e932f` |
@@ -91,7 +104,7 @@ A different version is not a reason to stop, but it is recorded and reported.
 
 ## 4. Seed handling: what exists, what was changed
 
-**No code change was needed, and none was made.**
+**No seeding change was needed, and none was made.** (The O1 fix, `c2e82ea`, touches only the winding diagnostic.)
 
 ### 4.1 Langevin (Rust)
 
@@ -213,9 +226,8 @@ PNG title (hard-coded certification text); see O2. `symmetry_broken` and
 `mean_field_norm` are recorded in `results.json` but are not proposed for the
 paper.
 
-**Paper-vs-code discrepancies, recorded here and not fixed** (owner decisions
-O1 and O3):
-- **D1:** the vortex diagnostic bug described above.
+**Paper-vs-code discrepancies** (owner decisions O1 and O3; only D1 is fixed in code):
+- **D1:** the vortex diagnostic bug described above. **Fixed in `c2e82ea`** (O1); the run uses the fixed code.
 - **D2:** the paper says (l.984) that the gradient uses 4th-order centred differences. The code uses 0.5 × forward difference (`kummer_langevin.rs:302-305`).
 - **D3:** the paper's potential has +ε[cos(4πφ₁/a) + cos(4πφ₂/a)], with minima at kφ = π, i.e. at the 16 `attractor_id` centres. The code has ε(2 − cos − cos), with minima at kφ = 0 mod 2π, so the centres are maxima. The `attractor_id` labels and the paper's "16 degenerate minima corresponding to the 16 Kummer fixed points" therefore do not describe the coded potential.
 - **D4:** the "unseeded" sentence (section 2).
@@ -266,7 +278,7 @@ telemetry records no timings.
 
 - **Tier X.** All numbers describe one toy simulation: a 2-component real scalar field on a 48×48 periodic lattice, with an ad hoc Mexican-hat-plus-cosine potential and a hand-chosen cooling schedule. Its Mapper graph depends on hand-set cover, DBSCAN and classification thresholds.
 - The 16 `attractor_id` centres are not identified with the 16 fixed points of T⁴/ℤ₂, and nothing here derives from K3, K3 × T² or a Kummer surface. `scripts/tda_mapper.py:36-38` notes that no observable in the script derives from K3 × T².
-- "CosmicString", "DomainWall" and "AttractorVacuum" are threshold labels on DBSCAN clusters. They are not cosmic strings, domain walls or vacua, and they are not D-branes. The "vortex plaquettes" number is not a winding count (D1).
+- "CosmicString", "DomainWall" and "AttractorVacuum" are threshold labels on DBSCAN clusters. They are not cosmic strings, domain walls or vacua, and they are not D-branes. Since `c2e82ea`, the "vortex plaquettes" number counts plaquettes with non-zero winding. It counts lattice defects of this toy field, not cosmic strings.
 - β₁ here is the cycle rank of a graph. It is not persistent homology and it is not a topological invariant of the field.
 - Five seeds give a spread, not a distribution or an error bar with coverage. The spread excludes Mapper subsampling noise (section 4.2) and every parameter choice.
 - This run tests nothing, so it cannot confirm or falsify any physical claim in the paper. It only replaces irreproducible numbers with reproducible ones.
