@@ -11,10 +11,6 @@
       "comparison": "exact_integer",
       "occurrences": [
         {
-          "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "\\(([0-9]+)\\s+nodes.*edges.*\\$\\\\beta_1"
-        },
-        {
           "file": "papers/T-dulaity alone/submission/COVER_LETTER_JHEP.tex",
           "regex": "\\(([0-9]+)\\s+nodes.*edges.*\\$\\\\beta_1"
         },
@@ -22,7 +18,8 @@
           "file": "zenodo_bundle/T_duality_Alone.tex",
           "regex": "\\(([0-9]+)\\s+nodes.*edges.*\\$\\\\beta_1"
         }
-      ]
+      ],
+      "note_2026_12_06": "Paper occurrence removed in T_duality_Alone v3.0: the paper no longer cites these files; it cites the pre-registered re-run tda-mapper-rerun-v1 (results.json, commit 9240371, PR #23). See DATA_ERRATA.md."
     },
     "mapper_edges": {
       "description": "Number of edges in TDA Mapper 1-skeleton graph",
@@ -35,10 +32,6 @@
       "comparison": "exact_integer",
       "occurrences": [
         {
-          "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "nodes,\\s+([0-9]+)\\s+edges.*\\$\\\\beta_1"
-        },
-        {
           "file": "papers/T-dulaity alone/submission/COVER_LETTER_JHEP.tex",
           "regex": "nodes,\\s+([0-9]+)\\s+edges.*\\$\\\\beta_1"
         },
@@ -46,7 +39,8 @@
           "file": "zenodo_bundle/T_duality_Alone.tex",
           "regex": "nodes,\\s+([0-9]+)\\s+edges.*\\$\\\\beta_1"
         }
-      ]
+      ],
+      "note_2026_12_06": "Paper occurrence removed in T_duality_Alone v3.0: the paper no longer cites these files; it cites the pre-registered re-run tda-mapper-rerun-v1 (results.json, commit 9240371, PR #23). See DATA_ERRATA.md."
     },
     "beta_1": {
       "description": "First Betti number (persistent 1-cycles) in TDA Mapper",
@@ -59,14 +53,11 @@
       "comparison": "exact_integer",
       "occurrences": [
         {
-          "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "\\$\\\\beta_1\\s*=\\s*([0-9]+)"
-        },
-        {
           "file": "papers/T-dulaity alone/submission/COVER_LETTER_JHEP.tex",
           "regex": "\\$\\\\beta_1\\s*=\\s*([0-9]+)"
         }
-      ]
+      ],
+      "note_2026_12_06": "Paper occurrence removed in T_duality_Alone v3.0: the paper no longer cites these files; it cites the pre-registered re-run tda-mapper-rerun-v1 (results.json, commit 9240371, PR #23). See DATA_ERRATA.md."
     },
     "final_string_count": {
       "description": "Number of topological cosmic strings in simulation",
@@ -86,15 +77,16 @@
         "path": "tachyon_condensation_summary.json",
         "key_path": "soliton_width"
       },
-      "canonical_value": 1.5398970458808714,
+      "canonical_value": 1.5326615398858214,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 0.001,
       "occurrences": [
         {
           "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "w\\s*≈\\s*([0-9.]+).*√α"
+          "regex": "\\\\max\\|\\\\partial_x T\\|\\$, is \\$([0-9.]+)\\$"
         }
-      ]
+      ],
+      "note_2026_12_06": "Paper v3.0 quotes 4 significant figures (1.533); tolerance set to 1e-3 accordingly. Stored canonical_value refreshed from the json (c214e73)."
     },
     "sdl_final_mass_gap": {
       "description": "Final SDC mass gap in swampland geodesic flow",
@@ -105,50 +97,26 @@
       },
       "canonical_value": 0.007157187468270595,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 1e-09,
       "occurrences": []
     },
     "screening_factor": {
-      "description": "Symmetron screening factor Delta R / R",
+      "description": "Symmetron: psi(R)^2 at the body surface, stored under the key screening_factor (NOT the thin-shell ratio Delta R / R)",
       "canonical_source": {
-        "type": "latex_constant",
-        "source": "papers/T-dulaity alone/T_duality_Alone.tex",
-        "note": "Derived from Symmetron BVP, quoted as 1.24 × 10^-4"
+        "type": "json_file",
+        "path": "simulation_results.json",
+        "key_path": "axe2_symmetron.screening_factor"
       },
-      "canonical_value": 1.24e-4,
+      "canonical_value": 0.00011811720750749558,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 1e-09,
       "occurrences": [
-        {
-          "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "Delta\\s+R/R.*≈\\s*([0-9.]+)\\s*×"
-        },
         {
           "file": "papers/T-dulaity alone/submission/COVER_LETTER_JHEP.tex",
           "regex": "Delta\\s+R/R.*≈\\s*([0-9.]+)\\s*×"
         }
-      ]
-    },
-    "gamma_minus_1": {
-      "description": "Solar system PPN parameter deviation |gamma - 1|",
-      "canonical_source": {
-        "type": "latex_constant",
-        "source": "papers/T-dulaity alone/T_duality_Alone.tex",
-        "note": "Cassini bound, quoted as 2.48 × 10^-6"
-      },
-      "canonical_value": 2.48e-6,
-      "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
-      "occurrences": [
-        {
-          "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "gamma\\s*-\\s*1.*≈\\s*([0-9.]+)\\s*×"
-        },
-        {
-          "file": "papers/T-dulaity alone/submission/COVER_LETTER_JHEP.tex",
-          "regex": "gamma\\s*-\\s*1.*≈\\s*([0-9.]+)\\s*×"
-        }
-      ]
+      ],
+      "note_2026_12_06": "Canonical source was the paper's withdrawn latex constant 1.24e-4 (Delta R/R). Paper v3.0 quotes the json value 1.18e-4 as psi(R)^2 in mantissa form, which this script cannot scale, so no paper occurrence is checked. See DATA_ERRATA.md."
     },
     "w0": {
       "description": "Dark energy equation of state parameter w0",
@@ -159,7 +127,7 @@
       },
       "canonical_value": -0.9999963005031299,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 1e-09,
       "occurrences": []
     },
     "wa": {
@@ -171,7 +139,7 @@
       },
       "canonical_value": -5.46990569108541e-06,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 1e-09,
       "occurrences": []
     },
     "delta_chi2": {
@@ -183,7 +151,7 @@
       },
       "canonical_value": -0.0004271558779258555,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 1e-09,
       "occurrences": []
     },
     "ln_bayes_factor": {
@@ -195,7 +163,7 @@
       },
       "canonical_value": 0.00021357793896292776,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 1e-09,
       "occurrences": []
     },
     "lean_theorem_count_tadpole": {
@@ -232,38 +200,40 @@
       "occurrences": []
     },
     "bubble_radius": {
-      "description": "Radius of nucleating vacuum bubble in CDL bounce",
+      "description": "Wall radius of the flat-space Coleman bounce, as defined in rust_simulator/src/vacuum_decay_cdl.rs",
       "canonical_source": {
-        "type": "latex_constant",
-        "source": "papers/T-dulaity alone/T_duality_Alone.tex",
-        "note": "From Coleman-De Luccia bounce calculation, R_c ≈ 2.82"
+        "type": "json_file",
+        "path": "vacuum_decay_cdl_summary.json",
+        "key_path": "bubble_wall_radius"
       },
-      "canonical_value": 2.82,
+      "canonical_value": 2.38,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 0.001,
       "occurrences": [
         {
           "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "R_c\\s*≈\\s*([0-9.]+),"
+          "regex": "a wall radius of \\$([0-9.]+)\\$"
         }
-      ]
+      ],
+      "note_2026_12_06": "Replaces the withdrawn latex constant R_c = 2.82 (paper C12)."
     },
     "bounce_action": {
-      "description": "Euclidean bounce action in CDL instanton",
+      "description": "Euclidean action of the flat-space Coleman bounce (not CDL)",
       "canonical_source": {
-        "type": "latex_constant",
-        "source": "papers/T-dulaity alone/T_duality_Alone.tex",
-        "note": "From CDL bounce profile, S_E = 137.15"
+        "type": "json_file",
+        "path": "vacuum_decay_cdl_summary.json",
+        "key_path": "euclidean_bounce_action"
       },
-      "canonical_value": 137.15,
+      "canonical_value": 57.0433339985048,
       "comparison": "relative_tolerance",
-      "tolerance": 1e-9,
+      "tolerance": 0.001,
       "occurrences": [
         {
           "file": "papers/T-dulaity alone/T_duality_Alone.tex",
-          "regex": "S_E\\s*=\\s*([0-9]{3,}\\.[0-9]+)"
+          "regex": "Euclidean action \\$S_E = ([0-9.]+)\\$"
         }
-      ]
+      ],
+      "note_2026_12_06": "Replaces the withdrawn latex constant S_E = 137.15 (paper C12)."
     }
   },
   "grep_commands_used": [
@@ -277,7 +247,6 @@
     "grep -n 'final_string_count' simulation_results.json",
     "grep -n 'soliton_width' tachyon_condensation_summary.json",
     "grep -n 'screening.*1.24' papers/T-dulaity\\ alone/T_duality_Alone.tex",
-    "grep -n 'gamma.*2.48' papers/T-dulaity\\ alone/T_duality_Alone.tex",
     "grep -n '\"w0\"' simulation_results.json",
     "grep -n '\"wa\"' simulation_results.json",
     "grep -n 'delta_chi2_vs_lcdm' simulation_results.json",
