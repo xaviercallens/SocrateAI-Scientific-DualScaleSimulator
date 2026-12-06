@@ -104,8 +104,9 @@ def validate_ci_workflow(workflow_dict):
             audit_step = step
             break
     assert audit_step is not None, "Lean job missing 'Run lean axiom audit' step"
-    assert audit_step.get('continue-on-error') is True, \
-        "Lean axiom audit step must have continue-on-error: true"
+    # Blocking since 2026-12-05 (owner's decision D-6): it was continue-on-error while BuscherRules/HoloAlg were built.
+    assert not audit_step.get('continue-on-error', False), \
+        "Lean axiom audit step must be blocking (no continue-on-error)"
 
     # Check lean audit artifact upload
     audit_upload_step = None
@@ -280,17 +281,17 @@ class TestCIWorkflowNegativeControl:
         with pytest.raises(AssertionError, match="activate scripts"):
             validate_ci_workflow(workflow_mutated)
 
-    def test_lean_audit_missing_continue_on_error_fails_validation(self):
-        """Negative control: lean axiom audit without continue-on-error should fail."""
+    def test_lean_audit_continue_on_error_fails_validation(self):
+        """Negative control (since 2026-12-05, owner's decision D-6): a non-blocking lean axiom audit must fail."""
         workflow = load_ci_workflow()
         workflow_mutated = copy.deepcopy(workflow)
         # Find and modify the audit step
         for step in workflow_mutated['jobs']['lean']['steps']:
             if 'Run lean axiom audit' in step.get('name', ''):
-                step['continue-on-error'] = False
+                step['continue-on-error'] = True
                 break
 
-        with pytest.raises(AssertionError, match="continue-on-error: true"):
+        with pytest.raises(AssertionError, match="must be blocking"):
             validate_ci_workflow(workflow_mutated)
 
     def test_lean_audit_upload_wrong_path_fails_validation(self):
