@@ -1,0 +1,1 @@
+PASS: seed0 and seed0_repeat hash-identical on the gated files

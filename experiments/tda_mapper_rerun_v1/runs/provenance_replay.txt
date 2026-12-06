@@ -1,0 +1,19 @@
+Provenance replay P (owner decision O4, 2026-12-06). Run after the tag prereg-tda-mapper-rerun-v1; it does not change what is cited.
+
+Procedure: detached worktree at a9dbb11; nice -n 19 cargo build --release --locked -j 2 (exit 0);
+rust_simulator --mode kummer in a scratch directory (flags ignored at that commit; exit 0);
+a9dbb11 scripts/tda_mapper.py --input <that csv> (default intervals/overlap; exit 0).
+Python env at replay time: scikit-learn 1.7.2, pandas 2.3.3, numpy 2.2.6 (versions of the September run are not recorded).
+
+Result:
+- kummer_langevin_pointcloud.csv  sha256 9da1934a14e94a52aa26039d2a0904f4365350d68e1c99cba6362c55bdde1b09  == a9dbb11 blob (BYTE-IDENTICAL)
+- kummer_langevin_summary.json    sha256 5fe914e808e6fc2278a0ef831fbaff550f35353494dea83cccd3286e8c973f83  == a9dbb11 blob (BYTE-IDENTICAL)
+  final_string_count 58, final_wall_pixel_count 29 (the paper's "58 vortex cores", "29 domain-wall cells")
+- tda_mapper_skeleton.json        sha256 5e4730eaa82dd2ce9cfc094092d417b8b10a26230316be1f57d82a0d3bf93713  != a9dbb11 blob 1ce31cb0...8dee
+  summary IDENTICAL: 187 nodes, 557 edges, 6 components, cycle rank 376, classes AttractorVacuum 10 / DomainWall 1 / CosmicString 176, 6 vacuum ids
+  node list NOT identical: same node count, same total size 9087, same per-vacuum-id node counts, same five largest node sizes,
+  but the (size, class) multiset and the edge multiset differ. Most likely a library-version effect in the Mapper stage (not investigated further).
+
+Conclusion: the paper's Mapper/defect numbers (set P) were reproducible from a9dbb11 all along. The sentence "the Mapper is
+unseeded, re-running yields different counts" was wrong (D4). Set P was computed with the vortex diagnostic bug (D1),
+so its "58 vortex cores" are not winding counts. v1 (fixed code, seeds 0-4) supersedes set P for citation.

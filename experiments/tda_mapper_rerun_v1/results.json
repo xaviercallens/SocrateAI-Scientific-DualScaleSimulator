@@ -1,0 +1,211 @@
+{
+  "primary_seed": 0,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "per_seed": [
+    {
+      "seed": 0,
+      "mapper_nodes": 234,
+      "mapper_edges": 638,
+      "mapper_components": 8,
+      "mapper_cycle_rank_beta1": 412,
+      "class_AttractorVacuum": 30,
+      "class_DomainWall": 11,
+      "class_CosmicString": 193,
+      "attractor_ids_reached": 10,
+      "vortex_plaquettes_final": 34,
+      "wall_cells_final": 21,
+      "point_cloud_size": 25344,
+      "mean_field_norm_final": 1.072326660031584,
+      "symmetry_broken_flag": true,
+      "n_points_fed_to_mapper": 6000,
+      "n_vortex_points_fed_to_mapper": 3280,
+      "subsample_branch": "all_vortex_points_plus_regular_sample"
+    },
+    {
+      "seed": 1,
+      "mapper_nodes": 207,
+      "mapper_edges": 599,
+      "mapper_components": 7,
+      "mapper_cycle_rank_beta1": 399,
+      "class_AttractorVacuum": 31,
+      "class_DomainWall": 15,
+      "class_CosmicString": 161,
+      "attractor_ids_reached": 13,
+      "vortex_plaquettes_final": 28,
+      "wall_cells_final": 25,
+      "point_cloud_size": 25344,
+      "mean_field_norm_final": 1.0821795619199612,
+      "symmetry_broken_flag": true,
+      "n_points_fed_to_mapper": 6000,
+      "n_vortex_points_fed_to_mapper": 3340,
+      "subsample_branch": "all_vortex_points_plus_regular_sample"
+    },
+    {
+      "seed": 2,
+      "mapper_nodes": 222,
+      "mapper_edges": 620,
+      "mapper_components": 10,
+      "mapper_cycle_rank_beta1": 408,
+      "class_AttractorVacuum": 31,
+      "class_DomainWall": 9,
+      "class_CosmicString": 182,
+      "attractor_ids_reached": 13,
+      "vortex_plaquettes_final": 36,
+      "wall_cells_final": 32,
+      "point_cloud_size": 25344,
+      "mean_field_norm_final": 1.0587300173435807,
+      "symmetry_broken_flag": true,
+      "n_points_fed_to_mapper": 6000,
+      "n_vortex_points_fed_to_mapper": 3320,
+      "subsample_branch": "all_vortex_points_plus_regular_sample"
+    },
+    {
+      "seed": 3,
+      "mapper_nodes": 212,
+      "mapper_edges": 602,
+      "mapper_components": 6,
+      "mapper_cycle_rank_beta1": 396,
+      "class_AttractorVacuum": 29,
+      "class_DomainWall": 10,
+      "class_CosmicString": 173,
+      "attractor_ids_reached": 10,
+      "vortex_plaquettes_final": 28,
+      "wall_cells_final": 24,
+      "point_cloud_size": 25344,
+      "mean_field_norm_final": 1.0595148062830566,
+      "symmetry_broken_flag": true,
+      "n_points_fed_to_mapper": 6000,
+      "n_vortex_points_fed_to_mapper": 3298,
+      "subsample_branch": "all_vortex_points_plus_regular_sample"
+    },
+    {
+      "seed": 4,
+      "mapper_nodes": 219,
+      "mapper_edges": 604,
+      "mapper_components": 10,
+      "mapper_cycle_rank_beta1": 395,
+      "class_AttractorVacuum": 31,
+      "class_DomainWall": 12,
+      "class_CosmicString": 176,
+      "attractor_ids_reached": 12,
+      "vortex_plaquettes_final": 38,
+      "wall_cells_final": 20,
+      "point_cloud_size": 25344,
+      "mean_field_norm_final": 1.0590420277680292,
+      "symmetry_broken_flag": true,
+      "n_points_fed_to_mapper": 6000,
+      "n_vortex_points_fed_to_mapper": 3332,
+      "subsample_branch": "all_vortex_points_plus_regular_sample"
+    }
+  ],
+  "spread_over_seeds": {
+    "mapper_nodes": {
+      "min": 207,
+      "max": 234,
+      "median": 219,
+      "mean": 218.8,
+      "sd_sample": 10.329569206893384
+    },
+    "mapper_edges": {
+      "min": 599,
+      "max": 638,
+      "median": 604,
+      "mean": 612.6,
+      "sd_sample": 16.36459593146131
+    },
+    "mapper_components": {
+      "min": 6,
+      "max": 10,
+      "median": 8,
+      "mean": 8.2,
+      "sd_sample": 1.7888543819998317
+    },
+    "mapper_cycle_rank_beta1": {
+      "min": 395,
+      "max": 412,
+      "median": 399,
+      "mean": 402,
+      "sd_sample": 7.582875444051551
+    },
+    "class_AttractorVacuum": {
+      "min": 29,
+      "max": 31,
+      "median": 31,
+      "mean": 30.4,
+      "sd_sample": 0.8944271909999159
+    },
+    "class_DomainWall": {
+      "min": 9,
+      "max": 15,
+      "median": 11,
+      "mean": 11.4,
+      "sd_sample": 2.3021728866442674
+    },
+    "class_CosmicString": {
+      "min": 161,
+      "max": 193,
+      "median": 176,
+      "mean": 177,
+      "sd_sample": 11.76860229593982
+    },
+    "attractor_ids_reached": {
+      "min": 10,
+      "max": 13,
+      "median": 12,
+      "mean": 11.6,
+      "sd_sample": 1.51657508881031
+    },
+    "vortex_plaquettes_final": {
+      "min": 28,
+      "max": 38,
+      "median": 34,
+      "mean": 32.8,
+      "sd_sample": 4.604345773288535
+    },
+    "wall_cells_final": {
+      "min": 20,
+      "max": 32,
+      "median": 24,
+      "mean": 24.4,
+      "sd_sample": 4.722287581247038
+    },
+    "point_cloud_size": {
+      "min": 25344,
+      "max": 25344,
+      "median": 25344,
+      "mean": 25344,
+      "sd_sample": 0.0
+    },
+    "mean_field_norm_final": {
+      "min": 1.0587300173435807,
+      "max": 1.0821795619199612,
+      "median": 1.0595148062830566,
+      "mean": 1.0663586146692423,
+      "sd_sample": 0.010541413468125576
+    },
+    "n_points_fed_to_mapper": {
+      "min": 6000,
+      "max": 6000,
+      "median": 6000,
+      "mean": 6000,
+      "sd_sample": 0.0
+    },
+    "n_vortex_points_fed_to_mapper": {
+      "min": 3280,
+      "max": 3340,
+      "median": 3320,
+      "mean": 3314,
+      "sd_sample": 24.73863375370596
+    }
+  },
+  "not_reported": [
+    "tadpole_cancellation_certified (hard-coded True)",
+    "PNG title text (hard-coded certification wording)"
+  ]
+}
