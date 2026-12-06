@@ -1,0 +1,8 @@
+=== Running TDA Mapper on experiments/tda_mapper_rerun_v1/runs/seed3/kummer_langevin_pointcloud.csv ===
+Loaded 6000 points from point cloud.
+Extraction complete: 212 nodes, 602 edges, 396 1-cycles.
+Equivalence Classes: {'AttractorVacuum': 29, 'DomainWall': 10, 'CosmicString': 173}
+Unique Kummer Vacua Reached: 10/16
+[TDA Mapper] Saved graph skeleton to JSON: experiments/tda_mapper_rerun_v1/runs/seed3/tda_mapper_skeleton.json
+[TDA Mapper] Saved publication-ready visualization to: experiments/tda_mapper_rerun_v1/runs/seed3/tda_mapper_graph.png
+=== TDA Mapper Pipeline Succeeded ===

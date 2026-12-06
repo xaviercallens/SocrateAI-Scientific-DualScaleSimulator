@@ -1,0 +1,14 @@
+============================================================
+  LeanFlow / rusty-SUNDIALS Multi-Physics String Engine
+  Mode: kummer
+============================================================
+
+>>> Running Loop 0: Kummer Orbifold Langevin Dynamics...
+    config: grid_size=48 t_max=25 seed=4
+--- Starting Kummer Moduli Space Langevin Simulation ---
+Grid: 48x48, Steps: 500, t_max: 25.00, dt: 0.0500
+Exporting 25344 points to CSV: experiments/tda_mapper_rerun_v1/runs/seed4/kummer_langevin_pointcloud.csv
+Exporting summary JSON: experiments/tda_mapper_rerun_v1/runs/seed4/kummer_langevin_summary.json
+>>> Kummer Simulation Complete. Wall pixels: 20, Strings: 38
+
+All requested simulations completed successfully.
