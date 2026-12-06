@@ -14,6 +14,9 @@ of these two files each derive `False`**:
 
 `inv_inv` and `Phi_inv` were already flagged as inconsistent in `audit/physics_claims_ledger.md`; the other six are new. Three
 were re-derived independently by the coordinator, with `lean` v4.34.0-rc2 alone, on verbatim copies of the statements:
+(*Dated addition, 2026-12-05, later the same day: the other five — `buscher_gmunu_inv`, `buscher_Bmunu_inv`, `Phi_inv`,
+`int_tr_F_wedge_F`, `int_omega_wedge_omega_bar` — were also re-derived by the coordinator, so all eight are independently
+confirmed; the Lean text is in `papers/T-dulaity alone/ERRATUM_DRAFT_2026-12-05.md` §B.*)
 
 ```lean
 axiom inv_inv {F : Type} [Div F] [OfNat F 1] (x : F) : 1 / (1 / x) = x
