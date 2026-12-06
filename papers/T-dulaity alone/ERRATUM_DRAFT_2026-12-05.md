@@ -120,8 +120,14 @@ end H
 ## C. Décisions qui restent à Xavier
 
 1. Envoyer ou non l'erratum, et à qui : SciPost et JHEP (si les soumissions sont en cours), une nouvelle version Zenodo.
-2. Corriger aussi les deux lettres de couverture dans le dépôt (je ne les ai pas modifiées).
-3. Corriger le résumé et la note de correction du tex (« one of which (`inv_inv`) ») pour une prochaine version ; je ne l'ai pas fait.
+2. ~~Corriger les lettres de couverture et le tex~~ — **fait le 2026-12-06 sur décision de Xavier** (« Fusionner et corriger aussi
+   le tex et les lettres ») :
+   - le résumé (l. 47) et la note de correction (l. 58) disent maintenant « all five » et mentionnent HoloAlg ;
+   - un paragraphe « Correction (2026-12-05) » suit le listing 8 ;
+   - les deux lettres portent, après le décompte « 83 », une correction datée.
+   Le tex et les deux lettres compilent avec pdflatex (code de sortie 0, aucune erreur dans les journaux), mais seulement dans un
+   répertoire temporaire. **Le PDF commité (`2d32cf2`) n'est pas régénéré** : il ne reflète donc pas encore ces corrections.
+3. Régénérer le PDF et en faire une nouvelle version Zenodo : décision de Xavier.
 
 ---
 Generated-by: Claude (Opus 5.5), 2026-12-05 | Verified-by: réfutations Lean refaites par le coordinateur (§B), comptes lus dans
