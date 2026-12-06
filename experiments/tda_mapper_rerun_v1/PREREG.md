@@ -1,7 +1,10 @@
 # TDA Mapper re-run v1: pre-registration
 
 **Written 2026-12-06, before any run.** Nothing below has been executed. The
-commit containing this file is the registration. It becomes a registration in
+registration is the **latest** commit on branch
+`prereg/tda-mapper-rerun-2026-12-06` that touches this directory. The first
+commit, cb3b27f, was corrected by a follow-up, and the tag goes on the
+follow-up. The registration becomes one in
 the sense of `CLAUDE.md` ("pré-enregistrement sous tag git") only once the
 owner tags it; the proposed tag name is `prereg-tda-mapper-rerun-v1`. A
 public timestamp exists only once the tag is pushed.
@@ -48,7 +51,7 @@ one seeded, reproducible run.
 | Set | Where | Values | Produced by |
 |---|---|---|---|
 | **P** (paper) | `T_duality_Alone.tex` l.51, 407, 952, 989–997, 1003, 1057, 1066, 1137, 1161 | 187 nodes, 557 edges, 6 components, β₁ = 376; classes 10/1/176; 58 vortex, 29 wall cells; 25 344 configurations | Matches the files committed in **a9dbb11** (2026-09-10). `tda_mapper_skeleton.json` there has summary 187/557/6/376, classes 10/1/176, 6 attractor ids. `kummer_langevin_summary.json` and `rust_simulator/kummer_langevin_summary.json` there both give grid 48, 500 steps, t = 25, 58 strings, 29 walls, 25 344 points, with no `seed` field. The point cloud sha256 is `9da1934a…1b09`, identical to `rust_simulator/kummer_langevin_pointcloud.csv` at HEAD. At a9dbb11 the binary ignored every CLI flag (S1-F11), so it always ran `SimConfig::default()`: grid 48, t_max 25, init seed 42 and dynamics seed 1337, both hard-coded. **That run was therefore seeded, and it was deterministic in code.** Whether re-executing a9dbb11 reproduces these files byte for byte has **not** been checked (optional step P). |
-| **S** | `simulation_results.json` → `axe6_kummer_tda_langevin` (committed in a9dbb11) | 186 nodes / 528 edges / β₁ 348 (implied C = 348 − 528 + 186 = 6); final_string_count 101 | **Undetermined.** No point cloud, summary or skeleton with these values exists anywhere in git history: the committed string counts are 58, 105 and 199, never 101. The config and code version are unknown. |
+| **S** | `simulation_results.json` → `axe6_kummer_tda_langevin` (committed in a9dbb11) | 186 nodes / 528 edges / β₁ 348 (implied C = 348 − 528 + 186 = 6); final_string_count 101 | **Undetermined.** Checked at every commit, on every branch and stash, that touches `kummer_langevin_summary.json`, `rust_simulator/kummer_langevin_summary.json`, `simulation_results.json` or `tda_mapper_skeleton.json`: a9dbb11, 82cdd0d, c214e73, 3112667 and stash 3bd79c7. None of them has a point cloud, summary or skeleton with these values. The committed string counts are 58, 43 (82cdd0d: 48/25 with the new seed 42 and 19 wall cells; the skeleton was not regenerated in that commit), 105 and 199, never 101. The config and code version are unknown. |
 | **H** | `tda_mapper_skeleton.json` at HEAD | 170 / 480 / 6 / β₁ 316; classes 2/0/168; 2 attractor ids | Committed in **3112667** (2026-09-21), together with a root `kummer_langevin_summary.json` of grid 32, t_max 10, seed 42 (199 strings, 89 wall cells, 11 264 points). This is the test configuration `run_full_tda_langevin_pipeline(grid_size=32, t_max=10.0)` (`tests/test_workshopcosmo.py:283`), so test output was committed by accident. It does **not** match the sha256 values in `TELEMETRY_PROVENANCE.json`, which describe the c214e73 set at grid 32, t_max 15, seed 42: 197/570/6/379, classes 6/5/186, 5 ids, 105 strings, 49 walls. `TELEMETRY_PROVENANCE.json` (root and `zenodo_bundle/`) is therefore stale against the files on disk. |
 
 **The paper's sentence "the Mapper pipeline is not seeded, and re-running it
@@ -117,7 +120,7 @@ use the code default and say so.
 | Parameter | Value | Source |
 |---|---|---|
 | grid_size | 48 (periodic 48×48) | paper l.952 ("48 × 48 grid"); passed explicitly with `--grid-size 48` |
-| t_max | 25.0 | paper silent. Code default, passed explicitly with `--t-max 25`. It is the only value consistent with the paper's 25 344 = 48² × 11 configurations at dt 0.05. |
+| t_max | 25.0 | The paper never states t_max. 25.0 is the `SimConfig::default()` value, and it is passed explicitly with `--t-max 25`. Set P's own run at a9dbb11 used `SimConfig::default()` (48/25) because flags were ignored, and `TELEMETRY_PROVENANCE.json` calls 48/25 "the Rust defaults". The paper's 25 344 = 48² × 11 does **not** pin t_max: any t_max with a step count divisible by 10 gives 11 snapshots. |
 | dt | 0.05 → 500 steps | code default (not settable by CLI) |
 | κ (gradient coupling) | 1.0 | code default |
 | γ (friction) | 0.8 | code default |
