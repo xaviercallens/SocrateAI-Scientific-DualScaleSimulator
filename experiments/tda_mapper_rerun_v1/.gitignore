@@ -1,0 +1,6 @@
+# Only seed 0 keeps its 2 MB point cloud and 1.7 MB figure in git; the other
+# runs are regenerable bit-for-bit and are pinned by runs/MANIFEST.sha256.
+runs/*/kummer_langevin_pointcloud.csv
+runs/*/tda_mapper_graph.png
+!runs/seed0/kummer_langevin_pointcloud.csv
+!runs/seed0/tda_mapper_graph.png
