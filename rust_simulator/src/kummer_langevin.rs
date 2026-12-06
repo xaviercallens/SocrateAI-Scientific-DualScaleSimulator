@@ -313,7 +313,7 @@ impl KummerLangevinSimulator {
                 let theta0 = self.phi2[c].atan2(self.phi1[c]);
                 let theta1 = self.phi2[self.idx(ip1, j)].atan2(self.phi1[self.idx(ip1, j)]);
                 let theta2 = self.phi2[self.idx(ip1, jp1)].atan2(self.phi1[self.idx(ip1, jp1)]);
-                let theta3 = self.phi2[self.idx(i, jp1)].atan2(self.phi2[self.idx(i, jp1)]);
+                let theta3 = self.phi2[self.idx(i, jp1)].atan2(self.phi1[self.idx(i, jp1)]);
 
                 let mut dtheta = 0.0;
                 for (a, b) in [(theta0, theta1), (theta1, theta2), (theta2, theta3), (theta3, theta0)] {
@@ -516,5 +516,75 @@ mod tests {
         // symmetry_broken should be computed as final_temp < t_crit && mean_norm > 0.2
         let expected = summary.final_temperature < sim.config.t_crit && summary.mean_field_norm > 0.2;
         assert_eq!(summary.symmetry_broken, expected, "symmetry_broken should match computed condition");
+    }
+
+    /// Plant phi = (x, y)/r around the centre of plaquette (c, c), where x runs along i and y along j.
+    /// The plaquette path (i,j) -> (i+1,j) -> (i+1,j+1) -> (i,j+1) is counter-clockwise in (x, y),
+    /// so the winding number of that plaquette must be `sign`.
+    fn planted_vortex(sign: f64) -> KummerLangevinSimulator {
+        let mut config = SimConfig::default();
+        config.grid_size = 16;
+        let mut sim = KummerLangevinSimulator::new(config);
+        let n = sim.n;
+        for i in 0..n {
+            for j in 0..n {
+                let x = i as f64 - 7.5;
+                let y = sign * (j as f64 - 7.5);
+                let r = (x * x + y * y).sqrt();
+                sim.phi1[i * n + j] = x / r;
+                sim.phi2[i * n + j] = y / r;
+            }
+        }
+        sim
+    }
+
+    #[test]
+    fn test_winding_planted_vortex_is_plus_one() {
+        // Positive control for the plaquette winding diagnostic (fixes atan2(phi2, phi2) at corner 3).
+        let sim = planted_vortex(1.0);
+        let (_, _, _, vorticity) = sim.compute_defects();
+        assert_eq!(vorticity[7 * sim.n + 7], 1, "planted vortex must have winding +1");
+    }
+
+    #[test]
+    fn test_winding_planted_antivortex_is_minus_one() {
+        let sim = planted_vortex(-1.0);
+        let (_, _, _, vorticity) = sim.compute_defects();
+        assert_eq!(vorticity[7 * sim.n + 7], -1, "planted antivortex must have winding -1");
+    }
+
+    #[test]
+    fn test_winding_uniform_field_is_zero() {
+        // Negative control: a uniform field in a generic direction has no vortex anywhere.
+        let mut config = SimConfig::default();
+        config.grid_size = 16;
+        let mut sim = KummerLangevinSimulator::new(config);
+        for k in 0..sim.n * sim.n {
+            sim.phi1[k] = -0.6;
+            sim.phi2[k] = 0.8;
+        }
+        let (strings, _, _, vorticity) = sim.compute_defects();
+        assert_eq!(strings, 0);
+        assert!(vorticity.iter().all(|&w| w == 0));
+    }
+
+    #[test]
+    fn test_winding_unit_vortex_with_corner3_in_second_quadrant() {
+        // Regression test for corner 3 = (i, j+1). Corner angles -120°, -90°, 30°, 135° make one
+        // counter-clockwise turn (steps 30°, 120°, 105°, 105°), so the winding is +1. If corner 3 were
+        // computed as atan2(phi2, phi2), it would read 45° instead of 135° and the plaquette would
+        // count winding 0. The smooth planted vortex above does not detect that bug.
+        let mut config = SimConfig::default();
+        config.grid_size = 16;
+        let mut sim = KummerLangevinSimulator::new(config);
+        let n = sim.n;
+        let corners = [((7, 7), -120.0_f64), ((8, 7), -90.0), ((8, 8), 30.0), ((7, 8), 135.0)];
+        for ((i, j), deg) in corners {
+            let a = deg.to_radians();
+            sim.phi1[i * n + j] = a.cos();
+            sim.phi2[i * n + j] = a.sin();
+        }
+        let (_, _, _, vorticity) = sim.compute_defects();
+        assert_eq!(vorticity[7 * n + 7], 1, "corner-3 angle must use atan2(phi2, phi1)");
     }
 }
