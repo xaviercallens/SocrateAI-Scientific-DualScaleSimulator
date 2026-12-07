@@ -1,6 +1,6 @@
 /-
 Copyright (c) 2026 SocrateAI Contributors. All rights reserved.
-Released under MIT license as described in the file LICENSE.
+Released under Apache 2.0 license as described in the file LICENSE.
 Authors: SocrateAI Team
 
 ## REQ-COSMO-11: Tachyon Condensation and K-Theory Charge Conservation (Sen's Conjecture)
