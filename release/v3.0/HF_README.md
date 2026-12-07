@@ -53,6 +53,7 @@ tags:
 | `CORRECTION_NOTICE.md` | what changed since the first version, and what stands |
 | `DATA_ERRATA.md` | false or misleading flags in older result files |
 | `tda_mapper_rerun_v1.tar.gz` | the pre-registered Mapper re-run: pre-registration, script, five seeds, determinism and provenance checks |
+| `LICENSE` | Apache License 2.0 |
 | `MANIFEST_SHA256.txt` | SHA-256 of every file, with the source commit |
 
 The Zenodo record (concept DOI [10.5281/zenodo.22683564](https://doi.org/10.5281/zenodo.22683564), all versions) also carries a full source snapshot.

@@ -75,6 +75,7 @@ def main():
         (os.path.join(PAPER, "T_duality_Alone.tex"), ""),
         (os.path.join(REL, "CORRECTION_NOTICE.md"), ""),
         ("DATA_ERRATA.md", ""),
+        ("LICENSE", ""),
     ] + [(os.path.join(PAPER, "figures", f), "figures") for f in FIGS]
     for dst in (z, h):
         for src, sub in common:

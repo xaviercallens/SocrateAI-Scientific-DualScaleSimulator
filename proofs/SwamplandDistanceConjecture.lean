@@ -1,6 +1,6 @@
 /-
 Copyright (c) 2026 SocrateAI Contributors. All rights reserved.
-Released under MIT license as described in the file LICENSE.
+Released under Apache 2.0 license as described in the file LICENSE.
 Authors: SocrateAI Team
 
 ## REQ-COSMO-10: The Swampland Distance Conjecture (Ooguri-Vafa) on K3 x T²

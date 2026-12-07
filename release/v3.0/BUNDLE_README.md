@@ -12,6 +12,7 @@ record. Start with `CORRECTION_NOTICE.md`.
 | `tda_mapper_rerun_v1.tar.gz` | the pre-registered Langevin + TDA Mapper re-run: `PREREG.md`, `run.sh`, outputs for five seeds, determinism and provenance checks |
 | `source_snapshot_<commit>.tar.gz` | the whole repository at the published commit (`git archive`) |
 | `metadata.json` | the metadata of this record |
+| `LICENSE` | Apache License 2.0 (repository licence, decided 2026-12-07) |
 | `MANIFEST_SHA256.txt` | SHA-256 of every file above |
 
 **Reproduce the Mapper re-run.** Unpack the source snapshot, then run `experiments/tda_mapper_rerun_v1/run.sh`. The

@@ -44,9 +44,9 @@
   commit (`hf upload-large-folder` ou l'API `create_commit`) avec le message « v3.0: replace withdrawn first version, add
   correction notice ».
 
-## 3. Questions ouvertes
-- **Licence** : le dépôt GitHub du Simulateur n'a pas de fichier `LICENSE`. `pyproject.toml` et les en-têtes Lean disent
-  MIT, alors que Zenodo (version de septembre) et HF disent Apache-2.0. Le bundle garde Apache-2.0 par continuité.
-  Choisis-en une ; j'ajouterai alors le fichier `LICENSE` et j'alignerai les en-têtes.
+## 3. Points décidés et points ouverts
+- **Licence : décidée le 2026-12-07, Apache-2.0.** Le fichier `LICENSE` est ajouté, et `pyproject.toml` et les en-têtes
+  des fichiers `proofs/*.lean` sont alignés (ils disaient MIT). Reste une phrase à corriger à la prochaine révision de
+  l'article LeanFlow : `papers/leanflow-engine/leanflow_engine.tex` l. 494 dit encore « MIT License ».
 - **Nom du dépôt HF** : « mechanized-t-duality » reprend l'ancien titre. Le renommer casserait les liens existants, ce que
   je ne recommande pas.
