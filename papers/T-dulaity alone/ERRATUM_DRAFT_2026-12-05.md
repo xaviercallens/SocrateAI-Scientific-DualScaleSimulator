@@ -1,3 +1,7 @@
+> **SUPERSEDED (2026-12-07).** Owner decision: no journal submission is under way, so no erratum goes to an editor.
+> The public correction is `release/v3.0/CORRECTION_NOTICE.md`, shipped with Zenodo v3.0 and the Hugging Face copy.
+> This draft predates manuscript v3.0 and is kept unchanged below as an archive.
+
 # Erratum — "T-duality alone" (`T_duality_Alone.tex`): finalized draft, 2026-12-05
 
 **Statut : PRÊT À RELIRE, NON ENVOYÉ.** Rien n'est envoyé, déposé ni publié. Toute action auprès d'une revue (SciPost, JHEP) ou
