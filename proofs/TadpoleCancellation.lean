@@ -3,6 +3,14 @@ Copyright (c) 2026 SocrateAI Contributors. All rights reserved.
 Released under MIT license as described in the file LICENSE.
 Authors: SocrateAI Team
 
+## Status note (2026-12-07): physics content WITHDRAWN
+
+The O7⁻-plane assignment at the 16 fixed points of T⁴/ℤ₂ that this file encodes was withdrawn on 2026-09-18,
+in favour of the Tripathy–Trivedi content (manuscript v3.0, "Orientifold content (corrected)"). The theorems below
+compile with standard axioms only, but they are arithmetic on hand-entered constants and hold by construction.
+They do not certify tadpole cancellation, and they are not connected to the TDA Mapper clusters (see
+`DATA_ERRATA.md`). The word "Certification" in names and in the text below is historical. Statements are unchanged.
+
 ## Scientific References
 
 - [Polchinski1998] Polchinski, J. *String Theory, Vol. II: Superstring Theory and Beyond*.
