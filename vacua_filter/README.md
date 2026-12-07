@@ -14,6 +14,9 @@ reviewed by the owner on 2026-11-30 (VF-D12): `VF_J1_J2_REPORT.md`, `VF_J3_REPOR
 (`REGISTER.md`, version 0) is in force for runs that start after its freeze; on the present data it can produce exclusion records,
 not a positive result (its §0). Gauge algebras forced on the generated bases and the horizontal-flux budget: `VF_J7_REPORT.md`, `VF_J8_REPORT.md` (both in Lean since 2026-12-04; new statements, not reviewed). No real data vector has been evaluated for any
 candidate outside campaign H1-exclusion-v1. Branch `vf/charter-2026-11-29`, pushed on the owner's confirmation (VF-D9). Registrations in force: campaign H1-exclusion-v1 (its own) and the general register, version 0.
+*(Dated note 2026-12-07: K3-SEL-F1 adds 14 theorems, a flux-row record over the 56 K3 × K3 rows, so the gate now audits 348
+theorems: `K3_SEL_F1_REPORT.md`. The statements are new, not reviewed by the owner, and not under the lock. It is a record:
+never a gate, never scored, and no selection claim — owner decision of 2026-12-07, "certificates only, never scored".)*
 
 Tiers as in `ROADMAP.md`: **A** kernel-verified · **B** exact/numeric with negative control ·
 **L** literature · **C** conjecture · **X** exploratory. Every output of this programme is **X**

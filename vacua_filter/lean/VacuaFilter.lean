@@ -6,6 +6,8 @@ import VacuaFilter.K3K3Defs
 import VacuaFilter.K3K3Data
 import VacuaFilter.K3K3Statements
 import VacuaFilter.K3K3Proofs
+import VacuaFilter.K3SelRecordStatements
+import VacuaFilter.K3SelRecordProofs
 import VacuaFilter.ToricDefs
 import VacuaFilter.ToricData
 import VacuaFilter.ToricStatements

@@ -128,6 +128,10 @@ def main():
             "tampered_slice_certificate": ("ToricGaugeData.lean", "⟨3, .so8, [⟨4, -2, [2, -4, -4], [], true, [⟨1, [0, 0, 0, 0, 0, 0, 0], -1⟩",
                                            "⟨3, .so8, [⟨4, -2, [2, -4, -4], [], true, [⟨1, [0, 0, 0, 0, 0, 0, 0], 0⟩"),
             "false_mt_n7_e6": ("ToricGaugeStatements.lean", '("P1_bundle_over_P2_n7", true, [.f4])', '("P1_bundle_over_P2_n7", true, [.e6])'),
+            # K3-SEL-F1 record (2026-12-07): a false list, a false row, and a refuted control turned into a true one
+            "false_k3sel_x3_flux_list": ("K3SelRecordStatements.lean", "FluxRow.flux = [3, 9, 12, 21]", "FluxRow.flux = [3, 9, 12, 22]"),
+            "false_k3sel_min_row_is_x4": ("K3SelRecordStatements.lean", "FluxRow.key = [(3, k3selX3, k3selX3)]", "FluxRow.key = [(3, k3selX4, k3selX4)]"),
+            "k3sel_refuted_list_made_true": ("K3SelRecordStatements.lean", "FluxRow.flux = [3, 9, 12, 24])", "FluxRow.flux = [3, 9, 12, 21])"),
             "tampered_cut_bound_in_data": ("ToricTightData.lean", "\n   [⟨[-2, -2, 1], -1, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,",
                                            "\n   [⟨[-2, -2, 1], 0, 7, [2, 0, 0, 1, 0, 0, 0]⟩, ⟨[-1, -1, 1], -2, 2,"),
         }
