@@ -1,57 +1,45 @@
 \documentclass[11pt]{letter}
 \usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage{geometry}
 \geometry{a4paper, margin=1in}
 \usepackage{amsmath,amssymb}
 \usepackage{hyperref}
-\providecommand{\numreconcile}[2]{#1}
-
+% Rewritten 2026-12-07 for manuscript v3.0 (T_duality_Alone.tex). Every number below is taken from the manuscript;
+% section numbers refer to its v3.0 PDF. Draft for the author's review: not sent.
 \begin{document}
 
 \begin{flushleft}
-\textbf{To:} The Editors-in-Chief \\
-\textit{Computer Physics Communications (CPC)} \\
-Elsevier Science \\
+\textbf{To:} The Editors-in-Chief \\ \textit{Computer Physics Communications (CPC)} \\ Elsevier \\
 \today
 \end{flushleft}
 
 \vspace{1em}
 
-\noindent\textbf{Subject: Submission of Original Software and Computational Physics Manuscript} \\
-\textbf{Title:} \textit{LeanFlow: A Neuro-Symbolic Architecture for Stiff Moduli Dynamics, Topological T-Duality, and Closed-Loop Anomaly Verification in String Cosmology}
+\noindent\textbf{Subject:} Submission of a computational physics manuscript \\
+\textbf{Title:} \textit{Tiered Formal and Numerical Methods for T-Duality on $K3 \times T^2$: Kernel-Checked Lattice Facts, By-Construction Lean Models, and Exploratory Simulations}
 
 \vspace{1.5em}
 
-\noindent Dear Editors of Computer Physics Communications,
+\noindent Dear Editors,
 
-We submit our original research manuscript for consideration as a Regular Article in \textit{Computer Physics Communications}.
+We submit the manuscript above for consideration as a Regular Article in \textit{Computer Physics Communications}. It reports, with an explicit evidence tier on every claim, what a project combining Lean~4 formalization with numerical simulation for type~II string theory on $K3 \times T^2$ has and has not established. Its contribution is the separation itself: which statements are kernel-checked, which hold by construction, which are exploratory floating-point output, and which are design only.
 
-High-energy cosmological systems and string compactifications involve stiff, multi-scale systems of partial and ordinary differential equations. When scalar oscillation frequencies ($\omega \sim 10^3 H$) vastly exceed the cosmic expansion rate, classical explicit integrators experience catastrophic step-size collapse, while standard implicit solvers can drift into unphysically singular regions of moduli space. Concurrently, while interactive theorem provers (ITPs) like Lean 4 offer formal machine-checked proof certificates down to a minimal kernel, their interactive elaboration engines incur prohibitive interpretation latency (tens of milliseconds), historically precluding their use inside stiff numerical PDE integration loops.
+\medskip\noindent\textbf{What the manuscript establishes, by evidence tier.} Every claim in the manuscript carries one of four tiers.
+\begin{itemize}
+  \item \textbf{Kernel-checked (tier A).} In the public LeanMaster library (release v2.2.0, using only the standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}): the inversion of the generalized metric at $B = 0$ by the $O(d,d;\mathbb{Z})$ T-duality generator, the involution property of factorized T-duality, the rank $22$ and signature $(3,19)$ of the K3 lattice, the arithmetic of the D3 tadpole budget, and one rational identity among Mathieu moonshine coefficients. These concern the integer charge action. They do not cover the field-level Buscher rules for the metric, $B$-field and dilaton, and a review of the statements against their intended meaning is still pending.
+  \item \textbf{Exact arithmetic or by construction (tiers B and C).} The repository's own Lean files compile with the standard axioms only (74 theorems in 15 libraries in the CI axiom audit). Their physical statements hold by construction of hand-coded definitions, and the manuscript says so for each of them.
+  \item \textbf{Exploratory numerics (tier X).} Moduli flow on the upper half-plane, a dimensionless Symmetron boundary-value problem, a geodesic mass-gap check, tachyon roll-down and a flat-space Coleman bounce, each with its source file and commit. A seeded, pre-registered re-run of a toy Langevin field with TDA Mapper (seed $0$: $234$ nodes, $638$ edges, graph cycle rank $412$; five seeds) replaces earlier defect statistics; its cluster labels are thresholds, not defect identifications.
+  \item \textbf{Design only.} The coupling of Lean checks to the integrators, dual-frame co-simulation and a serverless deployment are described as design goals; no benchmark or cost figure is claimed.
+\end{itemize}
 
-In this work, we introduce \textbf{LeanFlow}: a neuro-symbolic framework that combines stiff numerical PDE integration with automated formal verification in Lean 4. A coupling to an external \texttt{rusty-SUNDIALS} (CVODE/IDA BDF) integration suite is planned but is not present in the submitted codebase, which loads that suite only from an absent sibling repository; the results below use SciPy's Radau and \texttt{solve\_bvp} solvers together with our own explicit Rust integrators.
+\medskip\noindent\textbf{Relevance to CPC.} The manuscript is mainly about computational practice: pinning a kernel-checked library by release and commit, running an axiom audit in continuous integration, attaching a source file and commit to every floating-point number, and pre-registering a numerical re-run under a git tag before running it. It also documents what this practice caught: a bug in the Rust simulator whose vortex counts were not winding counts (fixed before the pre-registered re-run, with a regression test that fails on the old code), and result files whose Boolean flags overstated what the code checks (annotated in \texttt{DATA\_ERRATA.md} rather than rewritten). All code, Lean sources and run outputs are public in the repository cited in the manuscript.
 
-The primary computational and algorithmic contributions of our work are:
-\begin{enumerate}
-    \item \textbf{Dual-Tier Execution Architecture}: LeanFlow separates invariant checking from numerical integration:
-    \begin{itemize}
-        \item \emph{Inner Loop (Rust Contract Assertions)}: Metric positivity on the upper half-plane ($\tau_{\text{im}} > 0$), the Weak Energy Condition bound ($w \ge -1$), and Buscher-type reflection symmetry are treated as axiomatically assumed invariants that guide the integrator; they are compiled Ahead-of-Time into Rust SIMD contract assertions but are not kernel-verified in Lean 4 at the field level (metric, $B$-field, and dilaton). Per-residual overhead ($\numreconcile{\approx 12\text{--}18\,\text{ns}}{residual eval overhead}$) and stepping latency ($\numreconcile{0.12\,\text{ms}}{step latency}$) are estimates pending hardware verification; no benchmark harness for these figures currently exists in the repository.
-        \item \emph{Outer Loop (Asynchronous Batch Gate)}: Structural Lean 4 kernel checks (described below) are invoked asynchronously via non-blocking Unix domain socket IPC/C-FFI ($\numreconcile{\approx 45\,\text{ms}}{IPC batch latency}$, pending hardware verification) at macroscopic simulation milestones, checkpoint boundaries, and topological defect extraction sweeps.
-    \end{itemize}
+\medskip\noindent\textbf{Correction history.} This version (v3.0) supersedes the manuscript deposited as Zenodo record 22683565 (DOI \href{https://doi.org/10.5281/zenodo.22683565}{10.5281/zenodo.22683565}), whose first version claimed formal verification of results that the repository did not support. Those claims are withdrawn. Two local Lean files whose axioms imply \texttt{False} were removed from the build, and a bug in the vortex-winding count of the Langevin simulator was found and fixed before the pre-registered re-run. The appendix of the manuscript lists every correction (C1--C44) with its date, the original claim and the evidence. The corrected manuscript will be issued as a new version of the same Zenodo concept record.
 
-    \item \textbf{Native Duality Engine}: The integrator embeds continuous Buscher symmetry ($R \cdot \widetilde{R} = \alpha'$) and modular group $SL(2,\mathbb{Z})$ invariance, axiomatically assumed rather than kernel-verified, as an operational numerical section condition. By co-simulating dual geometric frames and folding trajectories across the fundamental domain boundary $\mathcal{F}$, LeanFlow avoided coordinate singularities near self-dual points ($R \approx \sqrt{\alpha'}$) in the runs performed. A previously quoted metric minimum could not be traced to any output in the repository and has been withdrawn.
+We think these practices, and the failures they exposed, may be of use to the computational physics readership beyond this particular application.
 
-    \item \textbf{Closed-Loop Neuro-Symbolic Triad}: We link numerical stochastic Langevin simulations to Topological Data Analysis (TDA) Mapper output (from the committed \texttt{tda\_mapper\_skeleton.json}: $\numreconcile{187}{TDA nodes}$ nodes, $\numreconcile{557}{TDA edges}$ edges, $\beta_1 = \numreconcile{376}{TDA beta 1}$ -- the cycle rank of the Mapper graph, not a persistent-homology Betti number), partitioning defect configurations into candidate string-theoretic equivalence classes, and checking structurally, in the Lean 4 kernel, whether the resulting charges satisfy the algebraic Ramond--Ramond tadpole condition ($\sum Q_i = 0$). This check contains no \texttt{sorry} declarations, but it rests on Lean's standard axioms together with additional project-specific axioms (not zero axioms), and its soundness depends on the fidelity of the upstream TDA extraction; we do not claim it certifies tadpole cancellation in the underlying physical theory.
-
-    \item \textbf{Preliminary Benchmark Estimates}: On the non-linear cosmological test equations described in the manuscript (Einstein--Klein--Gordon moduli flow, Mukhanov--Sasaki perturbations, and Symmetron screening BVP), we intend to benchmark LeanFlow against standard Python/SciPy BVP baselines and standard C++ SUNDIALS/CVODE, and to compare its cost on serverless spot GPU/TPU execution with scale-to-zero capability ($\text{min}=0$) against dedicated HPC clusters. No benchmark execution log or timing harness exists in the repository, so we report no speedup or cost figures; the target figures in the manuscript's comparison table are unmeasured.
-\end{enumerate}
-
-All code, proofs, and simulation pipelines are open source. The codebase currently contains no \texttt{sorry} declarations; the Lean proofs rest on Lean's standard axioms (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}) together with additional project-specific physics-domain axioms, and one local file (\texttt{proofs/FTheoryCosmology.lean}) is not a build target and does not compile. We withdraw a claim made in the original submission: the local \texttt{buscher\_involution} result does not certify anything, because the underlying axiom (\texttt{inv\_inv}), instantiated at \texttt{Nat}, proves \texttt{False}. Kernel-checked T-duality and lattice results we do rely on come from our LeanMaster foundation (release v2.2.0; theorems cited by name in the manuscript, depending only on Lean's three standard axioms) and cover integer $O(d,d;\mathbb{Z})$ charge action and the generalized metric at $B=0$, not the field-level Buscher rules asserted in the original letter.
-
-This is a corrected resubmission. The original claims were deposited as Zenodo record 22683565 (DOI 10.5281/zenodo.22683565, concept 22683564); the corrected manuscript, with the withdrawn Buscher certification and hedged benchmark figures described above, will be issued as a new version of that concept record.
-
-We believe LeanFlow, evaluated honestly against these caveats, remains of interest to the readers of CPC as a case study in combining stiff numerical integration with structural formal checks.
-
-Thank you for your consideration.
+Thank you for your time and consideration.
 
 \vspace{1.5em}
 
