@@ -1,0 +1,49 @@
+{
+  "title": "Tiered Formal and Numerical Methods for T-Duality on K3 × T²: Kernel-Checked Lattice Facts, By-Construction Lean Models, and Exploratory Simulations",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "language": "eng",
+  "version": "3.0",
+  "creators": [
+    {
+      "name": "Callens, Xavier",
+      "affiliation": "SocrateAI Lab | SymbioticFactory Research"
+    }
+  ],
+  "description": "<p><b>Version 3.0 (2026-12-06) of this manuscript. It replaces all earlier versions and withdraws claims made in them.</b> The first public version (2026-09-10) said that several physics results were formally verified in Lean 4 and that a numerical pipeline formed a closed loop with Lean checks. The repository did not support these claims, and they are withdrawn. See CORRECTION_NOTICE.md and the manuscript's appendix (corrections C1–C44, each with date, original claim and evidence).</p><p><b>Content, by evidence tier.</b> (A) Kernel-checked in the public LeanMaster library (release v2.2.0, standard axioms only): inversion of the generalized metric at B = 0 by the O(d,d;Z) T-duality generator, involution of factorized T-duality, rank 22 and signature (3,19) of the K3 lattice, D3 tadpole arithmetic, one rational identity among Mathieu-moonshine coefficients. These do not cover field-level Buscher rules. (B/C) The repository's own Lean files compile with standard axioms only (74 theorems in 15 libraries in the CI axiom audit), but their physical statements hold by construction. (X) Exploratory numerics with source file and commit: moduli flow, a dimensionless Symmetron problem, a geodesic mass gap, tachyon roll-down, a flat-space Coleman bounce, and a seeded, pre-registered Langevin + TDA Mapper re-run (seed 0: 234 nodes, 638 edges, cycle rank 412; five seeds) whose cluster labels are thresholds, not defect identifications. The Lean-integrator coupling, dual-frame co-simulation and serverless execution are design only; no benchmark or cost figure is claimed.</p><p><b>Files.</b> T_duality_Alone.pdf and .tex with the three figures; CORRECTION_NOTICE.md; DATA_ERRATA.md (false or misleading flags in older result files, which are kept unchanged); tda_mapper_rerun_v1.tar.gz (pre-registration, run script, outputs of five seeds, determinism and provenance checks); source_snapshot_&lt;commit&gt;.tar.gz (the full repository at the published commit); MANIFEST_SHA256.txt.</p>",
+  "keywords": [
+    "T-duality",
+    "K3-surface",
+    "Lean4",
+    "formal-verification",
+    "evidence-tiers",
+    "reproducibility",
+    "pre-registration",
+    "topological-data-analysis",
+    "string-theory",
+    "correction",
+    "erratum"
+  ],
+  "license": {
+    "id": "Apache-2.0"
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22683565",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/xaviercallens/SocrateAI-Scientific-DualScaleSimulator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/releases/tag/v2.2.0",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Built by scripts/build_release_v3.py from commit {COMMIT} of the DualScaleSimulator repository."
+}
