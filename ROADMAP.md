@@ -88,6 +88,20 @@ search and is **unpinned**: pin it (in LeanMaster `papers/foundations/`) before 
   - **Still open:** the fallback's failure criterion and the Arm template. `SELECTOR.md` stays a draft until the owner gives them.
   - Here, as before: no K3-selection claim. The output reads "selected by the attractor criterion".
 
+*(Dated note, 2026-12-11, added on the owner's authorisation; nothing above is edited.)* **The Fricke fallback is activated.**
+- The owner read condition 2 of their level 1 as the hard gates C1/C2/C3b/T3 (D49′). X₄ passes them all, as X₃ does, so level 1
+  fails and the fallback is activated (frozen `SELECTOR.md` of K3-DarkMatter, tag `selector-freeze-2026-12-09`).
+- Fallback points:
+  - cooper_s7, fixed points of W₇: z = 1/27 (D₀ = −28) and z = −1 (D₀ = −7), both, no tiebreak (D51′);
+  - cooper_s10, fixed point of W₁₀: z = 1/16 (D₀ = −40).
+- X₃ and X₄ are still the picks computed by C6, but "Adopted: the attractor selector" above no longer describes the programme's
+  selection.
+- Nothing is runnable on these points: the Arm V / Arm P / Arm 0 template is still not posable, for want of an observable at a CM
+  point.
+- No physical reading.
+- Sources (K3-DarkMatter): `briefs/T0_DECISIONS_2026_12_11_STREAM2.md`, `briefs/STREAM2_SEL_L1_FALLBACK_ACTIVATION_2026_12_11.md`,
+  `data/certificates/SEL_L1_CONDITION2_HARD_GATES.json`.
+
 ### Working rule "what condenses?" (Tier C, decided with the owner)
 
 A self-dual point of ℓ ↦ aL/ℓ forces a transition at √(aL) only if the two sides condense two different dual objects (order and
