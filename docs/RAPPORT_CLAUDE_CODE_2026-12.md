@@ -47,6 +47,22 @@ Le programme retient le sélecteur attracteur : la quantité minimisée est le d
 - Solution de repli : le sélecteur symétrique (point fixe de Fricke sur le module de période K3). Xavier le juge élégant mais plus difficile, et ambigu dès N = 7, où W₇ a deux points fixes. Il n'est activé que si le sélecteur attracteur échoue à son contrôle apparié ; ce critère d'échec est à pré-enregistrer dans `SELECTOR.md`.
 - Conséquence : le point 5 (P1) peut démarrer. L'agent rédige `SELECTOR.md` avec cette décision, le soumet à Xavier pour gel, puis lance les calculs.
 
+> **Note datée 2026-12-11** (ajoutée sur autorisation du propriétaire ; rien n'est effacé ci-dessus).
+>
+> Le critère d'échec est gelé dans `SELECTOR.md` de K3-DarkMatter (tag `selector-freeze-2026-12-09`). Le 2026-12-11, Xavier a lu
+> la condition 2 de son niveau 1 comme les portes dures C1/C2/C3b/T3 (D49′). X₄ les passe toutes, comme X₃ : la condition est
+> réalisée, le niveau 1 échoue, et **la solution de repli est activée**. Elle nomme :
+> - cooper_s7 aux points fixes de W₇, z = 1/27 (D₀ = −28) et z = −1 (D₀ = −7), tous deux, sans départage (D51′, choix de Xavier) ;
+> - cooper_s10 au point fixe de W₁₀, z = 1/16 (D₀ = −40).
+>
+> Sous cette lecture, aucun état des certificats ne laisse le choix attracteur debout ; c'est consigné dans le certificat.
+>
+> Aucun calcul n'est lançable sur ces points : le gabarit Arm V / Arm P / Arm 0 reste non posable, faute d'observable en un point
+> CM. La recherche d'une couche T (option A1, quatre parties) n'a trouvé aucun candidat parmi les 33 sources lues.
+>
+> Sources (K3-DarkMatter) : `briefs/T0_DECISIONS_2026_12_11_STREAM2.md`, `briefs/STREAM2_SEL_L1_FALLBACK_ACTIVATION_2026_12_11.md`,
+> `data/certificates/SEL_L1_CONDITION2_HARD_GATES.json`, `briefs/STREAM2_LAYER_T_V1_SCOUTING_2026_12_10.md`.
+
 ## 2. Paquets de travail
 
 ### P0 — à lancer tout de suite
