@@ -1,50 +1,42 @@
-# Publication & Scientific Framing Rules for String Cosmology & LeanFlow
+# Publication and framing rules (rewritten 2026-12-07 for manuscript v3.0)
 
-These rules govern all writing, paper revisions, cover letters, abstract polishing, and referee rebuttals for the manuscript and related publications.
+These rules govern all writing about the manuscript `papers/T-dulaity alone/T_duality_Alone.tex`: revisions, cover
+letters, abstracts, referee replies and talks. The earlier version of this file told agents to emphasize speedups, cost
+reductions, nanosecond in-loop assertions and a closed verification loop. The manuscript withdrew all of these. Do not
+reuse them.
 
----
+## 1. Positioning
+- Present the work as v3.0 does: a tiered report of what a Lean 4 + simulation project on K3 × T² has and has not
+  established.
+- Lead with the separation of evidence tiers, not with performance or with physics claims.
+- Tier A is kernel-checked in LeanMaster v2.2.0. It covers the integer O(d,d;ℤ) action on the generalized metric at
+  B = 0, the involution of factorized T-duality, K3 lattice rank and signature, D3 tadpole arithmetic and one moonshine
+  identity. It does **not** cover field-level Buscher rules. A statement review is pending.
+- The repository's own Lean files compile with standard axioms only, but their physical statements hold by construction.
+  Say so wherever they are cited.
 
-## 1. Primary Positioning Directive: Tooling & Verification First
+## 2. Numbers
+- Each number cited must come with its source file and commit, as in the manuscript, and must be tier X unless stated
+  otherwise.
+- The TDA Mapper statistics are those of the pre-registered re-run (`experiments/tda_mapper_rerun_v1/`, seed 0: 234
+  nodes, 638 edges, cycle rank 412; five seeds). The 186/528, 187/557 and 170/480 sets are superseded (see
+  `DATA_ERRATA.md`).
+- No speedup, latency, cost or benchmark figure exists. Do not write one.
 
-* **Always position LeanFlow primarily as a computational and formal verification paradigm** for string theory, quantum gravity, and non-linear cosmology.
-* **Frame physical models as rigorous benchmark realizations**: Present the $K3 \times T^2$ moduli flow, Symmetron screening, Swampland Distance Conjecture, and Kibble-Zurek defect simulations as explicit dynamical demonstrations showcasing how LeanFlow's neuro-symbolic triad ($\text{Simulation} \to \text{TDA} \to \text{Lean 4}$) prevents numerical drift, metric breakdown, and unphysical pathologies.
-* **Never claim to replace analytical string theory**: Emphasize that LeanFlow mechanizes the bookkeeping of discrete topological invariants and enforces geometric guardrails, while the underlying physical field equations are integrated at bare-metal speeds.
+## 3. Double field theory and topological T-duality
+- The duality "locks", the section condition, dual-frame co-simulation and non-geometric flux handling are **design
+  only**. No code implements them (manuscript, section "Design").
+- Formalizing topological T-duality from first principles would need the Gysin sequence, Courant algebroids and twisted
+  K-theory. None of these is formalized here.
 
----
+## 4. Phenomenology and Swampland
+- The Langevin model is a toy. "AttractorVacuum / DomainWall / CosmicString" are threshold labels.
+- Embeddings into D-branes, D1-strings or orientifolds are not worked out. Any such sentence needs an explicit
+  conjecture marker.
+- The geodesic mass-gap, Symmetron, tachyon and flat-space bounce runs are exploratory. The Symmetron run is
+  dimensionless and says nothing about the Cassini bound. The bounce is not Coleman–De Luccia. No c-theorem is derived.
 
-## 2. Double Field Theory (DFT) & Generalized Geometry (Hull, Zwiebach, Hohm, Berman)
-
-* **The "Algorithmic Section Condition" Pitch**: Explicitly frame the native duality engine and continuous Buscher symmetry co-simulation ($R \leftrightarrow \alpha'/R$, $\tau \leftrightarrow -1/\tau$) as an **operational numerical section condition**. 
-* **Address Doubled Action Invariance**: 
-  - Acknowledge that while DFT enforces $O(D, D; \mathbb{Z})$ invariance at the level of the continuous doubled action via coordinates $X^M = (x^i, \tilde{x}_i)$ subject to $\partial_M \partial^M \Psi = 0$, LeanFlow implements this symmetry dynamically as an invariant manifold projector on the effective moduli trajectory.
-  - Highlight that this prevents coordinate singularities near self-dual string scales ($R \approx \sqrt{\alpha'}$) and modular boundaries without metric breakdown ($\min(y) = 0.289$).
-  - Present the future extension to genuine doubled target-space metrics $\mathcal{H}_{MN}(X)$ as a natural next step for field-theoretic PDEs.
-
----
-
-## 3. Topological T-Duality & Twisted $K$-Theory (Bouwknegt, Evslin, Mathai, Rosenberg)
-
-* **Formalization Depth Guardrail**: Never claim to have formalized full differential geometry, Courant algebroids, or infinite-dimensional twisted $K$-theory from scratch in Lean 4.
-* **Acknowledge the Gysin & Mathlib Roadmap**: Always acknowledge parenthetically that authentic topological T-duality from first principles requires mechanizing the Gysin exact sequence in cohomology, Courant algebroid automorphisms, and the degree-shifting isomorphism of twisted $K$-theory $K^{*+1}(E, H) \cong K^*(E^{\vee}, H^{\vee})$ in `mathlib`.
-* **Discrete Invariant Gate Role**: Frame the current Lean 4 formalization as an automated **discrete algebraic invariant gate** that verifies the algebraic closure of the flux-topology exchange ($c_1(\widehat{E}) = \pi_* H$) and discrete Grothendieck group classes over modeled bundle structures during numerical evolution.
-
----
-
-## 4. String Phenomenology & Swampland Program (Vafa, Valenzuela, Quevedo, McAllister)
-
-* **EFT Proxy Distinction for Langevin Dynamics**: In the Kibble-Zurek multi-well simulation, explicitly acknowledge that the 2D Cartesian Landau-Ginzburg potential is an **effective field theory proxy** designed to test the numerical-to-symbolic closed loop.
-* **Articulate the Genuine String Embedding**: Detail the theoretical requirements for embedding these proxy defects into authentic compactifications:
-  - Domain walls $\to$ D-branes wrapping compact cycles with Callan-Harvey anomaly inflow ($\Delta F = H \wedge C$).
-  - Cosmic strings $\to$ D1-strings coupled to $C_2$/$B_2$ with Green-Schwarz anomaly factorization ($I_8 = \frac{1}{2} X_4^2$).
-  - Attractor vacua $\to$ moduli fixed points with orientifold tadpole cancellation ($\sum Q_{D7} + Q_{O7} = 0$).
-* **Highlight Swampland Distance & Metric Positivity**: Strongly emphasize our genuine string results: TDA persistent homology tracking Kaluza-Klein mass tower collapse ($M \le M_0 e^{-\alpha \Delta d}$), and target-space metric positivity $\tau_{\text{im}} > 0$ strictly enforcing $w(t) \ge -1$ (ruling out phantom energy without unphysical pressure assumptions).
-
----
-
-## 5. Computational String Theory & AI-for-Science (Primary Venue Audience)
-
-* **Lead with the Closed Loop**: Champion the unbroken neuro-symbolic circuit: $\text{Numerical Integration (rusty-SUNDIALS)} \to \text{Topological Extraction (TDA Mapper)} \to \text{Formal Kernel Certification (Lean 4)}$.
-* **Highlight the Dual-Tier Architecture**:
-  - **Inner Loop**: AOT-compiled Rust SIMD contract assertions running in $\approx 12\text{--}18\,\text{ns}$, preserving the $0.12\,\text{ms}$ microsecond BDF step latency.
-  - **Outer Loop**: Dynamic Lean 4 proof verification running asynchronously via non-blocking Unix socket IPC / C-FFI ($\approx 45\,\text{ms}$ batch latency) at macroscopic checkpoints.
-* **Quantify Performance & Cost**: Emphasize the $1,520\times$ speedup over Python/SciPy BVP, $7.1\times$ speedup over C++ SUNDIALS via modular folding, and 99.1% cost reduction on serverless spot GPU/TPU infrastructure ($\text{min}=0$).
+## 5. Venues
+- The manuscript claims no new physical result. Its natural readership is computational physics and formal methods.
+- The cover letters in `papers/T-dulaity alone/submission/` (rewritten 2026-12-07) are the reference wording.
+- Choosing a venue is the author's decision.

@@ -640,11 +640,11 @@ The following components were described in earlier versions as implemented. They
 \label{sec:limitations}
 \begin{itemize}
   \item The tier~\tierA{} statements await a statement review. They concern the integer $O(d,d;\mathbb{Z})$ action, lattice data and arithmetic; none of them is a field-level Buscher rule.
-  \item The local Lean files that encode the withdrawn O7 assignment (\code{KummerTDAAnomalyCertification.lean}, \code{TadpoleCancellation.lean}) have not been rewritten, and their source docstrings still use certification language.
+  \item The local Lean files that encode the withdrawn O7 assignment (\code{KummerTDAAnomalyCertification.lean}, \code{TadpoleCancellation.lean}) have not been rewritten. Since 2026-12-07 their headers carry a note that the O7 content is withdrawn and the theorems hold by construction; the statements and names are unchanged.
   \item \code{DoubleScaleT2.lean} is conditioned on a class that $\mathbb{R}$ does not satisfy.
   \item The 19 untested axioms of the retracted \code{HoloAlg.lean} were not examined.
   \item All numbers in Section~\ref{sec:numerics} come from single committed runs. Figure~\ref{fig:cosmo} predates the corrections of September 2026. The Symmetron run uses dimensionless parameters with no physical calibration.
-  \item The TDA Mapper statistics come from one toy model, one Mapper configuration and five seeds; the commits that hold them (pull request \#23) are not yet on the main branch. The local file \code{KummerTDAAnomalyCertification.lean} has no connection to these clusters.
+  \item The TDA Mapper statistics come from one toy model, one Mapper configuration and five seeds; the commits that hold them (pull request \#23) are on the main branch as \code{58b4e57}. The local file \code{KummerTDAAnomalyCertification.lean} has no connection to these clusters.
 \end{itemize}
 
 \section{Conclusion}

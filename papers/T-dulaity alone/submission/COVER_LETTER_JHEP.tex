@@ -1,53 +1,43 @@
 \documentclass[11pt]{letter}
 \usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage{geometry}
 \geometry{a4paper, margin=1in}
 \usepackage{amsmath,amssymb}
 \usepackage{hyperref}
-\providecommand{\numreconcile}[2]{#1}
-
+% Rewritten 2026-12-07 for manuscript v3.0 (T_duality_Alone.tex). Every number below is taken from the manuscript;
+% section numbers refer to its v3.0 PDF. Draft for the author's review: not sent.
 \begin{document}
 
 \begin{flushleft}
-\textbf{To:} The Editorial Board \\
-\textit{Journal of High Energy Physics (JHEP)} \\
-International School for Advanced Studies (SISSA) \\
+\textbf{To:} The Editorial Board \\ \textit{Journal of High Energy Physics (JHEP)} \\ International School for Advanced Studies (SISSA) \\
 \today
 \end{flushleft}
 
 \vspace{1em}
 
-\noindent\textbf{Subject: Submission of Original Research Manuscript} \\
-\textbf{Title:} \textit{Topological T-Duality and Emergent Symmetries on $K3 \times T^2$: A Neuro-Symbolic Approach to String Phenomenology and Cosmological Dynamics}
+\noindent\textbf{Subject:} Submission of a research manuscript \\
+\textbf{Title:} \textit{Tiered Formal and Numerical Methods for T-Duality on $K3 \times T^2$: Kernel-Checked Lattice Facts, By-Construction Lean Models, and Exploratory Simulations}
 
 \vspace{1.5em}
 
-\noindent Dear Editors of JHEP,
+\noindent Dear Editors,
 
-We submit our original research manuscript for consideration as a Regular Article in the \textit{Journal of High Energy Physics}.
+We submit the manuscript above for consideration as a Regular Article in \textit{Journal of High Energy Physics}. It reports, with an explicit evidence tier on every claim, what a project combining Lean~4 formalization with numerical simulation for type~II string theory on $K3 \times T^2$ has and has not established. Its contribution is the separation itself: which statements are kernel-checked, which hold by construction, which are exploratory floating-point output, and which are design only.
 
-A longstanding challenge in string phenomenology and early-universe cosmology is that non-linear moduli trajectories frequently encounter unphysical coordinate singularities (such as the self-dual radius $R = \sqrt{\alpha'}$ or modular boundary cusps) when integrated using conventional numerical differential equation solvers. Furthermore, verifying that dynamical defect networks formed during cosmic phase transitions satisfy global quantum consistency constraints—such as Ramond-Ramond tadpole cancellation ($\sum Q_i = 0$)—has historically relied on manual, post-hoc bookkeeping.
+\medskip\noindent\textbf{What the manuscript establishes, by evidence tier.} Every claim in the manuscript carries one of four tiers.
+\begin{itemize}
+  \item \textbf{Kernel-checked (tier A).} In the public LeanMaster library (release v2.2.0, using only the standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}): the inversion of the generalized metric at $B = 0$ by the $O(d,d;\mathbb{Z})$ T-duality generator, the involution property of factorized T-duality, the rank $22$ and signature $(3,19)$ of the K3 lattice, the arithmetic of the D3 tadpole budget, and one rational identity among Mathieu moonshine coefficients. These concern the integer charge action. They do not cover the field-level Buscher rules for the metric, $B$-field and dilaton, and a review of the statements against their intended meaning is still pending.
+  \item \textbf{Exact arithmetic or by construction (tiers B and C).} The repository's own Lean files compile with the standard axioms only (74 theorems in 15 libraries in the CI axiom audit). Their physical statements hold by construction of hand-coded definitions, and the manuscript says so for each of them.
+  \item \textbf{Exploratory numerics (tier X).} Moduli flow on the upper half-plane, a dimensionless Symmetron boundary-value problem, a geodesic mass-gap check, tachyon roll-down and a flat-space Coleman bounce, each with its source file and commit. A seeded, pre-registered re-run of a toy Langevin field with TDA Mapper (seed $0$: $234$ nodes, $638$ edges, graph cycle rank $412$; five seeds) replaces earlier defect statistics; its cluster labels are thresholds, not defect identifications.
+  \item \textbf{Design only.} The coupling of Lean checks to the integrators, dual-frame co-simulation and a serverless deployment are described as design goals; no benchmark or cost figure is claimed.
+\end{itemize}
 
-In this work, we introduce \textbf{LeanFlow}: an exploratory neuro-symbolic framework coupling numerical integration with automated discrete algebraic invariant verification via the Lean 4 interactive theorem prover. Our manuscript describes a candidate closed-loop pipeline (numerical integration $\to$ topological extraction via TDA Mapper $\to$ discrete symbolic consistency checks in Lean 4) and reports the following methodological and exploratory results, tiered per our Mathesis scale (A: kernel-checked and adequate; B: exact arithmetic with a negative control; L: literature; C: conjecture/interpretation; X: exploratory numerics):
+\medskip\noindent\textbf{Relevance to JHEP.} T-duality on $K3 \times T^2$ and its orientifolds is a standard setting for dualities and flux vacua. The manuscript offers this community a pinned, kernel-checked statement of the integer $O(d,d;\mathbb{Z})$ action on the generalized metric and of K3 lattice data that other formal work can build on, together with an explicit list of what such formalizations do not yet cover (in particular the field-level Buscher rules). We do not claim new physical results; the numerical sections are exploratory and labelled as such.
 
-\begin{enumerate}
-    \item \textbf{Native Duality Engine \& Algorithmic Section Condition}: LeanFlow embeds continuous Buscher symmetry locks ($R \leftrightarrow \alpha'/R$) and modular group $SL(2, \mathbb{Z})$ invariance into its numerical integration (SciPy's implicit Radau solver for the modulus flow). By dynamically co-simulating dual geometric frames (Type IIA $\leftrightarrow$ Type IIB), the solver aims to circumvent coordinate singularities as the cosmological modulus relaxes from high energies toward the Fricke saddle ($\tau = i/\sqrt{12}$) and Kummer orbifold fixed point ($\tau = e^{i\pi/3}$). A previously quoted metric minimum $\min(y)$ could not be traced to any output in the repository and has been withdrawn (tier X, pending regeneration).
+\medskip\noindent\textbf{Correction history.} This version (v3.0) supersedes the manuscript deposited as Zenodo record 22683565 (DOI \href{https://doi.org/10.5281/zenodo.22683565}{10.5281/zenodo.22683565}), whose first version claimed formal verification of results that the repository did not support. Those claims are withdrawn. Two local Lean files whose axioms imply \texttt{False} were removed from the build, and a bug in the vortex-winding count of the Langevin simulator was found and fixed before the pre-registered re-run. The appendix of the manuscript lists every correction (C1--C44) with its date, the original claim and the evidence. The corrected manuscript will be issued as a new version of the same Zenodo concept record.
 
-    \item \textbf{Closed-Loop Defect Verification}: Passing the stochastic Langevin dynamics of a multi-well landscape across thermal symmetry breaking ($T_c = 1.0$) into a Topological Data Analysis (TDA) Mapper 1-skeleton graph ($\numreconcile{187}{\text{nodes}}$ nodes, $\numreconcile{557}{\text{edges}}$ edges, $\beta_1 = \numreconcile{376}{\beta_1}$, the cycle rank of the Mapper graph), we partition the network into string-theoretic equivalence classes (Attractor Vacua, Domain Walls, and Cosmic Strings). For the defect classes extracted by TDA Mapper, a type-level consistency check verifies that the algebraic sum of charges equals zero (tier X: the check is a stored flag over hard-coded charge values, not a derivation of Ramond-Ramond tadpole cancellation).
-
-    \item \textbf{Frontier Non-Perturbative Dynamics}: We apply the pipeline to three core open problems in string theory:
-    \begin{itemize}
-        \item \emph{Swampland Distance Conjecture}: Moduli geodesic flows on $K3 \times T^2$ are computed, with persistent homology $H_0$ barcodes tracking the exponential collapse of the Kaluza-Klein mass tower ($M \le M_0 e^{-\alpha \Delta d}$), with $\alpha = 1/\sqrt{2}$ assumed as a fixed model parameter, not measured from string theory (tier X).
-        \item \emph{Sen's Tachyon Condensation}: Non-linear brane-antibrane roll-down is simulated, extracting the localized BPS soliton via TDA Mapper; a discrete algebraic model verifies the symbolic identity $[E] - [F] = [D_{\text{defect}}]$ by construction over modeled bundle classes; we conjecture that this identity corresponds to physical Grothendieck-group charge conservation (tier C).
-        \item \emph{Vacuum Decay in the Flux Landscape}: Coleman bounce instantons in a flat-space (non-gravitational) approximation are solved via shooting methods. We study the evolution of a flux potential parameterized by $c(N) = 100(N+1)$, a model assumption rather than a derived $c$-theorem quantity, and observe a monotonic decrease ($\Delta c < 0$) across flux transitions in this exploratory model (tier X; not a holographic-duality derivation).
-    \end{itemize}
-
-    \item \textbf{Cosmological Stability \& Energy Conditions}: We solve the non-linear Poisson boundary value problem for Symmetron screening, obtaining a screening factor $\Delta R/R \approx \numreconcile{1.18\times 10^{-4}}{\Delta R/R}$ from our current simulation output (tier X; number subject to revision pending the numerics fixes noted below). We assume a coupling $\rho = 1/\tau_{\text{im}}$; we conjecture that, in this model, target-space metric positivity $\tau_{\text{im}} > 0$ constrains the weak energy condition $w(t) \ge -1$ (tier C, not a derivation from first principles).
-\end{enumerate}
-
-All numerical simulation code, Lean 4 formalization scripts, and TDA Mapper pipelines are open-source and documented. A regression test suite addressing core functionality is being added on an active fix branch; the Rust simulator carried no unit tests prior to that branch, so no pytest or Lean job pass count is asserted here. An axiom audit of the local Lean library reports 83 theorems audited, with 5 failing, and the edge cases it identified are under revision on those branches. (Correction dated 2026-12-05: that count included the theorems of \texttt{proofs/BuscherRules.lean} and \texttt{proofs/LeanscratchDB/HoloAlg.lean}, whose axioms were all found to be inconsistent; both files were removed from the build, and the same audit now reports 74 theorems in 15 libraries, all depending only on Lean's standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.) In particular, the Buscher-involution verification claim made in an earlier version of this pipeline is withdrawn: the local Lean formalization (\texttt{proofs/BuscherRules.lean}) declares global axioms that, instantiated at \texttt{Nat}, yield \texttt{False}, so that result establishes nothing. The designated kernel-checked replacement foundation is LeanMaster (tag v2.2.0), whose verified scope is limited to integer $O(d,d;\mathbb{Z})$ charge actions and the generalized metric at $B=0$, not the field-level Buscher rules for the metric, $B$-field and dilaton. Any performance or cost figures elsewhere in the manuscript are pending hardware verification and are not asserted here. The simulation outputs reported above (the minimum metric component, the TDA Mapper graph cardinalities, and the screening factor) are unseeded or not attested by committed output, and are being regenerated after the numerics fixes on an active branch. Accordingly, this submission accompanies a correction notice detailing these changes and will be issued as a new version of our existing Zenodo record 22683565 (DOI 10.5281/zenodo.22683565; concept record 22683564).
-
-We believe this paper will be of interest to the string theory, Swampland cosmology, and computational high-energy physics communities as an exploratory methodological contribution, with the above tiering intended to state plainly which results are kernel-checked, which are exact arithmetic, and which remain numerical or interpretive.
+We think the manuscript may be useful to readers who want to rely on formal checks in string-theory computations and need a precise account of their present scope.
 
 Thank you for your time and consideration.
 

@@ -9,6 +9,8 @@ description: >-
   to generalized geometry reviewers, or giving specialized technical seminars.
 ---
 
+> **STALE (2026-12-07).** This file predates manuscript v3.0 and repeats claims that the manuscript withdrew: speedups and cost figures, in-loop SIMD assertions, rusty-SUNDIALS runs, a certified closed loop, min(y) = 0.289, and Lean "certification" of physics. Kept for the record and not rewritten. Do not quote it. The rules in force are `.agents/rules/publication_framing_rules.md`, and the withdrawn claims are listed in the manuscript appendix (C1–C44).
+
 # Algorithmic Duality Bridge: Double Field Theory & LeanFlow
 
 This skill formalizes the conceptual and mathematical bridge between Double Field Theory (DFT), Generalized Geometry, and the computational architecture of LeanFlow.

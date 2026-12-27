@@ -8,6 +8,8 @@ description: >-
   reports, preparing rebuttal letters, or stress-testing manuscript arguments before submission.
 ---
 
+> **STALE (2026-12-07).** This file predates manuscript v3.0 and repeats claims that the manuscript withdrew: speedups and cost figures, in-loop SIMD assertions, rusty-SUNDIALS runs, a certified closed loop, min(y) = 0.289, and Lean "certification" of physics. Kept for the record and not rewritten. Do not quote it. The rules in force are `.agents/rules/publication_framing_rules.md`, and the withdrawn claims are listed in the manuscript appendix (C1–C44).
+
 # Peer Review Defense & Referee Rebuttal Playbook
 
 This skill equips the author team with targeted rebuttal matrices, anticipated referee objections, verified theoretical counterarguments, and textual amendment strategies across the four primary referee demographics.

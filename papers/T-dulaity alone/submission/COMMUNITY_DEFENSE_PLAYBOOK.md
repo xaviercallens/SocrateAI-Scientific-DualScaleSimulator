@@ -1,3 +1,5 @@
+> **STALE (2026-12-07).** This file predates manuscript v3.0 and repeats claims that the manuscript withdrew: speedups and cost figures, in-loop SIMD assertions, rusty-SUNDIALS runs, a certified closed loop, min(y) = 0.289, and Lean "certification" of physics. Kept for the record and not rewritten. Do not quote it. The rules in force are `../../../.agents/rules/publication_framing_rules.md`, and the withdrawn claims are listed in the manuscript appendix (C1–C44).
+
 # String Theory Community Reaction & Defense Playbook (Version 5 Edition)
 
 This handbook provides strategic positioning, exact technical defense arguments, ready-to-use rebuttal matrices, and presentation scripts for defending and pitching the LeanFlow framework across the four major string theory subfields and AI-for-Science.
