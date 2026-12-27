@@ -23,9 +23,9 @@
    "G3_axiom_audit": 0,
    "G4_frozen": 0
   },
-  "G1_tail": "Build completed successfully (266 jobs).",
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n334 theorems audited, 0 failing",
-  "theorems_audited": 334,
+  "G1_tail": "\u2714 [267/268] Built VacuaFilter (2.5s)\nBuild completed successfully (268 jobs).",
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n348 theorems audited, 0 failing",
+  "theorems_audited": 348,
   "toolchain": "leanprover/lean4:v4.34.0-rc2",
   "producer_verifier": "producer = verifier: written and gated by the same session; not externally checked"
  },
@@ -93,16 +93,18 @@
    "false_gauge_total_830_su2": 1,
    "gauge_entry_dropped": 1,
    "tampered_slice_certificate": 1,
-   "false_mt_n7_e6": 1
+   "false_mt_n7_e6": 1,
+   "false_k3sel_x3_flux_list": 1,
+   "false_k3sel_min_row_is_x4": 1,
+   "k3sel_refuted_list_made_true": 1
   },
   "as_designed": true,
   "run_now": [
-   "false_gauge_total_830_su2",
-   "false_mt_n7_e6",
-   "gauge_entry_dropped",
-   "ivs_always_e6",
-   "tampered_slice_certificate"
+   "false_k3sel_min_row_is_x4",
+   "false_k3sel_x3_flux_list",
+   "k3sel_refuted_list_made_true",
+   "tampered_flux_of_first_row"
   ],
-  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n335 theorems audited, 1 failing"
+  "G3_tail": "OK      VacuaFilter.tight_admitted_count  []\nOK      VacuaFilter.tight_types  []\n\n349 theorems audited, 1 failing"
  }
 }
